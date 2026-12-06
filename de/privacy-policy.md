@@ -7,7 +7,7 @@ title: "Privacy Policy (Deutsch) — Local LLM Tycoon"
 # Datenschutzerklärung — Local LLM Tycoon
 
 **Herausgeber:** One More Box („wir“, „uns“)
-**Gültig ab:** 5. Dezember 2026
+**Gültig ab:** 6. Dezember 2026
 **Kontakt:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 Diese Erklärung beschreibt, was mit Ihren Daten geschieht, wenn Sie „Local LLM Tycoon“ spielen, ein Online-Idle-/Tycoon-Spiel für Android (Google Play). Wir halten sie kurz und verständlich.
@@ -28,6 +28,7 @@ Diese Erklärung beschreibt, was mit Ihren Daten geschieht, wenn Sie „Local LL
 | Kennung des Google-Play-Games-Kontos, die bei der Anmeldung empfangen wird, und die damit verknüpfte Unity-Spieler-ID | Anmeldung, Wiederherstellung Ihres Fortschritts, Support (die Spieler-ID wird in den Optionen angezeigt) | Unity Authentication |
 | Spielstand: Fortschritt, Spielwährungen, Gegenstände, Kaufansprüche, ein Protokoll der Chip-Gutschriften, Spielzeit- und Uhrzeitprüfungen | Cloud-Speicherung und Wiederherstellung, Betrugserkennung | Ihr Gerät und Unity Cloud Save (ein Bereich, in den Spieler nicht direkt schreiben können) |
 | Geräteprüfung: der Fingerabdruck (SHA-256) des Signaturzertifikats der App und der Name des App-Stores, über den das Spiel installiert wurde | Erkennung veränderter oder inoffizieller Kopien des Spiels | Im Spielstand |
+| Gerätesitzung: eine App-Installations-ID (ein bei der Installation des Spiels erzeugter Zufallswert, keine Hardware-ID) und der Modellname des Geräts | Damit ein Konto jeweils nur auf einem Gerät spielt und Ihnen angezeigt wird, auf welchem Gerät gespielt wird (App-Funktionalität, Sicherheit) | Ihr Gerät (nur die Installations-ID) und Unity Cloud Save (ein Bereich, in den Spieler nicht direkt schreiben können) |
 | Betrugsprüfungsdaten: Art und Zeitpunkt festgestellter Verstöße, Anzahl der Verwarnungen, Sperrstatus, höchste beobachtete Einkommensrate | Fairplay, Kontosperrung | Unity Cloud Save |
 | Kaufdaten: Produkt, Bestell-ID, Kaufzeitpunkt, ein Einweg-Hash des Kauf-Tokens, Prüfergebnis | Einmalige Auslieferung von Käufen, Betrugsprävention, Bearbeitung von Rückerstattungen | Unity Cloud Save und Cloud Code. Das Kauf-Token wird nur zur Überprüfung des Kaufs an Google Play gesendet; wir speichern nur dessen Hash. |
 | Live-Ops-Daten: eingelöste Gutscheine, von Ihnen abgeholte Nachrichten und Event-Belohnungen | Einmalige Auslieferung von Belohnungen | Unity Cloud Save |
