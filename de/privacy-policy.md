@@ -1,0 +1,81 @@
+---
+title: "Privacy Policy (Deutsch) — Local LLM Tycoon"
+---
+
+> Dies ist eine Übersetzung zur besseren Verständlichkeit. Weicht sie von der englischen Fassung ab, ist die englische Fassung maßgeblich. [English](../privacy-policy)
+
+# Datenschutzerklärung — Local LLM Tycoon
+
+**Herausgeber:** One More Box („wir“, „uns“)
+**Gültig ab:** 5. Dezember 2026
+**Kontakt:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
+
+Diese Erklärung beschreibt, was mit Ihren Daten geschieht, wenn Sie „Local LLM Tycoon“ spielen, ein Online-Idle-/Tycoon-Spiel für Android (Google Play). Wir halten sie kurz und verständlich.
+
+## 1. Die Kurzfassung
+- Sie melden sich mit Google Play Games an. Unser Spielserver (Unity Gaming Services) weist Ihrem Konto eine Spieler-ID zu.
+- Das Spiel benötigt eine Internetverbindung. Ihr Fortschritt wird auf Ihrem Gerät und auf unserem Spielserver gespeichert, damit er auf einem neuen Gerät wiederhergestellt und auf Betrug geprüft werden kann.
+- Unser Server prüft hochgeladenen Fortschritt auf Betrug. Wird Betrug festgestellt, wird Ihr Fortschritt mit einer Warnung zurückgesetzt; beim zweiten Mal wird das Konto gesperrt.
+- Käufe werden von Google Play abgewickelt. Wir prüfen jeden Kauf bei Google und bewahren Bestellunterlagen auf. Ihre Kartendaten sehen wir nie.
+- Werbung wird von Google AdMob ausgeliefert, das Gerätedaten erfassen kann (Abschnitt 5).
+- Wir setzen kein Analyse-SDK ein und verkaufen keine personenbezogenen Daten.
+- Sie können Ihr Konto im Spiel löschen: Optionen > Konto löschen (Options > Delete account).
+
+## 2. Daten, die wir verarbeiten
+
+| Daten | Zweck | Speicherort |
+|---|---|---|
+| Kennung des Google-Play-Games-Kontos, die bei der Anmeldung empfangen wird, und die damit verknüpfte Unity-Spieler-ID | Anmeldung, Wiederherstellung Ihres Fortschritts, Support (die Spieler-ID wird in den Optionen angezeigt) | Unity Authentication |
+| Spielstand: Fortschritt, Spielwährungen, Gegenstände, Kaufansprüche, ein Protokoll der Chip-Gutschriften, Spielzeit- und Uhrzeitprüfungen | Cloud-Speicherung und Wiederherstellung, Betrugserkennung | Ihr Gerät und Unity Cloud Save (ein Bereich, in den Spieler nicht direkt schreiben können) |
+| Geräteprüfung: der Fingerabdruck (SHA-256) des Signaturzertifikats der App und der Name des App-Stores, über den das Spiel installiert wurde | Erkennung veränderter oder inoffizieller Kopien des Spiels | Im Spielstand |
+| Betrugsprüfungsdaten: Art und Zeitpunkt festgestellter Verstöße, Anzahl der Verwarnungen, Sperrstatus, höchste beobachtete Einkommensrate | Fairplay, Kontosperrung | Unity Cloud Save |
+| Kaufdaten: Produkt, Bestell-ID, Kaufzeitpunkt, ein Einweg-Hash des Kauf-Tokens, Prüfergebnis | Einmalige Auslieferung von Käufen, Betrugsprävention, Bearbeitung von Rückerstattungen | Unity Cloud Save und Cloud Code. Das Kauf-Token wird nur zur Überprüfung des Kaufs an Google Play gesendet; wir speichern nur dessen Hash. |
+| Live-Ops-Daten: eingelöste Gutscheine, von Ihnen abgeholte Nachrichten und Event-Belohnungen | Einmalige Auslieferung von Belohnungen | Unity Cloud Save |
+| Einstellungen: Sprache, Lautstärke, Vibration, Bildrate | Speichern Ihrer Einstellungen | Nur auf Ihrem Gerät |
+
+**Was wir nicht erheben:** Ihren Namen, Ihre E-Mail-Adresse, Telefonnummer, Kontakte, Ihren genauen Standort, Fotos oder Mikrofon- bzw. Kameradaten. Die E-Mail-Adresse Ihres Google-Kontos erhalten wir nicht.
+
+## 3. Dienstleister
+- **Unity Technologies** (Unity Gaming Services: Authentication, Cloud Save, Cloud Code) betreibt in unserem Auftrag unseren Spielserver und speichert die Daten aus Abschnitt 2.
+- **Google** stellt die Anmeldung über Google Play Games, Google Play Billing und die Kaufprüfung (Google Play Developer API) sowie AdMob-Werbung bereit.
+- **Zeitprüfung:** Um Betrug durch Uhrmanipulation zu verhindern, liest das Spiel die aktuelle Uhrzeit aus dem Antwort-Header einer Google- oder Cloudflare-Webadresse. Wie bei jeder Webanfrage wird dadurch Ihre IP-Adresse für diese Anbieter sichtbar; es werden keine Spieldaten gesendet, und wir erhalten dadurch nichts.
+
+Jeder Anbieter verarbeitet Daten nach seiner eigenen Datenschutzerklärung und seinen eigenen Bedingungen. Wir geben Daten nur insoweit an sie weiter, wie es für die oben genannten Zwecke erforderlich ist.
+
+## 4. Zahlungen
+In-App-Käufe werden von Google Play Billing nach der Datenschutzerklärung von Google abgewickelt. Wir erhalten nie Ihre Karten- oder Zahlungsdaten. Die virtuelle Währung („Chips“) und das Spielgeld haben keinen realen Wert und können nicht in Geld umgetauscht werden. Wird ein Kauf erstattet oder storniert, können die dadurch gelieferten Gegenstände aus dem Spiel entfernt werden.
+
+## 5. Werbung
+Wir zeigen Belohnungswerbung über Google AdMob an. Google kann nach seinen eigenen Richtlinien Folgendes erheben: die Werbe-ID Ihres Geräts, Geräte- und Betriebssysteminformationen, IP-Adresse, ungefähren Standort und Daten zur Interaktion mit Anzeigen. Mit den „werbefreien“ Käufen erhalten Sie Werbebelohnungen, ohne Werbung ansehen zu müssen.
+
+**Ihre Wahlmöglichkeiten:**
+- **Android:** Einstellungen > Google > Werbung (oder Einstellungen > Datenschutz > Werbung): Werbe-ID zurücksetzen oder löschen und der Personalisierung von Werbung widersprechen.
+- **EWR/Vereinigtes Königreich:** Wo erforderlich, zeigen wir ein Einwilligungsformular (Google UMP) an. Sie können Ihre Auswahl jederzeit unter Optionen > „Datenschutz / Werbeeinwilligung“ (Options > "Privacy / Ad consent") ändern oder uns kontaktieren.
+
+## 6. Speicherdauer und Löschung
+- **Konto, Spielstand und Betrugsprüfungsdaten:** werden aufbewahrt, solange Ihr Konto besteht. Wenn Sie Ihr Konto löschen (Optionen > Konto löschen (Options > Delete account) oder per E-Mail an uns), wird Ihr Unity-Konto gelöscht, und Unity löscht die damit verknüpften Daten, einschließlich Ihres Cloud-Spielstands, nach dem Löschverfahren von Unity. Das Spiel entfernt außerdem seine Kopie von Ihrem Gerät. Die Löschung ist endgültig: Chips, Mitarbeiter und andere Gegenstände dieses Kontos können nicht wiederhergestellt werden.
+- **Kaufdaten** (Bestell-ID, Produkt, Zeitpunkt, Erstattungsstatus): werden 5 Jahre lang aufbewahrt, auch nach der Kontolöschung, wie es für Aufzeichnungen über Verträge, Zahlung und Lieferung nach dem koreanischen Gesetz zum Verbraucherschutz im elektronischen Geschäftsverkehr (Act on Consumer Protection in Electronic Commerce) erforderlich ist. Aufzeichnungen über Verbraucherbeschwerden oder Streitigkeiten werden 3 Jahre lang aufbewahrt. Danach werden sie gelöscht.
+- **Einstellungen auf Ihrem Gerät:** werden entfernt, wenn Sie das Spiel deinstallieren.
+
+## 7. Ihre Rechte
+Je nachdem, wo Sie leben, haben Sie möglicherweise Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung oder Übertragbarkeit Ihrer personenbezogenen Daten, auf Widerspruch gegen die Verarbeitung und auf Widerruf der Einwilligung:
+- **EU/Vereinigtes Königreich (DSGVO/GDPR):** die oben genannten Rechte sowie das Recht, sich bei Ihrer Datenschutzbehörde zu beschweren. Wir verarbeiten Spiel- und Kontodaten, um das von Ihnen gewünschte Spiel bereitzustellen (Vertrag), und Betrugsprüfungs- und Kaufdaten für Fairplay, Betrugsprävention und die gesetzliche Aufbewahrung von Unterlagen (berechtigte Interessen und rechtliche Verpflichtung).
+- **Kalifornien (CCPA/CPRA):** das Recht auf Auskunft, Löschung und Berichtigung sowie das Recht, dem „Verkauf“ oder der „Weitergabe“ personenbezogener Informationen zu widersprechen. Wir verkaufen keine personenbezogenen Daten; unser Werbeanbieter kann Werbedaten „weitergeben“, und Sie können dem wie in Abschnitt 5 beschrieben widersprechen.
+- **Korea (PIPA):** das Recht auf Auskunft, Berichtigung, Löschung und Aussetzung der Verarbeitung Ihrer personenbezogenen Informationen.
+
+Sie können Ihr Konto selbst in den Optionen löschen. Für alles Weitere kontaktieren Sie uns unter onemoreboxplz@gmail.com und geben Sie die in den Optionen angezeigte Spieler-ID an. Wir antworten innerhalb der gesetzlich vorgeschriebenen Frist.
+
+## 8. Internationale Übermittlungen
+Unity und Google können Daten in anderen Ländern als Ihrem eigenen verarbeiten (zum Beispiel in den Vereinigten Staaten oder in EU-Ländern). Sie sehen nach ihren eigenen Bedingungen Garantien vor, etwa Standardvertragsklauseln.
+
+## 9. Sicherheit
+Daten werden über verschlüsselte Verbindungen zu den Servern von Unity übertragen. Spielstände sind gegen Manipulation versiegelt, und der Server hält die maßgebliche Kopie in einem Bereich, in den Spieler nicht schreiben können. Keine Methode ist zu 100 % sicher; daher können wir keine absolute Sicherheit garantieren.
+
+## 10. Kinder
+Dieses Spiel richtet sich an ein allgemeines Publikum und nicht an Kinder unter 13 Jahren (COPPA) bzw. unter 14 Jahren in Korea. Wir erheben wissentlich keine personenbezogenen Daten von ihnen. Wenn Sie glauben, dass Daten eines Kindes zu uns gelangt sind, kontaktieren Sie onemoreboxplz@gmail.com, und wir werden sie löschen.
+
+## 11. Änderungen dieser Erklärung
+Wir können diese Erklärung aktualisieren. Wir ändern dann das Datum des Inkrafttretens und weisen bei wesentlichen Änderungen im Spiel oder auf der Store-Seite darauf hin.
+
+## 12. Kontakt
+One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
