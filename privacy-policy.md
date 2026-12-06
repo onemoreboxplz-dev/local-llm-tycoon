@@ -1,0 +1,157 @@
+---
+title: "Privacy Policy — Local LLM Tycoon"
+---
+
+# Privacy Policy — Local LLM Tycoon
+
+**Publisher:** One More Box ("we", "us")
+**Effective date:** December 5, 2026
+**Contact:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
+
+This policy explains what happens to your data when you play "Local LLM Tycoon", an online idle/tycoon game for Android (Google Play). We keep it short and plain.
+
+## 1. The short version
+- You sign in with Google Play Games. Our game server (Unity Gaming Services) gives your account a player ID.
+- The game needs an internet connection. Your progress is kept on your device and on our game server, so it can be restored on a new device and checked for cheating.
+- Our server checks uploaded progress for cheating. If cheating is detected, your progress is rolled back with a warning; a second time, the account is suspended.
+- Purchases are handled by Google Play. We check each purchase with Google and keep order records. We never see your card details.
+- Ads are served by Google AdMob, which may collect device data (section 5).
+- We use no analytics SDK and we do not sell personal data.
+- You can delete your account in the game: Options > Delete account.
+
+## 2. Data we process
+
+| Data | Why | Where it is kept |
+|---|---|---|
+| Google Play Games account identifier, received at sign-in, and the Unity player ID linked to it | Sign-in, restoring your progress, support (the player ID is shown in Options) | Unity Authentication |
+| Game save: progress, in-game currencies, items, purchase entitlements, a log of chip grants, play-time and clock checks | Cloud save and restore, cheat detection | Your device and Unity Cloud Save (an area players cannot write to directly) |
+| Device check: the fingerprint (SHA-256) of the app's signing certificate and the name of the app store that installed the game | Detect modified or unofficial copies of the game | Inside the game save |
+| Cheat-check records: type and time of detected violations, warning count, suspension status, highest income rate seen | Fair play, account suspension | Unity Cloud Save |
+| Purchase records: product, order ID, purchase time, a one-way hash of the purchase token, verification result | Deliver purchases once, prevent fraud, handle refunds | Unity Cloud Save and Cloud Code. The purchase token is sent to Google Play only to verify the purchase; we keep only its hash. |
+| Live-ops records: redeemed coupons, mail and event rewards you claimed | Deliver rewards once | Unity Cloud Save |
+| Settings: language, volume, vibration, frame rate | Remember your settings | Your device only |
+
+**What we do not collect:** your name, email address, phone number, contacts, precise location, photos, or microphone or camera data. We do not receive the email address of your Google account.
+
+## 3. Service providers
+- **Unity Technologies** (Unity Gaming Services: Authentication, Cloud Save, Cloud Code) runs our game server and stores the data in section 2 on our behalf.
+- **Google** provides Google Play Games sign-in, Google Play Billing and purchase verification (Google Play Developer API), and AdMob ads.
+- **Time check:** to stop clock cheating, the game reads the current time from the response header of a Google or Cloudflare web address. Like any web request this shows them your IP address; no game data is sent and we receive nothing from it.
+
+Each provider processes data under its own privacy policy and terms. We share data with them only as needed for the purposes above.
+
+## 4. Payments
+In-app purchases are processed by Google Play Billing under Google's privacy policy. We never receive your card or payment details. Virtual currency ("Chips") and in-game cash have no real-world value and cannot be exchanged for money. If a purchase is refunded or cancelled, the items it delivered may be removed from the game.
+
+## 5. Ads
+We show rewarded ads through Google AdMob. Google may collect, under its own policies: your device advertising ID, device and OS information, IP address, approximate location, and ad interaction data. The "ad-free" purchases let you get ad rewards without watching ads.
+
+**Your choices:**
+- **Android:** Settings > Google > Ads (or Settings > Privacy > Ads): reset or delete your advertising ID and opt out of ad personalization.
+- **EEA/UK:** we show a consent form (Google UMP) where required. You can change your choice at any time in Options > "Privacy / Ad consent", or by contacting us.
+
+## 6. Retention and deletion
+- **Account, save and cheat-check records:** kept while your account exists. When you delete your account (Options > Delete account, or by emailing us), your Unity account is deleted and Unity deletes the data linked to it, including your cloud save, following Unity's deletion process. The game also removes its copy from your device. Deletion is permanent: chips, staff and other items in that account cannot be restored.
+- **Purchase records** (order ID, product, time, refund status): kept for 5 years, even after account deletion, as required for records of contracts, payment and supply under Korea's Act on Consumer Protection in Electronic Commerce. Records of consumer complaints or disputes are kept for 3 years. After that they are deleted.
+- **Settings on your device:** removed when you uninstall the game.
+
+## 7. Your rights
+Depending on where you live, you may have rights to access, correct, delete, restrict or port your personal data, to object to processing, and to withdraw consent:
+- **EU/UK (GDPR):** the rights above, plus the right to complain to your data protection authority. We process game and account data to provide the game you asked for (contract), and cheat-check and purchase records for fair play, fraud prevention and legal record keeping (legitimate interests and legal obligation).
+- **California (CCPA/CPRA):** the right to know, delete, correct, and opt out of "sale" or "sharing" of personal information. We do not sell personal data; our ad provider may "share" advertising data, and you can opt out as described in section 5.
+- **Korea (PIPA):** the right to access, correct, delete and suspend processing of your personal information.
+
+You can delete your account yourself in Options. For anything else, contact us at onemoreboxplz@gmail.com and include the player ID shown in Options. We will respond within the time required by law.
+
+## 8. International transfers
+Unity and Google may process data in countries other than yours (for example the United States or EU countries). They provide safeguards under their own terms, such as standard contractual clauses.
+
+## 9. Security
+Data travels to Unity's servers over encrypted connections. Saves are sealed against tampering, and the server keeps the authoritative copy in an area players cannot write to. No method is 100% secure, so we cannot guarantee absolute security.
+
+## 10. Children
+This game is for a general audience and is not directed to children under 13 (COPPA) or under 14 in Korea. We do not knowingly collect personal data from them. If you believe a child's data has reached us, contact onemoreboxplz@gmail.com and we will delete it.
+
+## 11. Changes to this policy
+We may update this policy. We will change the effective date and, for significant changes, post a notice in the game or on the store page.
+
+## 12. Contact
+One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
+
+---
+
+# 개인정보 처리방침 — Local LLM Tycoon
+
+**배포사:** One More Box ("당사")
+**시행일:** 2026년 12월 5일
+**문의:** onemoreboxplz@gmail.com · 부산광역시 사상구 가야대로284번길 12, 3-105
+
+이 방침은 안드로이드(Google Play)용 온라인 방치형/타이쿤 게임 "Local LLM Tycoon"을 플레이할 때 데이터가 어떻게 다뤄지는지 설명합니다. 쉽고 짧게 작성했습니다.
+
+## 1. 요약
+- Google Play 게임즈로 로그인합니다. 당사의 게임 서버(Unity Gaming Services)가 계정에 플레이어 ID를 부여합니다.
+- 게임은 인터넷 연결이 필요합니다. 진행 상황은 기기와 당사 게임 서버에 함께 저장되어, 새 기기에서 복원하고 부정행위를 확인하는 데 쓰입니다.
+- 서버는 업로드된 진행 상황에서 부정행위를 검사합니다. 부정행위가 확인되면 경고와 함께 진행 상황을 되돌리고, 두 번째에는 계정을 정지합니다.
+- 결제는 Google Play가 처리합니다. 당사는 결제마다 Google에 확인하고 주문 기록을 보관하며, 카드 정보는 받지 않습니다.
+- 광고는 Google AdMob이 제공하며, 기기 정보를 수집할 수 있습니다(5항).
+- 분석(애널리틱스) SDK는 사용하지 않으며, 개인정보를 판매하지 않습니다.
+- 게임 안에서 계정을 삭제할 수 있습니다: 옵션 > 계정 삭제.
+
+## 2. 처리하는 정보
+
+| 정보 | 목적 | 보관 위치 |
+|---|---|---|
+| 로그인 때 받는 Google Play 게임즈 계정 식별자와 이에 연결된 Unity 플레이어 ID | 로그인, 진행 상황 복원, 고객 지원(플레이어 ID는 옵션에 표시) | Unity Authentication |
+| 게임 세이브: 진행 상황, 게임 내 재화, 아이템, 구매 권리, 칩 지급 기록, 플레이 시간과 시계 검사 값 | 클라우드 저장·복원, 부정행위 검사 | 기기와 Unity Cloud Save(플레이어가 직접 쓸 수 없는 영역) |
+| 기기 검사 정보: 앱 서명 인증서의 지문(SHA-256), 게임을 설치한 앱 스토어 이름 | 변조되었거나 비공식 경로로 배포된 게임 확인 | 게임 세이브 안 |
+| 부정행위 검사 기록: 확인된 위반의 종류와 시각, 경고 횟수, 정지 여부, 관측된 최고 수익 속도 | 공정한 플레이, 계정 정지 | Unity Cloud Save |
+| 구매 기록: 상품, 주문 ID, 구매 시각, 구매 토큰의 단방향 해시, 검증 결과 | 구매 상품을 한 번만 지급, 부정 결제 방지, 환불 처리 | Unity Cloud Save와 Cloud Code. 구매 토큰은 결제 확인을 위해 Google Play에만 보내며, 당사는 해시만 보관합니다. |
+| 운영 기록: 사용한 쿠폰, 받은 우편·이벤트 보상 | 보상을 한 번만 지급 | Unity Cloud Save |
+| 설정: 언어, 음량, 진동, 프레임 레이트 | 설정 기억 | 기기에만 저장 |
+
+**수집하지 않는 정보:** 이름, 이메일 주소, 전화번호, 연락처, 정밀 위치, 사진, 마이크·카메라 데이터. 당사는 Google 계정의 이메일 주소를 받지 않습니다.
+
+## 3. 수탁·제공 업체
+- **Unity Technologies**(Unity Gaming Services: Authentication, Cloud Save, Cloud Code)가 당사의 게임 서버를 운영하며, 2항의 정보를 당사를 대신해 보관합니다.
+- **Google**은 Google Play 게임즈 로그인, Google Play 결제와 결제 확인(Google Play Developer API), AdMob 광고를 제공합니다.
+- **시간 확인:** 시계 조작을 막기 위해 게임은 Google 또는 Cloudflare 웹 주소의 응답 헤더에서 현재 시각을 읽습니다. 일반 웹 요청처럼 IP 주소가 해당 업체에 전달되며, 게임 정보는 보내지 않고 당사가 받는 정보도 없습니다.
+
+각 업체는 자체 개인정보 처리방침과 약관에 따라 정보를 처리합니다. 당사는 위 목적에 필요한 범위에서만 정보를 제공합니다.
+
+## 4. 결제
+인앱 결제는 Google Play 결제가 Google의 개인정보 처리방침에 따라 처리합니다. 당사는 카드 및 결제 정보를 받지 않습니다. 가상 화폐("칩")와 게임 내 현금은 현실 가치가 없으며 현금으로 교환할 수 없습니다. 결제가 환불되거나 취소되면 그 결제로 지급된 아이템이 게임에서 회수될 수 있습니다.
+
+## 5. 광고
+당사는 Google AdMob을 통해 보상형 광고를 표시합니다. Google은 자체 정책에 따라 기기 광고 ID, 기기·OS 정보, IP 주소, 대략적인 위치, 광고 상호작용 데이터를 수집할 수 있습니다. "광고 제거" 상품을 구매하면 광고를 보지 않고 광고 보상을 받을 수 있습니다.
+
+**선택 방법:**
+- **안드로이드:** 설정 > Google > 광고(또는 설정 > 개인정보 보호 > 광고)에서 광고 ID를 재설정·삭제하고 맞춤 광고를 거부할 수 있습니다.
+- **EEA/영국:** 필요한 경우 동의 양식(Google UMP)을 표시합니다. 옵션 > "개인정보 / 광고 동의"에서 언제든 선택을 바꿀 수 있고, 당사에 문의하셔도 됩니다.
+
+## 6. 보관 및 삭제
+- **계정, 세이브, 부정행위 검사 기록:** 계정이 있는 동안 보관합니다. 계정을 삭제하면(옵션 > 계정 삭제, 또는 이메일 요청) Unity 계정이 삭제되고, Unity는 삭제 절차에 따라 클라우드 세이브를 포함해 그 계정에 연결된 정보를 삭제합니다. 게임은 기기에 있는 사본도 지웁니다. 삭제는 영구적이며, 그 계정의 칩·직원·아이템은 복구할 수 없습니다.
+- **구매 기록**(주문 ID, 상품, 시각, 환불 상태): 「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 계약·결제·공급 기록 보존 의무에 따라 계정을 삭제한 뒤에도 5년간 보관하고, 소비자 불만 또는 분쟁 처리 기록은 3년간 보관한 후 삭제합니다.
+- **기기의 설정:** 게임을 삭제하면 함께 삭제됩니다.
+
+## 7. 이용자의 권리
+거주 지역에 따라 개인정보의 열람, 정정, 삭제, 처리 제한, 이동을 요구하거나 처리에 반대하고 동의를 철회할 권리가 있을 수 있습니다.
+- **EU/영국(GDPR):** 위 권리 및 관할 개인정보 감독기관에 민원을 제기할 권리. 당사는 이용자가 요청한 게임을 제공하기 위해(계약) 게임·계정 정보를, 공정한 플레이·부정 결제 방지·법정 기록 보존을 위해(정당한 이익, 법적 의무) 부정행위 검사 기록과 구매 기록을 처리합니다.
+- **캘리포니아(CCPA/CPRA):** 알 권리, 삭제·정정 권리, 개인정보의 "판매" 또는 "공유" 거부권. 당사는 개인정보를 판매하지 않으며, 광고 업체의 광고 데이터 "공유"는 5항에 따라 거부할 수 있습니다.
+- **한국(개인정보 보호법):** 개인정보의 열람, 정정, 삭제, 처리정지를 요구할 권리
+
+계정 삭제는 옵션에서 직접 할 수 있습니다. 그 밖의 요청은 옵션에 표시된 플레이어 ID와 함께 onemoreboxplz@gmail.com으로 보내 주세요. 법에서 정한 기간 내에 답변드립니다.
+
+## 8. 국외 이전
+Unity와 Google은 이용자의 국가 밖(예: 미국, EU 국가)에서 정보를 처리할 수 있습니다. 각 업체는 표준계약조항 등 자체 약관에 따른 보호 조치를 제공합니다.
+
+## 9. 보안
+정보는 암호화된 연결로 Unity 서버에 전송됩니다. 세이브는 변조 방지 처리가 되어 있고, 서버는 기준이 되는 사본을 플레이어가 직접 쓸 수 없는 영역에 보관합니다. 완벽한 보안은 존재하지 않으므로 절대적인 안전을 보장할 수는 없습니다.
+
+## 10. 아동
+이 게임은 일반 이용자를 대상으로 하며, 만 13세 미만(COPPA) 또는 한국 기준 만 14세 미만 아동을 대상으로 하지 않습니다. 당사는 아동의 개인정보를 알면서 수집하지 않습니다. 아동의 정보가 당사에 전달되었다고 생각되면 onemoreboxplz@gmail.com으로 연락해 주세요. 삭제하겠습니다.
+
+## 11. 방침의 변경
+당사는 이 방침을 변경할 수 있으며, 시행일을 갱신하고 중요한 변경은 게임 내 또는 스토어 페이지에 공지합니다.
+
+## 12. 문의
+One More Box — onemoreboxplz@gmail.com — 부산광역시 사상구 가야대로284번길 12, 3-105
