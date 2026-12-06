@@ -7,7 +7,7 @@ title: "Privacy Policy — Local LLM Tycoon"
 # Privacy Policy — Local LLM Tycoon
 
 **Publisher:** One More Box ("we", "us")
-**Effective date:** December 5, 2026
+**Effective date:** December 6, 2026
 **Contact:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 This policy explains what happens to your data when you play "Local LLM Tycoon", an online idle/tycoon game for Android (Google Play). We keep it short and plain.
@@ -28,6 +28,7 @@ This policy explains what happens to your data when you play "Local LLM Tycoon",
 | Google Play Games account identifier, received at sign-in, and the Unity player ID linked to it | Sign-in, restoring your progress, support (the player ID is shown in Options) | Unity Authentication |
 | Game save: progress, in-game currencies, items, purchase entitlements, a log of chip grants, play-time and clock checks | Cloud save and restore, cheat detection | Your device and Unity Cloud Save (an area players cannot write to directly) |
 | Device check: the fingerprint (SHA-256) of the app's signing certificate and the name of the app store that installed the game | Detect modified or unofficial copies of the game | Inside the game save |
+| Device session: an app install ID (a random value created when the game is installed, not a hardware ID) and the device model name | Let one account play on one device at a time and tell you which device it is playing on (app functionality, security) | Your device (the install ID only) and Unity Cloud Save (an area players cannot write to directly) |
 | Cheat-check records: type and time of detected violations, warning count, suspension status, highest income rate seen | Fair play, account suspension | Unity Cloud Save |
 | Purchase records: product, order ID, purchase time, a one-way hash of the purchase token, verification result | Deliver purchases once, prevent fraud, handle refunds | Unity Cloud Save and Cloud Code. The purchase token is sent to Google Play only to verify the purchase; we keep only its hash. |
 | Live-ops records: redeemed coupons, mail and event rewards you claimed | Deliver rewards once | Unity Cloud Save |
@@ -85,7 +86,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 # 개인정보 처리방침 — Local LLM Tycoon
 
 **배포사:** One More Box ("당사")
-**시행일:** 2026년 12월 5일
+**시행일:** 2026년 12월 6일
 **문의:** onemoreboxplz@gmail.com · 부산광역시 사상구 가야대로284번길 12, 3-105
 
 이 방침은 안드로이드(Google Play)용 온라인 방치형/타이쿤 게임 "Local LLM Tycoon"을 플레이할 때 데이터가 어떻게 다뤄지는지 설명합니다. 쉽고 짧게 작성했습니다.
@@ -106,6 +107,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 | 로그인 때 받는 Google Play 게임즈 계정 식별자와 이에 연결된 Unity 플레이어 ID | 로그인, 진행 상황 복원, 고객 지원(플레이어 ID는 옵션에 표시) | Unity Authentication |
 | 게임 세이브: 진행 상황, 게임 내 재화, 아이템, 구매 권리, 칩 지급 기록, 플레이 시간과 시계 검사 값 | 클라우드 저장·복원, 부정행위 검사 | 기기와 Unity Cloud Save(플레이어가 직접 쓸 수 없는 영역) |
 | 기기 검사 정보: 앱 서명 인증서의 지문(SHA-256), 게임을 설치한 앱 스토어 이름 | 변조되었거나 비공식 경로로 배포된 게임 확인 | 게임 세이브 안 |
+| 기기 세션 정보: 앱 설치 ID(게임 설치 때 만든 무작위 값, 하드웨어 ID 아님), 기기 모델명 | 한 계정이 한 번에 한 기기에서만 플레이하도록 관리하고, 어느 기기에서 플레이 중인지 안내(앱 기능, 보안) | 기기(설치 ID만)와 Unity Cloud Save(플레이어가 직접 쓸 수 없는 영역) |
 | 부정행위 검사 기록: 확인된 위반의 종류와 시각, 경고 횟수, 정지 여부, 관측된 최고 수익 속도 | 공정한 플레이, 계정 정지 | Unity Cloud Save |
 | 구매 기록: 상품, 주문 ID, 구매 시각, 구매 토큰의 단방향 해시, 검증 결과 | 구매 상품을 한 번만 지급, 부정 결제 방지, 환불 처리 | Unity Cloud Save와 Cloud Code. 구매 토큰은 결제 확인을 위해 Google Play에만 보내며, 당사는 해시만 보관합니다. |
 | 운영 기록: 사용한 쿠폰, 받은 우편·이벤트 보상 | 보상을 한 번만 지급 | Unity Cloud Save |
