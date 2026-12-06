@@ -1,0 +1,81 @@
+---
+title: "Privacy Policy (Français) — Local LLM Tycoon"
+---
+
+> Ceci est une traduction fournie à titre de commodité. En cas de divergence avec la version anglaise, la version anglaise prévaut. [English](../privacy-policy)
+
+# Politique de confidentialité — Local LLM Tycoon
+
+**Éditeur :** One More Box (« nous »)
+**Date d'entrée en vigueur :** 5 décembre 2026
+**Contact :** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
+
+Cette politique explique ce qu'il advient de vos données lorsque vous jouez à « Local LLM Tycoon », un jeu en ligne de type idle/tycoon pour Android (Google Play). Nous la gardons courte et claire.
+
+## 1. En bref
+- Vous vous connectez avec Google Play Games. Notre serveur de jeu (Unity Gaming Services) attribue un identifiant de joueur à votre compte.
+- Le jeu nécessite une connexion Internet. Votre progression est conservée sur votre appareil et sur notre serveur de jeu, afin de pouvoir être restaurée sur un nouvel appareil et vérifiée pour détecter la triche.
+- Notre serveur vérifie la progression envoyée afin de détecter la triche. Si de la triche est détectée, votre progression est restaurée à un état antérieur avec un avertissement ; la seconde fois, le compte est suspendu.
+- Les achats sont gérés par Google Play. Nous vérifions chaque achat auprès de Google et conservons les enregistrements de commande. Nous ne voyons jamais les données de votre carte.
+- Les publicités sont diffusées par Google AdMob, qui peut collecter des données sur l'appareil (section 5).
+- Nous n'utilisons aucun SDK d'analyse et nous ne vendons pas de données personnelles.
+- Vous pouvez supprimer votre compte dans le jeu : Options > Supprimer le compte (Options > Delete account).
+
+## 2. Données que nous traitons
+
+| Données | Finalité | Lieu de conservation |
+|---|---|---|
+| Identifiant du compte Google Play Games, reçu lors de la connexion, et identifiant de joueur Unity qui lui est associé | Connexion, restauration de votre progression, assistance (l'identifiant de joueur est affiché dans les Options) | Unity Authentication |
+| Sauvegarde de jeu : progression, monnaies du jeu, objets, droits d'achat, journal des attributions de jetons, vérifications du temps de jeu et de l'horloge | Sauvegarde et restauration dans le cloud, détection de la triche | Votre appareil et Unity Cloud Save (une zone dans laquelle les joueurs ne peuvent pas écrire directement) |
+| Vérification de l'appareil : l'empreinte (SHA-256) du certificat de signature de l'application et le nom de la boutique d'applications qui a installé le jeu | Détecter les copies modifiées ou non officielles du jeu | Dans la sauvegarde de jeu |
+| Enregistrements de vérification anti-triche : type et date des infractions détectées, nombre d'avertissements, statut de suspension, taux de revenu le plus élevé observé | Jeu équitable, suspension de compte | Unity Cloud Save |
+| Enregistrements d'achat : produit, identifiant de commande, date d'achat, empreinte (hash) à sens unique du jeton d'achat, résultat de la vérification | Livrer les achats une seule fois, prévenir la fraude, traiter les remboursements | Unity Cloud Save et Cloud Code. Le jeton d'achat est envoyé à Google Play uniquement pour vérifier l'achat ; nous n'en conservons que l'empreinte. |
+| Enregistrements d'exploitation en direct : coupons utilisés, courriers et récompenses d'événements que vous avez réclamés | Livrer les récompenses une seule fois | Unity Cloud Save |
+| Paramètres : langue, volume, vibration, fréquence d'images | Mémoriser vos paramètres | Votre appareil uniquement |
+
+**Ce que nous ne collectons pas :** votre nom, votre adresse e-mail, votre numéro de téléphone, vos contacts, votre localisation précise, vos photos, ni les données du microphone ou de l'appareil photo. Nous ne recevons pas l'adresse e-mail de votre compte Google.
+
+## 3. Prestataires de services
+- **Unity Technologies** (Unity Gaming Services : Authentication, Cloud Save, Cloud Code) exploite notre serveur de jeu et conserve pour notre compte les données de la section 2.
+- **Google** fournit la connexion Google Play Games, Google Play Billing et la vérification des achats (Google Play Developer API), ainsi que les publicités AdMob.
+- **Vérification de l'heure :** pour empêcher la triche par modification de l'horloge, le jeu lit l'heure actuelle dans l'en-tête de réponse d'une adresse web de Google ou de Cloudflare. Comme pour toute requête web, cela leur montre votre adresse IP ; aucune donnée de jeu n'est envoyée et nous ne recevons rien en retour.
+
+Chaque prestataire traite les données conformément à sa propre politique de confidentialité et à ses propres conditions. Nous ne partageons des données avec eux que dans la mesure nécessaire aux finalités ci-dessus.
+
+## 4. Paiements
+Les achats intégrés sont traités par Google Play Billing, conformément à la politique de confidentialité de Google. Nous ne recevons jamais les données de votre carte ni de paiement. La monnaie virtuelle (« Jetons ») et l'argent du jeu n'ont aucune valeur dans le monde réel et ne peuvent pas être échangés contre de l'argent. Si un achat est remboursé ou annulé, les objets qu'il a livrés peuvent être retirés du jeu.
+
+## 5. Publicités
+Nous affichons des publicités avec récompense via Google AdMob. Google peut collecter, selon ses propres politiques : l'identifiant publicitaire de votre appareil, des informations sur l'appareil et le système d'exploitation, l'adresse IP, la localisation approximative et les données d'interaction avec les publicités. Les achats « sans publicité » vous permettent d'obtenir les récompenses publicitaires sans regarder de publicités.
+
+**Vos choix :**
+- **Android :** Paramètres > Google > Annonces (ou Paramètres > Confidentialité > Annonces) : réinitialiser ou supprimer votre identifiant publicitaire et refuser la personnalisation des annonces.
+- **EEE/Royaume-Uni :** nous affichons un formulaire de consentement (Google UMP) lorsque cela est requis. Vous pouvez modifier votre choix à tout moment dans Options > « Confidentialité / Consentement publicitaire » (Options > "Privacy / Ad consent"), ou en nous contactant.
+
+## 6. Conservation et suppression
+- **Compte, sauvegarde et enregistrements de vérification anti-triche :** conservés tant que votre compte existe. Lorsque vous supprimez votre compte (Options > Supprimer le compte (Options > Delete account), ou par e-mail), votre compte Unity est supprimé et Unity supprime les données qui y sont associées, y compris votre sauvegarde cloud, selon la procédure de suppression d'Unity. Le jeu supprime également sa copie sur votre appareil. La suppression est définitive : les jetons, le personnel et les autres objets de ce compte ne peuvent pas être restaurés.
+- **Enregistrements d'achat** (identifiant de commande, produit, date, statut de remboursement) : conservés pendant 5 ans, même après la suppression du compte, comme l'exige la loi coréenne sur la protection des consommateurs dans le commerce électronique (Act on Consumer Protection in Electronic Commerce) pour les enregistrements relatifs aux contrats, aux paiements et à la fourniture. Les enregistrements relatifs aux réclamations ou litiges de consommateurs sont conservés pendant 3 ans. Passé ce délai, ils sont supprimés.
+- **Paramètres sur votre appareil :** supprimés lorsque vous désinstallez le jeu.
+
+## 7. Vos droits
+Selon votre lieu de résidence, vous pouvez disposer de droits d'accès, de rectification, d'effacement, de limitation ou de portabilité de vos données personnelles, d'opposition au traitement et de retrait du consentement :
+- **UE/Royaume-Uni (RGPD/GDPR) :** les droits ci-dessus, ainsi que le droit d'introduire une réclamation auprès de votre autorité de protection des données. Nous traitons les données de jeu et de compte pour fournir le jeu que vous avez demandé (contrat), et les enregistrements anti-triche et d'achat pour garantir un jeu équitable, prévenir la fraude et conserver les enregistrements légaux (intérêts légitimes et obligation légale).
+- **Californie (CCPA/CPRA) :** le droit de savoir, de supprimer, de rectifier, et de refuser la « vente » ou le « partage » d'informations personnelles. Nous ne vendons pas de données personnelles ; notre fournisseur de publicité peut « partager » des données publicitaires, et vous pouvez vous y opposer comme décrit à la section 5.
+- **Corée (PIPA) :** le droit d'accéder à vos informations personnelles, de les rectifier, de les supprimer et de suspendre leur traitement.
+
+Vous pouvez supprimer votre compte vous-même dans les Options. Pour toute autre demande, contactez-nous à onemoreboxplz@gmail.com en indiquant l'identifiant de joueur affiché dans les Options. Nous répondrons dans le délai exigé par la loi.
+
+## 8. Transferts internationaux
+Unity et Google peuvent traiter des données dans des pays autres que le vôtre (par exemple les États-Unis ou des pays de l'UE). Ils fournissent des garanties en vertu de leurs propres conditions, telles que des clauses contractuelles types.
+
+## 9. Sécurité
+Les données sont transmises aux serveurs d'Unity via des connexions chiffrées. Les sauvegardes sont scellées contre toute altération, et le serveur conserve la copie de référence dans une zone dans laquelle les joueurs ne peuvent pas écrire. Aucune méthode n'est sûre à 100 %, nous ne pouvons donc pas garantir une sécurité absolue.
+
+## 10. Enfants
+Ce jeu s'adresse à un public général et n'est pas destiné aux enfants de moins de 13 ans (COPPA) ni de moins de 14 ans en Corée. Nous ne collectons pas sciemment de données personnelles les concernant. Si vous pensez que les données d'un enfant nous sont parvenues, contactez onemoreboxplz@gmail.com et nous les supprimerons.
+
+## 11. Modifications de cette politique
+Nous pouvons mettre à jour cette politique. Nous modifierons la date d'entrée en vigueur et, pour les changements importants, publierons un avis dans le jeu ou sur la page de la boutique.
+
+## 12. Contact
+One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
