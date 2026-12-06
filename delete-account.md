@@ -1,0 +1,49 @@
+---
+title: "Delete your account — Local LLM Tycoon"
+---
+
+# Delete your Local LLM Tycoon account
+
+**Developer:** One More Box · **App:** Local LLM Tycoon (Google Play)
+
+## In the game (fastest)
+1. Open the game and tap **Options** (gear icon).
+2. Tap **Delete account**, then tap it again to confirm.
+3. Your account and cloud save are deleted and the game closes.
+
+## Without the game
+If the game is no longer installed, email **onemoreboxplz@gmail.com** with the subject "Delete account" and the player ID shown in Options (if you have it). We delete the account within 30 days and reply when it is done.
+
+## What is deleted
+- Your Unity player account and the Google Play Games link to it
+- Your cloud save: progress, chips, items, staff, purchase entitlements
+- Cheat-check records and live-ops records (coupons, mail, event rewards)
+
+## What is kept
+- **Purchase records** (order ID, product, time, refund status) for 5 years, and records of consumer complaints or disputes for 3 years, as required by Korea's Act on Consumer Protection in Electronic Commerce. Then they are deleted.
+
+Deletion is permanent and cannot be undone. Details: [Privacy Policy](privacy-policy).
+
+---
+
+# Local LLM Tycoon 계정 삭제
+
+**개발자:** One More Box · **앱:** Local LLM Tycoon (Google Play)
+
+## 게임 안에서 (가장 빠름)
+1. 게임을 열고 **옵션**(톱니바퀴)을 누릅니다.
+2. **계정 삭제**를 누르고, 한 번 더 눌러 확인합니다.
+3. 계정과 클라우드 세이브가 삭제되고 게임이 닫힙니다.
+
+## 게임 없이
+게임을 지웠다면 **onemoreboxplz@gmail.com**으로 제목 "계정 삭제"와 함께 (알고 있다면) 옵션에 표시된 플레이어 ID를 보내 주세요. 30일 안에 삭제하고 완료되면 답장드립니다.
+
+## 삭제되는 것
+- Unity 플레이어 계정과 연결된 Google Play 게임즈 정보
+- 클라우드 세이브: 진행 상황, 칩, 아이템, 직원, 구매 권리
+- 부정행위 검사 기록, 라이브 운영 기록(쿠폰, 우편, 이벤트 보상)
+
+## 남는 것
+- **구매 기록**(주문 ID, 상품, 시각, 환불 여부)은 5년, 소비자 불만·분쟁 기록은 3년 보관합니다(전자상거래법). 그 뒤 삭제합니다.
+
+삭제는 영구적이며 되돌릴 수 없습니다. 자세한 내용: [개인정보처리방침](privacy-policy).
