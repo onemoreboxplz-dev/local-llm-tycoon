@@ -7,7 +7,7 @@ title: "Privacy Policy (繁體中文) — Local LLM Tycoon"
 # 隱私權政策 — Local LLM Tycoon
 
 **發行者：** One More Box（以下稱「我們」）
-**生效日期：** 2026 年 12 月 5 日
+**生效日期：** 2026 年 12 月 6 日
 **聯絡方式：** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 本政策說明您在遊玩「Local LLM Tycoon」（一款適用於 Android（Google Play）的線上放置／經營模擬遊戲）時，您的資料會如何處理。我們力求簡短、淺白。
@@ -28,6 +28,7 @@ title: "Privacy Policy (繁體中文) — Local LLM Tycoon"
 | 登入時取得的 Google Play Games 帳號識別碼，以及與其連結的 Unity 玩家 ID | 登入、還原您的進度、客戶支援（玩家 ID 會顯示於選項中） | Unity Authentication |
 | 遊戲存檔：進度、遊戲內貨幣、道具、購買權益、籌碼發放紀錄、遊玩時間與時鐘檢查 | 雲端存檔與還原、作弊偵測 | 您的裝置與 Unity Cloud Save（玩家無法直接寫入的區域） |
 | 裝置檢查：應用程式簽署憑證的指紋（SHA-256）以及安裝本遊戲的應用程式商店名稱 | 偵測遭修改或非官方的遊戲副本 | 遊戲存檔內 |
+| 裝置工作階段：應用程式安裝 ID（安裝遊戲時產生的隨機值，並非硬體 ID）以及裝置型號名稱 | 讓一個帳號同一時間只在一台裝置上遊玩，並告訴您目前在哪台裝置上遊玩（應用程式功能、安全性） | 您的裝置（僅安裝 ID）與 Unity Cloud Save（玩家無法直接寫入的區域） |
 | 作弊檢查紀錄：偵測到的違規類型與時間、警告次數、停權狀態、曾偵測到的最高收益速率 | 公平遊戲、帳號停權 | Unity Cloud Save |
 | 購買紀錄：商品、訂單 ID、購買時間、購買權杖（purchase token）的單向雜湊值、驗證結果 | 確保購買項目僅發放一次、防止詐欺、處理退款 | Unity Cloud Save 與 Cloud Code。購買權杖僅為驗證購買而傳送至 Google Play；我們只保留其雜湊值。 |
 | 營運活動紀錄：已兌換的優惠券、您已領取的郵件與活動獎勵 | 確保獎勵僅發放一次 | Unity Cloud Save |
