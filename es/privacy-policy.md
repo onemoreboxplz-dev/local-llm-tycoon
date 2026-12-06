@@ -7,7 +7,7 @@ title: "Privacy Policy (Español) — Local LLM Tycoon"
 # Política de privacidad — Local LLM Tycoon
 
 **Editor:** One More Box («nosotros»)
-**Fecha de entrada en vigor:** 5 de diciembre de 2026
+**Fecha de entrada en vigor:** 6 de diciembre de 2026
 **Contacto:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 Esta política explica qué sucede con sus datos cuando usted juega a «Local LLM Tycoon», un juego en línea de tipo idle/tycoon para Android (Google Play). La mantenemos breve y clara.
@@ -28,6 +28,7 @@ Esta política explica qué sucede con sus datos cuando usted juega a «Local LL
 | Identificador de la cuenta de Google Play Games, recibido al iniciar sesión, y el ID de jugador de Unity vinculado a ella | Inicio de sesión, restauración de su progreso, soporte (el ID de jugador se muestra en Opciones) | Unity Authentication |
 | Partida guardada: progreso, monedas del juego, objetos, derechos de compra, un registro de concesiones de fichas, tiempo de juego y comprobaciones del reloj | Guardado y restauración en la nube, detección de trampas | Su dispositivo y Unity Cloud Save (un área en la que los jugadores no pueden escribir directamente) |
 | Comprobación del dispositivo: la huella digital (SHA-256) del certificado de firma de la aplicación y el nombre de la tienda de aplicaciones que instaló el juego | Detectar copias modificadas o no oficiales del juego | Dentro de la partida guardada |
+| Sesión del dispositivo: un ID de instalación de la aplicación (un valor aleatorio creado al instalar el juego, no un ID de hardware) y el nombre del modelo del dispositivo | Que una cuenta juegue en un solo dispositivo a la vez e indicarle en qué dispositivo se está jugando (funcionalidad de la aplicación, seguridad) | Su dispositivo (solo el ID de instalación) y Unity Cloud Save (un área en la que los jugadores no pueden escribir directamente) |
 | Registros de comprobación de trampas: tipo y momento de las infracciones detectadas, número de advertencias, estado de suspensión, mayor tasa de ingresos observada | Juego limpio, suspensión de cuentas | Unity Cloud Save |
 | Registros de compra: producto, ID de pedido, momento de la compra, un hash unidireccional del token de compra, resultado de la verificación | Entregar las compras una sola vez, prevenir el fraude, gestionar reembolsos | Unity Cloud Save y Cloud Code. El token de compra se envía a Google Play únicamente para verificar la compra; solo conservamos su hash. |
 | Registros de operaciones en vivo: cupones canjeados, correo y recompensas de eventos que usted reclamó | Entregar las recompensas una sola vez | Unity Cloud Save |
