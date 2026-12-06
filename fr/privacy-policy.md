@@ -7,7 +7,7 @@ title: "Privacy Policy (Français) — Local LLM Tycoon"
 # Politique de confidentialité — Local LLM Tycoon
 
 **Éditeur :** One More Box (« nous »)
-**Date d'entrée en vigueur :** 5 décembre 2026
+**Date d'entrée en vigueur :** 6 décembre 2026
 **Contact :** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 Cette politique explique ce qu'il advient de vos données lorsque vous jouez à « Local LLM Tycoon », un jeu en ligne de type idle/tycoon pour Android (Google Play). Nous la gardons courte et claire.
@@ -28,6 +28,7 @@ Cette politique explique ce qu'il advient de vos données lorsque vous jouez à 
 | Identifiant du compte Google Play Games, reçu lors de la connexion, et identifiant de joueur Unity qui lui est associé | Connexion, restauration de votre progression, assistance (l'identifiant de joueur est affiché dans les Options) | Unity Authentication |
 | Sauvegarde de jeu : progression, monnaies du jeu, objets, droits d'achat, journal des attributions de jetons, vérifications du temps de jeu et de l'horloge | Sauvegarde et restauration dans le cloud, détection de la triche | Votre appareil et Unity Cloud Save (une zone dans laquelle les joueurs ne peuvent pas écrire directement) |
 | Vérification de l'appareil : l'empreinte (SHA-256) du certificat de signature de l'application et le nom de la boutique d'applications qui a installé le jeu | Détecter les copies modifiées ou non officielles du jeu | Dans la sauvegarde de jeu |
+| Session de l'appareil : un identifiant d'installation de l'application (une valeur aléatoire créée à l'installation du jeu, pas un identifiant matériel) et le nom du modèle de l'appareil | Faire en sorte qu'un compte ne joue que sur un appareil à la fois et vous indiquer sur quel appareil il joue (fonctionnement de l'application, sécurité) | Votre appareil (l'identifiant d'installation uniquement) et Unity Cloud Save (une zone dans laquelle les joueurs ne peuvent pas écrire directement) |
 | Enregistrements de vérification anti-triche : type et date des infractions détectées, nombre d'avertissements, statut de suspension, taux de revenu le plus élevé observé | Jeu équitable, suspension de compte | Unity Cloud Save |
 | Enregistrements d'achat : produit, identifiant de commande, date d'achat, empreinte (hash) à sens unique du jeton d'achat, résultat de la vérification | Livrer les achats une seule fois, prévenir la fraude, traiter les remboursements | Unity Cloud Save et Cloud Code. Le jeton d'achat est envoyé à Google Play uniquement pour vérifier l'achat ; nous n'en conservons que l'empreinte. |
 | Enregistrements d'exploitation en direct : coupons utilisés, courriers et récompenses d'événements que vous avez réclamés | Livrer les récompenses une seule fois | Unity Cloud Save |
