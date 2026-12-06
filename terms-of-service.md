@@ -2,6 +2,8 @@
 title: "Terms of Service — Local LLM Tycoon"
 ---
 
+> Other languages: [日本語](ja/terms-of-service) · [繁體中文](zh-tw/terms-of-service) · [Deutsch](de/terms-of-service) · [Français](fr/terms-of-service) · [Español](es/terms-of-service)
+
 # Terms of Service — Local LLM Tycoon
 
 **Publisher:** One More Box ("we", "us")

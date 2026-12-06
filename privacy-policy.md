@@ -2,6 +2,8 @@
 title: "Privacy Policy — Local LLM Tycoon"
 ---
 
+> Other languages: [日本語](ja/privacy-policy) · [繁體中文](zh-tw/privacy-policy) · [Deutsch](de/privacy-policy) · [Français](fr/privacy-policy) · [Español](es/privacy-policy)
+
 # Privacy Policy — Local LLM Tycoon
 
 **Publisher:** One More Box ("we", "us")

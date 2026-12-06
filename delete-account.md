@@ -2,6 +2,8 @@
 title: "Delete your account — Local LLM Tycoon"
 ---
 
+> Other languages: [日本語](ja/delete-account) · [繁體中文](zh-tw/delete-account) · [Deutsch](de/delete-account) · [Français](fr/delete-account) · [Español](es/delete-account)
+
 # Delete your Local LLM Tycoon account
 
 **Developer:** One More Box · **App:** Local LLM Tycoon (Google Play)
