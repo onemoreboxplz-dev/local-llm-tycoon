@@ -35,7 +35,7 @@ Esta política explica qué sucede con sus datos cuando usted juega a «Local LL
 | Registros de operaciones en vivo: cupones canjeados, correo y recompensas de eventos que usted reclamó | Entregar las recompensas una sola vez | Unity Cloud Save |
 | Ajustes: idioma, volumen, vibración, velocidad de fotogramas | Recordar sus ajustes | Solo su dispositivo |
 
-**Lo que no recopilamos:** su nombre, dirección de correo electrónico, número de teléfono, contactos, ubicación precisa, fotos, ni datos del micrófono o de la cámara. No recibimos la dirección de correo electrónico de su cuenta de Google.
+**Lo que no recopilamos:** su número de teléfono, contactos, ubicación precisa, fotos, ni datos del micrófono o de la cámara. Su nombre y su dirección de correo electrónico no se guardan en el juego ni en su partida; solo se transmiten dentro del token de inicio de sesión cuando usa su cuenta de Google (sección 1).
 
 ## 3. Proveedores de servicios
 - **Unity Technologies** (Unity Gaming Services: Authentication, Cloud Save, Cloud Code) opera nuestro servidor de juego y almacena en nuestro nombre los datos de la sección 2.
