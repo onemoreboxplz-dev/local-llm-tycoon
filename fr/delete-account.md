@@ -23,5 +23,6 @@ Si le jeu n'est plus installé, envoyez un e-mail à **onemoreboxplz@gmail.com**
 
 ## Ce qui est conservé
 - Les **enregistrements d'achat** (identifiant de commande, produit, date, statut de remboursement) pendant 5 ans, et les enregistrements de réclamations ou litiges de consommateurs pendant 3 ans, comme l'exige la loi coréenne sur la protection des consommateurs dans le commerce électronique (Act on Consumer Protection in Electronic Commerce). Ils sont ensuite supprimés.
+- Les **cas de vérification anti-triche** (uniquement si une sauvegarde a paru inhabituelle) sont conservés séparément du compte et supprimés après 90 jours, la prochaine fois que notre liste de cas est ouverte ou mise à jour, ou plus tôt à votre demande.
 
 La suppression est définitive et ne peut pas être annulée. Détails : [Politique de confidentialité](privacy-policy).
