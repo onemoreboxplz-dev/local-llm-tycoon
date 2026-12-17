@@ -7,7 +7,7 @@ title: "Terms of Service — Local LLM Tycoon"
 # Terms of Service — Local LLM Tycoon
 
 **Publisher:** One More Box ("we", "us")
-**Effective date:** December 5, 2026
+**Effective date:** December 17, 2026
 **Contact:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 By downloading or playing "Local LLM Tycoon" (working title, "the Game"), you agree to these terms. If you do not agree, please do not use the Game.
@@ -32,7 +32,7 @@ You agree not to:
 - exploit bugs or glitches, especially to obtain paid items for free, and you should report them to us instead;
 - reverse engineer, decompile or extract the Game's code or assets, except where the law allows;
 - copy, resell or redistribute the Game, or use it for any unlawful purpose.
-We may disable features or limit access if you breach these rules, as far as the law allows. The Game is online and our server checks uploaded progress: the first detected violation restores your last verified save with a warning, and a second one permanently suspends the account. If you think a suspension is a mistake, contact us with the player ID shown in Options.
+We may disable features or limit access if you breach these rules, as far as the law allows. The Game is online and our server checks uploaded progress: if a save looks unusual, your last verified save is restored and you see a notice with a case number. We keep a record of what happened around it (see the Privacy Policy). No account is suspended automatically: a person reviews the record and decides whether the account is suspended for a time or permanently. Your purchases are kept. If you think a notice or a suspension is a mistake, email us with the case number, or with the player ID shown in Options.
 
 ## 6. The Game is fiction
 Local LLM Tycoon is a work of fiction and satire. Its dark web, cryptocurrency, tax and other in-game mechanics are jokes and game systems, not advice. Nothing in the Game is financial, investment, tax, legal or technical advice, and it does not encourage any illegal activity. Do not make real-life decisions based on it.
@@ -60,7 +60,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 # 이용약관 — Local LLM Tycoon
 
 **배포사:** One More Box ("당사")
-**시행일:** 2026년 12월 5일
+**시행일:** 2026년 12월 17일
 **문의:** onemoreboxplz@gmail.com · 부산광역시 사상구 가야대로284번길 12, 3-105
 
 "Local LLM Tycoon"(가제, "본 게임")을 다운로드하거나 플레이하면 이 약관에 동의한 것으로 봅니다. 동의하지 않으시면 본 게임을 이용하지 마세요.
@@ -85,7 +85,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 - 버그나 오류를 악용하는 행위(특히 유료 아이템을 무료로 얻는 행위). 발견 시 당사에 제보해 주세요.
 - 법이 허용하는 경우를 제외하고, 리버스 엔지니어링, 디컴파일, 코드·리소스 추출을 하는 행위
 - 본 게임을 복제, 재판매, 재배포하거나 불법적인 목적으로 사용하는 행위
-이 규칙을 위반하면 법이 허용하는 범위에서 기능을 비활성화하거나 이용을 제한할 수 있습니다. 본 게임은 온라인 게임이며 서버가 업로드된 진행 상황을 검사합니다. 처음 위반이 확인되면 경고와 함께 마지막으로 확인된 세이브로 되돌리고, 두 번째에는 계정을 영구 정지합니다. 정지가 잘못되었다고 생각되면 옵션에 표시된 플레이어 ID와 함께 문의해 주세요.
+이 규칙을 위반하면 법이 허용하는 범위에서 기능을 비활성화하거나 이용을 제한할 수 있습니다. 본 게임은 온라인 게임이며 서버가 업로드된 진행 상황을 검사합니다. 세이브에 평소와 다른 점이 있으면 마지막으로 확인된 세이브로 되돌리고, 사건 번호가 적힌 안내를 보여 드립니다. 이때의 전후 상황을 기록으로 남깁니다(개인정보 처리방침 참고). 계정을 자동으로 정지하지 않으며, 담당자가 기록을 확인한 뒤 일정 기간 또는 영구 정지 여부를 결정합니다. 구매하신 내역은 유지됩니다. 안내나 정지가 잘못되었다고 생각되면 사건 번호 또는 옵션에 표시된 플레이어 ID를 적어 이메일로 문의해 주세요.
 
 ## 6. 본 게임은 허구입니다
 Local LLM Tycoon은 허구이자 풍자 작품입니다. 게임 속 다크웹, 암호화폐, 세금 등의 요소는 농담이자 게임 시스템이며 조언이 아닙니다. 본 게임의 어떤 내용도 금융, 투자, 세무, 법률, 기술 자문이 아니며 불법 행위를 권장하지 않습니다. 현실의 판단을 본 게임에 근거하지 마세요.

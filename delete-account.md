@@ -23,6 +23,7 @@ If the game is no longer installed, email **onemoreboxplz@gmail.com** with the s
 
 ## What is kept
 - **Purchase records** (order ID, product, time, refund status) for 5 years, and records of consumer complaints or disputes for 3 years, as required by Korea's Act on Consumer Protection in Electronic Commerce. Then they are deleted.
+- **Cheat-check cases** (only if a save ever looked unusual) are stored apart from the account and deleted after 90 days, the next time our case list is opened or updated, or sooner if you ask us.
 
 Deletion is permanent and cannot be undone. Details: [Privacy Policy](privacy-policy).
 
@@ -47,5 +48,6 @@ Deletion is permanent and cannot be undone. Details: [Privacy Policy](privacy-po
 
 ## 남는 것
 - **구매 기록**(주문 ID, 상품, 시각, 환불 여부)은 5년, 소비자 불만·분쟁 기록은 3년 보관합니다(전자상거래법). 그 뒤 삭제합니다.
+- **부정행위 확인 사건**(세이브에 이상한 점이 있었던 경우만)은 계정과 따로 보관하며, 90일이 지나면 당사가 사건 목록을 다음에 열거나 갱신할 때 삭제합니다. 요청하시면 더 일찍 삭제합니다.
 
 삭제는 영구적이며 되돌릴 수 없습니다. 자세한 내용: [개인정보처리방침](privacy-policy).
