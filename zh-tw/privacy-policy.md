@@ -7,15 +7,15 @@ title: "Privacy Policy (繁體中文) — Local LLM Tycoon"
 # 隱私權政策 — Local LLM Tycoon
 
 **發行者：** One More Box（以下稱「我們」）
-**生效日期：** 2026 年 12 月 6 日
+**生效日期：** 2026 年 12 月 17 日
 **聯絡方式：** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 本政策說明您在遊玩「Local LLM Tycoon」（一款適用於 Android（Google Play）的線上放置／經營模擬遊戲）時，您的資料會如何處理。我們力求簡短、淺白。
 
 ## 1. 重點摘要
-- 您透過 Google Play Games 登入。我們的遊戲伺服器（Unity Gaming Services）會為您的帳號指派一個玩家 ID。
+- 您透過 Google Play Games 或 Google 帳號登入。使用 Google 帳號時，Google 也會傳送包含您的電子郵件地址、姓名與個人資料相片連結的登入權杖。該權杖僅用於確認登入，遊戲不會儲存這些資料。我們的遊戲伺服器（Unity Gaming Services）會為您的帳號指派一個玩家 ID。
 - 本遊戲需要網際網路連線。您的進度會儲存在您的裝置與我們的遊戲伺服器上，以便在新裝置上還原，並供作弊檢查之用。
-- 我們的伺服器會檢查上傳的進度是否有作弊情形。若偵測到作弊，您的進度將被回溯並收到警告；第二次發生時，帳號將被停權。
+- 我們的伺服器會檢查上傳的進度是否有作弊情形。若出現異常，您的進度會回到最後一次檢查過的存檔，並顯示警告。我們不會自動停權任何帳號：由專人先檢視紀錄再決定。您可以附上通知中的案件編號，以電子郵件提出申訴。
 - 購買由 Google Play 處理。我們會向 Google 驗證每筆購買，並保存訂單紀錄。我們不會看到您的信用卡資料。
 - 廣告由 Google AdMob 提供，其可能蒐集裝置資料（第 5 節）。
 - 我們不使用任何分析 SDK，也不出售個人資料。
@@ -25,11 +25,12 @@ title: "Privacy Policy (繁體中文) — Local LLM Tycoon"
 
 | 資料 | 目的 | 儲存位置 |
 |---|---|---|
-| 登入時取得的 Google Play Games 帳號識別碼，以及與其連結的 Unity 玩家 ID | 登入、還原您的進度、客戶支援（玩家 ID 會顯示於選項中） | Unity Authentication |
+| 登入時取得的 Google Play Games 或 Google 帳號識別碼，以及與其連結的 Unity 玩家 ID | 登入、還原您的進度、客戶支援（玩家 ID 會顯示於選項中） | Unity Authentication |
 | 遊戲存檔：進度、遊戲內貨幣、道具、購買權益、籌碼發放紀錄、遊玩時間與時鐘檢查 | 雲端存檔與還原、作弊偵測 | 您的裝置與 Unity Cloud Save（玩家無法直接寫入的區域） |
 | 裝置檢查：應用程式簽署憑證的指紋（SHA-256）以及安裝本遊戲的應用程式商店名稱 | 偵測遭修改或非官方的遊戲副本 | 遊戲存檔內 |
 | 裝置工作階段：應用程式安裝 ID（安裝遊戲時產生的隨機值，並非硬體 ID）以及裝置型號名稱 | 讓一個帳號同一時間只在一台裝置上遊玩，並告訴您目前在哪台裝置上遊玩（應用程式功能、安全性） | 您的裝置（僅安裝 ID）與 Unity Cloud Save（玩家無法直接寫入的區域） |
-| 作弊檢查紀錄：偵測到的違規類型與時間、警告次數、停權狀態、曾偵測到的最高收益速率 | 公平遊戲、帳號停權 | Unity Cloud Save |
+| 作弊檢查紀錄：偵測到的違規類型與時間、警告次數、停權狀態、曾偵測到的最高收益速率、最近 20 次上傳的主要數值（金錢、籌碼、遊玩時間） | 公平遊戲、帳號停權 | Unity Cloud Save |
+| 作弊檢查案件（僅在存檔出現異常時）：玩家 ID、之前約 20 次與之後最多 10 次上傳的主要數值、該次上傳的籌碼明細、前 48 小時的購買與已領取獎勵（商品與時間）、應用程式版本、安裝來源、簽署憑證開頭、裝置型號與部分工作階段 ID、我們的決定與備註 | 讓專人在決定前查核經過，並更正錯誤 | Unity Cloud Save（僅我們的伺服器可讀取的區域） |
 | 購買紀錄：商品、訂單 ID、購買時間、購買權杖（purchase token）的單向雜湊值、驗證結果 | 確保購買項目僅發放一次、防止詐欺、處理退款 | Unity Cloud Save 與 Cloud Code。購買權杖僅為驗證購買而傳送至 Google Play；我們只保留其雜湊值。 |
 | 營運活動紀錄：已兌換的優惠券、您已領取的郵件與活動獎勵 | 確保獎勵僅發放一次 | Unity Cloud Save |
 | 設定：語言、音量、震動、畫面更新率 | 記住您的設定 | 僅儲存於您的裝置 |
@@ -38,7 +39,7 @@ title: "Privacy Policy (繁體中文) — Local LLM Tycoon"
 
 ## 3. 服務供應商
 - **Unity Technologies**（Unity Gaming Services：Authentication、Cloud Save、Cloud Code）代我們營運遊戲伺服器，並儲存第 2 節所列資料。
-- **Google** 提供 Google Play Games 登入、Google Play Billing 與購買驗證（Google Play Developer API），以及 AdMob 廣告。
+- **Google** 提供 Google Play Games 與 Google 帳號登入、Google Play Billing 與購買驗證（Google Play Developer API），以及 AdMob 廣告。
 - **時間檢查：** 為防止更改時鐘作弊，遊戲會從 Google 或 Cloudflare 網址的回應標頭讀取目前時間。如同任何網路請求，這會使對方看到您的 IP 位址；不會傳送任何遊戲資料，我們也不會因此收到任何資料。
 
 各供應商依其各自的隱私權政策與條款處理資料。我們僅在上述目的所需的範圍內與其共享資料。
@@ -55,6 +56,7 @@ App 內購買由 Google Play Billing 依據 Google 的隱私權政策處理。�
 
 ## 6. 保存期間與刪除
 - **帳號、存檔與作弊檢查紀錄：** 於您的帳號存續期間保存。當您刪除帳號時（選項 > 刪除帳號（Options > Delete account），或寄電子郵件給我們），您的 Unity 帳號將被刪除，Unity 會依其刪除程序刪除與之連結的資料，包括您的雲端存檔。遊戲也會移除您裝置上的副本。刪除是永久性的：該帳號中的籌碼、員工及其他項目均無法還原。
+- **作弊檢查案件：** 自最後一筆紀錄起滿 90 天後，於我們下次開啟或更新案件清單時刪除。案件與您的帳號分開保存，因此刪除帳號不會立即移除；您可以要求我們刪除。
 - **購買紀錄**（訂單 ID、商品、時間、退款狀態）：依韓國《電子商務消費者保護法》（Act on Consumer Protection in Electronic Commerce）對契約、付款及供給紀錄的要求，即使在帳號刪除後仍保存 5 年。消費者申訴或爭議紀錄保存 3 年。期滿後即予刪除。
 - **您裝置上的設定：** 於您解除安裝遊戲時移除。
 

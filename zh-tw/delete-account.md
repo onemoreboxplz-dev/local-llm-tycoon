@@ -23,5 +23,6 @@ title: "Delete your account (繁體中文) — Local LLM Tycoon"
 
 ## 將被保留的資料
 - **購買紀錄**（訂單 ID、商品、時間、退款狀態）保存 5 年，消費者申訴或爭議紀錄保存 3 年，此為韓國《電子商務消費者保護法》（Act on Consumer Protection in Electronic Commerce）所要求。期滿後即予刪除。
+- **作弊檢查案件**（僅在存檔曾出現異常時）與帳號分開保存，滿 90 天後於我們下次開啟或更新案件清單時刪除；您也可要求提前刪除。
 
 刪除是永久性的，無法復原。詳情請見：[隱私權政策](privacy-policy)。
