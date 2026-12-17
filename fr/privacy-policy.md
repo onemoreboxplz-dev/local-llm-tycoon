@@ -35,7 +35,7 @@ Cette politique explique ce qu'il advient de vos données lorsque vous jouez à 
 | Enregistrements d'exploitation en direct : coupons utilisés, courriers et récompenses d'événements que vous avez réclamés | Livrer les récompenses une seule fois | Unity Cloud Save |
 | Paramètres : langue, volume, vibration, fréquence d'images | Mémoriser vos paramètres | Votre appareil uniquement |
 
-**Ce que nous ne collectons pas :** votre nom, votre adresse e-mail, votre numéro de téléphone, vos contacts, votre localisation précise, vos photos, ni les données du microphone ou de l'appareil photo. Nous ne recevons pas l'adresse e-mail de votre compte Google.
+**Ce que nous ne collectons pas :** votre numéro de téléphone, vos contacts, votre localisation précise, vos photos, ni les données du microphone ou de l'appareil photo. Votre nom et votre adresse e-mail ne sont conservés ni dans le jeu ni dans votre sauvegarde ; ils sont seulement transmis dans le jeton de connexion lorsque vous utilisez votre compte Google (section 1).
 
 ## 3. Prestataires de services
 - **Unity Technologies** (Unity Gaming Services : Authentication, Cloud Save, Cloud Code) exploite notre serveur de jeu et conserve pour notre compte les données de la section 2.
