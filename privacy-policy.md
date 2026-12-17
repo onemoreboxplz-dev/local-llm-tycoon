@@ -35,7 +35,7 @@ This policy explains what happens to your data when you play "Local LLM Tycoon",
 | Live-ops records: redeemed coupons, mail and event rewards you claimed | Deliver rewards once | Unity Cloud Save |
 | Settings: language, volume, vibration, frame rate | Remember your settings | Your device only |
 
-**What we do not collect:** your name, email address, phone number, contacts, precise location, photos, or microphone or camera data. We do not receive the email address of your Google account.
+**What we do not collect:** your phone number, contacts, precise location, photos, or microphone or camera data. Your name and email address are not kept in the game or in your save; they only pass through, inside the sign-in token, when you use your Google account (section 1).
 
 ## 3. Service providers
 - **Unity Technologies** (Unity Gaming Services: Authentication, Cloud Save, Cloud Code) runs our game server and stores the data in section 2 on our behalf.
@@ -116,7 +116,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 | 운영 기록: 사용한 쿠폰, 받은 우편·이벤트 보상 | 보상을 한 번만 지급 | Unity Cloud Save |
 | 설정: 언어, 음량, 진동, 프레임 레이트 | 설정 기억 | 기기에만 저장 |
 
-**수집하지 않는 정보:** 이름, 이메일 주소, 전화번호, 연락처, 정밀 위치, 사진, 마이크·카메라 데이터. 당사는 Google 계정의 이메일 주소를 받지 않습니다.
+**수집하지 않는 정보:** 전화번호, 연락처, 정밀 위치, 사진, 마이크·카메라 데이터. 이름과 이메일 주소는 게임이나 세이브에 저장하지 않으며, Google 계정으로 로그인할 때 로그인 확인 정보에 담겨 전달되기만 합니다(1항).
 
 ## 3. 수탁·제공 업체
 - **Unity Technologies**(Unity Gaming Services: Authentication, Cloud Save, Cloud Code)가 당사의 게임 서버를 운영하며, 2항의 정보를 당사를 대신해 보관합니다.
