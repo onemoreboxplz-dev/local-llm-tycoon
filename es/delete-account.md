@@ -23,5 +23,6 @@ Si el juego ya no está instalado, envíe un correo electrónico a **onemoreboxp
 
 ## Qué se conserva
 - Los **registros de compra** (ID de pedido, producto, fecha y hora, estado del reembolso) durante 5 años, y los registros de reclamaciones o disputas de consumidores durante 3 años, según lo exige la Ley de Protección del Consumidor en el Comercio Electrónico de Corea (Act on Consumer Protection in Electronic Commerce). Después se eliminan.
+- Los **casos de comprobación de trampas** (solo si una partida pareció inusual) se guardan aparte de la cuenta y se eliminan pasados 90 días, la próxima vez que se abra o actualice nuestra lista de casos, o antes si nos lo pide.
 
 La eliminación es permanente y no se puede deshacer. Detalles: [Política de privacidad](privacy-policy).

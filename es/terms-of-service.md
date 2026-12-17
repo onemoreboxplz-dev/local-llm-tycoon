@@ -7,7 +7,7 @@ title: "Terms of Service (Español) — Local LLM Tycoon"
 # Términos del servicio — Local LLM Tycoon
 
 **Editor:** One More Box («nosotros»)
-**Fecha de entrada en vigor:** 5 de diciembre de 2026
+**Fecha de entrada en vigor:** 17 de diciembre de 2026
 **Contacto:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 Al descargar o jugar a «Local LLM Tycoon» (título provisional, «el Juego»), usted acepta estos términos. Si no está de acuerdo, no utilice el Juego.
@@ -33,7 +33,7 @@ Usted se compromete a no:
 - aplicar ingeniería inversa, descompilar o extraer el código o los recursos del Juego, salvo cuando la ley lo permita;
 - copiar, revender o redistribuir el Juego, ni utilizarlo con fines ilícitos.
 
-Podemos desactivar funciones o limitar el acceso si usted incumple estas reglas, en la medida en que la ley lo permita. El Juego es en línea y nuestro servidor comprueba el progreso cargado: la primera infracción detectada restaura su última partida verificada con una advertencia, y la segunda suspende la cuenta de forma permanente. Si cree que una suspensión es un error, póngase en contacto con nosotros indicando el ID de jugador que se muestra en Opciones.
+Podemos desactivar funciones o limitar el acceso si usted incumple estas reglas, en la medida en que la ley lo permita. El Juego es en línea y nuestro servidor comprueba el progreso cargado: si una partida parece inusual, se restaura su última partida verificada y usted ve un aviso con un número de caso. Guardamos un registro de lo ocurrido antes y después (consulte la Política de privacidad). Ninguna cuenta se suspende automáticamente: una persona revisa el registro y decide si la cuenta se suspende por un tiempo o de forma permanente. Sus compras se conservan. Si cree que un aviso o una suspensión es un error, escríbanos por correo electrónico con el número de caso o con el ID de jugador que se muestra en Opciones.
 
 ## 6. El Juego es ficción
 Local LLM Tycoon es una obra de ficción y sátira. Sus mecánicas de dark web, criptomonedas, impuestos y otras dentro del juego son bromas y sistemas de juego, no consejos. Nada en el Juego constituye asesoramiento financiero, de inversión, fiscal, jurídico o técnico, ni fomenta ninguna actividad ilegal. No tome decisiones en la vida real basándose en él.
