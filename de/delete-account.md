@@ -23,5 +23,6 @@ Wenn das Spiel nicht mehr installiert ist, senden Sie eine E-Mail an **onemorebo
 
 ## Was aufbewahrt wird
 - **Kaufdaten** (Bestell-ID, Produkt, Zeitpunkt, Erstattungsstatus) werden 5 Jahre lang aufbewahrt, Aufzeichnungen über Verbraucherbeschwerden oder Streitigkeiten 3 Jahre lang, wie es das koreanische Gesetz zum Verbraucherschutz im elektronischen Geschäftsverkehr (Act on Consumer Protection in Electronic Commerce) verlangt. Danach werden sie gelöscht.
+- **Betrugsprüfungsfälle** (nur wenn ein Spielstand ungewöhnlich wirkte) werden getrennt vom Konto gespeichert und nach 90 Tagen gelöscht, wenn unsere Fallliste das nächste Mal geöffnet oder aktualisiert wird, oder früher auf Ihre Anfrage.
 
 Die Löschung ist endgültig und kann nicht rückgängig gemacht werden. Einzelheiten: [Datenschutzerklärung](privacy-policy).

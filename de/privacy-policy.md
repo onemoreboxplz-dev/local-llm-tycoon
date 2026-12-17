@@ -7,15 +7,15 @@ title: "Privacy Policy (Deutsch) — Local LLM Tycoon"
 # Datenschutzerklärung — Local LLM Tycoon
 
 **Herausgeber:** One More Box („wir“, „uns“)
-**Gültig ab:** 6. Dezember 2026
+**Gültig ab:** 17. Dezember 2026
 **Kontakt:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 Diese Erklärung beschreibt, was mit Ihren Daten geschieht, wenn Sie „Local LLM Tycoon“ spielen, ein Online-Idle-/Tycoon-Spiel für Android (Google Play). Wir halten sie kurz und verständlich.
 
 ## 1. Die Kurzfassung
-- Sie melden sich mit Google Play Games an. Unser Spielserver (Unity Gaming Services) weist Ihrem Konto eine Spieler-ID zu.
+- Sie melden sich mit Google Play Games oder mit Ihrem Google-Konto an. Bei einem Google-Konto sendet Google zusätzlich ein Anmeldetoken mit Ihrer E-Mail-Adresse, Ihrem Namen und dem Link zu Ihrem Profilbild. Es dient nur zur Prüfung der Anmeldung; das Spiel speichert diese Angaben nicht. Unser Spielserver (Unity Gaming Services) weist Ihrem Konto eine Spieler-ID zu.
 - Das Spiel benötigt eine Internetverbindung. Ihr Fortschritt wird auf Ihrem Gerät und auf unserem Spielserver gespeichert, damit er auf einem neuen Gerät wiederhergestellt und auf Betrug geprüft werden kann.
-- Unser Server prüft hochgeladenen Fortschritt auf Betrug. Wird Betrug festgestellt, wird Ihr Fortschritt mit einer Warnung zurückgesetzt; beim zweiten Mal wird das Konto gesperrt.
+- Unser Server prüft hochgeladenen Fortschritt auf Betrug. Wirkt etwas ungewöhnlich, wird Ihr Fortschritt auf den letzten geprüften Spielstand zurückgesetzt, und Sie sehen eine Warnung. Kein Konto wird automatisch gesperrt: Eine Person sieht sich zuerst die Aufzeichnung an und entscheidet. Sie können per E-Mail mit der im Hinweis angezeigten Fallnummer Einspruch einlegen.
 - Käufe werden von Google Play abgewickelt. Wir prüfen jeden Kauf bei Google und bewahren Bestellunterlagen auf. Ihre Kartendaten sehen wir nie.
 - Werbung wird von Google AdMob ausgeliefert, das Gerätedaten erfassen kann (Abschnitt 5).
 - Wir setzen kein Analyse-SDK ein und verkaufen keine personenbezogenen Daten.
@@ -25,11 +25,12 @@ Diese Erklärung beschreibt, was mit Ihren Daten geschieht, wenn Sie „Local LL
 
 | Daten | Zweck | Speicherort |
 |---|---|---|
-| Kennung des Google-Play-Games-Kontos, die bei der Anmeldung empfangen wird, und die damit verknüpfte Unity-Spieler-ID | Anmeldung, Wiederherstellung Ihres Fortschritts, Support (die Spieler-ID wird in den Optionen angezeigt) | Unity Authentication |
+| Kennung des Google-Play-Games- oder Google-Kontos, die bei der Anmeldung empfangen wird, und die damit verknüpfte Unity-Spieler-ID | Anmeldung, Wiederherstellung Ihres Fortschritts, Support (die Spieler-ID wird in den Optionen angezeigt) | Unity Authentication |
 | Spielstand: Fortschritt, Spielwährungen, Gegenstände, Kaufansprüche, ein Protokoll der Chip-Gutschriften, Spielzeit- und Uhrzeitprüfungen | Cloud-Speicherung und Wiederherstellung, Betrugserkennung | Ihr Gerät und Unity Cloud Save (ein Bereich, in den Spieler nicht direkt schreiben können) |
 | Geräteprüfung: der Fingerabdruck (SHA-256) des Signaturzertifikats der App und der Name des App-Stores, über den das Spiel installiert wurde | Erkennung veränderter oder inoffizieller Kopien des Spiels | Im Spielstand |
 | Gerätesitzung: eine App-Installations-ID (ein bei der Installation des Spiels erzeugter Zufallswert, keine Hardware-ID) und der Modellname des Geräts | Damit ein Konto jeweils nur auf einem Gerät spielt und Ihnen angezeigt wird, auf welchem Gerät gespielt wird (App-Funktionalität, Sicherheit) | Ihr Gerät (nur die Installations-ID) und Unity Cloud Save (ein Bereich, in den Spieler nicht direkt schreiben können) |
-| Betrugsprüfungsdaten: Art und Zeitpunkt festgestellter Verstöße, Anzahl der Verwarnungen, Sperrstatus, höchste beobachtete Einkommensrate | Fairplay, Kontosperrung | Unity Cloud Save |
+| Betrugsprüfungsdaten: Art und Zeitpunkt festgestellter Verstöße, Anzahl der Verwarnungen, Sperrstatus, höchste beobachtete Einkommensrate, wichtige Werte Ihrer letzten 20 Uploads (Geld, Chips, Spielzeit) | Fairplay, Kontosperrung | Unity Cloud Save |
+| Betrugsprüfungsfall, nur wenn ein Spielstand ungewöhnlich wirkt: Spieler-ID, wichtige Werte von etwa 20 Uploads davor und bis zu 10 danach, die Chip-Einträge dieses Uploads, Käufe und abgeholte Belohnungen der 48 Stunden davor (Produkt und Zeitpunkt), App-Version, Installationsquelle, Anfang des Signaturzertifikats, Gerätemodell und ein Teil der Sitzungs-ID, unsere Entscheidung und eine Notiz | Damit eine Person vor einer Entscheidung prüfen kann, was geschah, und Fehler korrigiert werden | Unity Cloud Save (ein Bereich, den nur unser Server lesen kann) |
 | Kaufdaten: Produkt, Bestell-ID, Kaufzeitpunkt, ein Einweg-Hash des Kauf-Tokens, Prüfergebnis | Einmalige Auslieferung von Käufen, Betrugsprävention, Bearbeitung von Rückerstattungen | Unity Cloud Save und Cloud Code. Das Kauf-Token wird nur zur Überprüfung des Kaufs an Google Play gesendet; wir speichern nur dessen Hash. |
 | Live-Ops-Daten: eingelöste Gutscheine, von Ihnen abgeholte Nachrichten und Event-Belohnungen | Einmalige Auslieferung von Belohnungen | Unity Cloud Save |
 | Einstellungen: Sprache, Lautstärke, Vibration, Bildrate | Speichern Ihrer Einstellungen | Nur auf Ihrem Gerät |
@@ -38,7 +39,7 @@ Diese Erklärung beschreibt, was mit Ihren Daten geschieht, wenn Sie „Local LL
 
 ## 3. Dienstleister
 - **Unity Technologies** (Unity Gaming Services: Authentication, Cloud Save, Cloud Code) betreibt in unserem Auftrag unseren Spielserver und speichert die Daten aus Abschnitt 2.
-- **Google** stellt die Anmeldung über Google Play Games, Google Play Billing und die Kaufprüfung (Google Play Developer API) sowie AdMob-Werbung bereit.
+- **Google** stellt die Anmeldung über Google Play Games und das Google-Konto, Google Play Billing und die Kaufprüfung (Google Play Developer API) sowie AdMob-Werbung bereit.
 - **Zeitprüfung:** Um Betrug durch Uhrmanipulation zu verhindern, liest das Spiel die aktuelle Uhrzeit aus dem Antwort-Header einer Google- oder Cloudflare-Webadresse. Wie bei jeder Webanfrage wird dadurch Ihre IP-Adresse für diese Anbieter sichtbar; es werden keine Spieldaten gesendet, und wir erhalten dadurch nichts.
 
 Jeder Anbieter verarbeitet Daten nach seiner eigenen Datenschutzerklärung und seinen eigenen Bedingungen. Wir geben Daten nur insoweit an sie weiter, wie es für die oben genannten Zwecke erforderlich ist.
@@ -55,6 +56,7 @@ Wir zeigen Belohnungswerbung über Google AdMob an. Google kann nach seinen eige
 
 ## 6. Speicherdauer und Löschung
 - **Konto, Spielstand und Betrugsprüfungsdaten:** werden aufbewahrt, solange Ihr Konto besteht. Wenn Sie Ihr Konto löschen (Optionen > Konto löschen (Options > Delete account) oder per E-Mail an uns), wird Ihr Unity-Konto gelöscht, und Unity löscht die damit verknüpften Daten, einschließlich Ihres Cloud-Spielstands, nach dem Löschverfahren von Unity. Das Spiel entfernt außerdem seine Kopie von Ihrem Gerät. Die Löschung ist endgültig: Chips, Mitarbeiter und andere Gegenstände dieses Kontos können nicht wiederhergestellt werden.
+- **Betrugsprüfungsfälle:** Sobald seit dem letzten Eintrag 90 Tage vergangen sind, werden sie gelöscht, wenn unsere Fallliste das nächste Mal geöffnet oder aktualisiert wird. Sie werden getrennt von Ihrem Konto gespeichert; das Löschen des Kontos entfernt sie daher nicht sofort. Sie können uns bitten, sie zu löschen.
 - **Kaufdaten** (Bestell-ID, Produkt, Zeitpunkt, Erstattungsstatus): werden 5 Jahre lang aufbewahrt, auch nach der Kontolöschung, wie es für Aufzeichnungen über Verträge, Zahlung und Lieferung nach dem koreanischen Gesetz zum Verbraucherschutz im elektronischen Geschäftsverkehr (Act on Consumer Protection in Electronic Commerce) erforderlich ist. Aufzeichnungen über Verbraucherbeschwerden oder Streitigkeiten werden 3 Jahre lang aufbewahrt. Danach werden sie gelöscht.
 - **Einstellungen auf Ihrem Gerät:** werden entfernt, wenn Sie das Spiel deinstallieren.
 

@@ -7,7 +7,7 @@ title: "Terms of Service (Deutsch) — Local LLM Tycoon"
 # Nutzungsbedingungen — Local LLM Tycoon
 
 **Herausgeber:** One More Box („wir“, „uns“)
-**Gültig ab:** 5. Dezember 2026
+**Gültig ab:** 17. Dezember 2026
 **Kontakt:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 Mit dem Herunterladen oder Spielen von „Local LLM Tycoon“ (Arbeitstitel, „das Spiel“) erklären Sie sich mit diesen Bedingungen einverstanden. Wenn Sie nicht einverstanden sind, nutzen Sie das Spiel bitte nicht.
@@ -33,7 +33,7 @@ Sie verpflichten sich, Folgendes zu unterlassen:
 - den Code oder die Assets des Spiels zurückzuentwickeln (Reverse Engineering), zu dekompilieren oder zu extrahieren, soweit das Gesetz dies nicht erlaubt;
 - das Spiel zu kopieren, weiterzuverkaufen oder weiterzuverbreiten oder es für rechtswidrige Zwecke zu nutzen.
 
-Wenn Sie gegen diese Regeln verstoßen, dürfen wir Funktionen deaktivieren oder den Zugang einschränken, soweit das Gesetz es erlaubt. Das Spiel ist online, und unser Server prüft hochgeladenen Fortschritt: Beim ersten festgestellten Verstoß wird Ihr letzter verifizierter Spielstand mit einer Warnung wiederhergestellt, beim zweiten Verstoß wird das Konto dauerhaft gesperrt. Wenn Sie glauben, dass eine Sperrung ein Irrtum ist, kontaktieren Sie uns mit der in den Optionen angezeigten Spieler-ID.
+Wenn Sie gegen diese Regeln verstoßen, dürfen wir Funktionen deaktivieren oder den Zugang einschränken, soweit das Gesetz es erlaubt. Das Spiel ist online, und unser Server prüft hochgeladenen Fortschritt: Wirkt ein Spielstand ungewöhnlich, wird Ihr letzter verifizierter Spielstand wiederhergestellt, und Sie sehen einen Hinweis mit einer Fallnummer. Wir speichern, was davor und danach geschah (siehe Datenschutzerklärung). Kein Konto wird automatisch gesperrt: Eine Person prüft die Aufzeichnung und entscheidet, ob das Konto zeitweise oder dauerhaft gesperrt wird. Ihre Käufe bleiben erhalten. Wenn Sie einen Hinweis oder eine Sperrung für einen Irrtum halten, schreiben Sie uns eine E-Mail mit der Fallnummer oder der in den Optionen angezeigten Spieler-ID.
 
 ## 6. Das Spiel ist Fiktion
 Local LLM Tycoon ist ein Werk der Fiktion und Satire. Die Darknet-, Kryptowährungs-, Steuer- und sonstigen Spielmechaniken im Spiel sind Scherze und Spielsysteme, keine Ratschläge. Nichts im Spiel stellt eine Finanz-, Anlage-, Steuer-, Rechts- oder technische Beratung dar, und nichts darin ermutigt zu rechtswidrigen Handlungen. Treffen Sie keine Entscheidungen im realen Leben auf Grundlage des Spiels.
