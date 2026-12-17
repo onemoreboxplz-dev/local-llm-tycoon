@@ -35,7 +35,7 @@ Diese Erklärung beschreibt, was mit Ihren Daten geschieht, wenn Sie „Local LL
 | Live-Ops-Daten: eingelöste Gutscheine, von Ihnen abgeholte Nachrichten und Event-Belohnungen | Einmalige Auslieferung von Belohnungen | Unity Cloud Save |
 | Einstellungen: Sprache, Lautstärke, Vibration, Bildrate | Speichern Ihrer Einstellungen | Nur auf Ihrem Gerät |
 
-**Was wir nicht erheben:** Ihren Namen, Ihre E-Mail-Adresse, Telefonnummer, Kontakte, Ihren genauen Standort, Fotos oder Mikrofon- bzw. Kameradaten. Die E-Mail-Adresse Ihres Google-Kontos erhalten wir nicht.
+**Was wir nicht erheben:** Ihre Telefonnummer, Kontakte, Ihren genauen Standort, Fotos oder Mikrofon- bzw. Kameradaten. Ihr Name und Ihre E-Mail-Adresse werden weder im Spiel noch in Ihrem Spielstand gespeichert; sie werden nur im Anmeldetoken übermittelt, wenn Sie Ihr Google-Konto verwenden (Abschnitt 1).
 
 ## 3. Dienstleister
 - **Unity Technologies** (Unity Gaming Services: Authentication, Cloud Save, Cloud Code) betreibt in unserem Auftrag unseren Spielserver und speichert die Daten aus Abschnitt 2.
