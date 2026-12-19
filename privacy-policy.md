@@ -7,7 +7,7 @@ title: "Privacy Policy — Local LLM Tycoon"
 # Privacy Policy — Local LLM Tycoon
 
 **Publisher:** One More Box ("we", "us")
-**Effective date:** December 17, 2026
+**Effective date:** December 19, 2026
 **Contact:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 This policy explains what happens to your data when you play "Local LLM Tycoon", an online idle/tycoon game for Android (Google Play). We keep it short and plain.
@@ -40,6 +40,7 @@ This policy explains what happens to your data when you play "Local LLM Tycoon",
 ## 3. Service providers
 - **Unity Technologies** (Unity Gaming Services: Authentication, Cloud Save, Cloud Code) runs our game server and stores the data in section 2 on our behalf.
 - **Google** provides Google Play Games and Google account sign-in, Google Play Billing and purchase verification (Google Play Developer API), and AdMob ads.
+- **Google Firebase Cloud Messaging** delivers notices from the developer, only if you turned on news notifications. Your phone gets a Firebase registration token and joins a topic for your language; Google keeps this token to deliver the notices. We do not receive it and nothing else about you is sent. Turning the notifications off leaves the topic.
 - **Time check:** to stop clock cheating, the game reads the current time from the response header of a Google or Cloudflare web address. Like any web request this shows them your IP address; no game data is sent and we receive nothing from it.
 
 Each provider processes data under its own privacy policy and terms. We share data with them only as needed for the purposes above.
@@ -88,7 +89,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 # 개인정보 처리방침 — Local LLM Tycoon
 
 **배포사:** One More Box ("당사")
-**시행일:** 2026년 12월 17일
+**시행일:** 2026년 12월 19일
 **문의:** onemoreboxplz@gmail.com · 부산광역시 사상구 가야대로284번길 12, 3-105
 
 이 방침은 안드로이드(Google Play)용 온라인 방치형/타이쿤 게임 "Local LLM Tycoon"을 플레이할 때 데이터가 어떻게 다뤄지는지 설명합니다. 쉽고 짧게 작성했습니다.
@@ -121,6 +122,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 ## 3. 수탁·제공 업체
 - **Unity Technologies**(Unity Gaming Services: Authentication, Cloud Save, Cloud Code)가 당사의 게임 서버를 운영하며, 2항의 정보를 당사를 대신해 보관합니다.
 - **Google**은 Google Play 게임즈와 Google 계정 로그인, Google Play 결제와 결제 확인(Google Play Developer API), AdMob 광고를 제공합니다.
+- **Google Firebase 클라우드 메시징**은 소식 알림을 켠 경우에만 개발자 공지를 전달합니다. 폰은 Firebase 등록 토큰을 받고 내 언어의 공지 주제에 가입하며, Google이 공지 전달을 위해 이 토큰을 보관합니다. 당사는 토큰을 받지 않고 다른 정보도 보내지 않습니다. 알림을 끄면 주제에서 빠집니다.
 - **시간 확인:** 시계 조작을 막기 위해 게임은 Google 또는 Cloudflare 웹 주소의 응답 헤더에서 현재 시각을 읽습니다. 일반 웹 요청처럼 IP 주소가 해당 업체에 전달되며, 게임 정보는 보내지 않고 당사가 받는 정보도 없습니다.
 
 각 업체는 자체 개인정보 처리방침과 약관에 따라 정보를 처리합니다. 당사는 위 목적에 필요한 범위에서만 정보를 제공합니다.
