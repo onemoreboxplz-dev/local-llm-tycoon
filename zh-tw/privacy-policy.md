@@ -7,7 +7,7 @@ title: "Privacy Policy (繁體中文) — Local LLM Tycoon"
 # 隱私權政策 — Local LLM Tycoon
 
 **發行者：** One More Box（以下稱「我們」）
-**生效日期：** 2026 年 12 月 17 日
+**生效日期：** 2026 年 12 月 19 日
 **聯絡方式：** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 本政策說明您在遊玩「Local LLM Tycoon」（一款適用於 Android（Google Play）的線上放置／經營模擬遊戲）時，您的資料會如何處理。我們力求簡短、淺白。
@@ -40,6 +40,7 @@ title: "Privacy Policy (繁體中文) — Local LLM Tycoon"
 ## 3. 服務供應商
 - **Unity Technologies**（Unity Gaming Services：Authentication、Cloud Save、Cloud Code）代我們營運遊戲伺服器，並儲存第 2 節所列資料。
 - **Google** 提供 Google Play Games 與 Google 帳號登入、Google Play Billing 與購買驗證（Google Play Developer API），以及 AdMob 廣告。
+- **Google Firebase 雲端通訊**僅在您開啟消息通知時傳送開發者公告。您的手機會取得 Firebase 註冊權杖並加入您語言的公告主題，Google 會為傳送公告而保存此權杖。我們不會取得權杖，也不會傳送其他任何關於您的資訊。關閉通知即會退出該主題。
 - **時間檢查：** 為防止更改時鐘作弊，遊戲會從 Google 或 Cloudflare 網址的回應標頭讀取目前時間。如同任何網路請求，這會使對方看到您的 IP 位址；不會傳送任何遊戲資料，我們也不會因此收到任何資料。
 
 各供應商依其各自的隱私權政策與條款處理資料。我們僅在上述目的所需的範圍內與其共享資料。
