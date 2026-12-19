@@ -7,7 +7,7 @@ title: "Privacy Policy (Français) — Local LLM Tycoon"
 # Politique de confidentialité — Local LLM Tycoon
 
 **Éditeur :** One More Box (« nous »)
-**Date d'entrée en vigueur :** 17 décembre 2026
+**Date d'entrée en vigueur :** 19 décembre 2026
 **Contact :** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 Cette politique explique ce qu'il advient de vos données lorsque vous jouez à « Local LLM Tycoon », un jeu en ligne de type idle/tycoon pour Android (Google Play). Nous la gardons courte et claire.
@@ -40,6 +40,7 @@ Cette politique explique ce qu'il advient de vos données lorsque vous jouez à 
 ## 3. Prestataires de services
 - **Unity Technologies** (Unity Gaming Services : Authentication, Cloud Save, Cloud Code) exploite notre serveur de jeu et conserve pour notre compte les données de la section 2.
 - **Google** fournit la connexion Google Play Games et la connexion par compte Google, Google Play Billing et la vérification des achats (Google Play Developer API), ainsi que les publicités AdMob.
+- **Google Firebase Cloud Messaging** transmet les annonces du développeur, uniquement si tu as activé les notifications de nouvelles. Ton téléphone reçoit un jeton d'enregistrement Firebase et rejoint un sujet pour ta langue ; Google conserve ce jeton pour transmettre les annonces. Nous ne le recevons pas et rien d'autre te concernant n'est envoyé. Désactiver les notifications fait quitter le sujet.
 - **Vérification de l'heure :** pour empêcher la triche par modification de l'horloge, le jeu lit l'heure actuelle dans l'en-tête de réponse d'une adresse web de Google ou de Cloudflare. Comme pour toute requête web, cela leur montre votre adresse IP ; aucune donnée de jeu n'est envoyée et nous ne recevons rien en retour.
 
 Chaque prestataire traite les données conformément à sa propre politique de confidentialité et à ses propres conditions. Nous ne partageons des données avec eux que dans la mesure nécessaire aux finalités ci-dessus.
