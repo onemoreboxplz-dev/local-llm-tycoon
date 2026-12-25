@@ -7,7 +7,7 @@ title: "Privacy Policy — Local LLM Tycoon"
 # Privacy Policy — Local LLM Tycoon
 
 **Publisher:** One More Box ("we", "us")
-**Effective date:** December 19, 2026
+**Effective date:** December 25, 2026
 **Contact:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 This policy explains what happens to your data when you play "Local LLM Tycoon", an online idle/tycoon game for Android (Google Play). We keep it short and plain.
@@ -19,6 +19,7 @@ This policy explains what happens to your data when you play "Local LLM Tycoon",
 - Purchases are handled by Google Play. We check each purchase with Google and keep order records. We never see your card details.
 - Ads are served by Google AdMob, which may collect device data (section 5).
 - We use no analytics SDK and we do not sell personal data.
+- Rankings are optional. If you join, other players see the name you picked and your score. You can leave at any time.
 - You can delete your account in the game: Options > Delete account.
 
 ## 2. Data we process
@@ -33,9 +34,12 @@ This policy explains what happens to your data when you play "Local LLM Tycoon",
 | Cheat-check case, only when a save looks wrong: the player ID, key figures of about 20 uploads before it and up to 10 after it, the chip entries of that upload, purchases and claimed rewards of the 48 hours before (product and time), app version, installer, signing certificate prefix, device model and part of the session ID, our decision and a note | So that a person can check what happened before deciding, and correct mistakes | Unity Cloud Save (an area only our server can read) |
 | Purchase records: product, order ID, purchase time, a one-way hash of the purchase token, verification result | Deliver purchases once, prevent fraud, handle refunds | Unity Cloud Save and Cloud Code. The purchase token is sent to Google Play only to verify the purchase; we keep only its hash. |
 | Live-ops records: redeemed coupons, mail and event rewards you claimed | Deliver rewards once | Unity Cloud Save |
+| Rankings, only if you join: the name you pick (it does not have to be your real name), your daily and weekly scores, your places and prizes | Show the rankings, deliver prizes, check scores for cheating. **Other players can see your name and your score.** They never see your account or player ID | Unity Cloud Save (an area only our server can write to) |
 | Settings: language, volume, vibration, frame rate | Remember your settings | Your device only |
 
 **What we do not collect:** your phone number, contacts, precise location, photos, or microphone or camera data. Your name and email address are not kept in the game or in your save; they only pass through, inside the sign-in token, when you use your Google account (section 1).
+
+Pictures you take with the photo button in the game are made on your device and saved in its gallery. They leave your device only when you press Share, and they go to the app you choose; we do not receive them.
 
 ## 3. Service providers
 - **Unity Technologies** (Unity Gaming Services: Authentication, Cloud Save, Cloud Code) runs our game server and stores the data in section 2 on our behalf.
@@ -49,6 +53,8 @@ Each provider processes data under its own privacy policy and terms. We share da
 In-app purchases are processed by Google Play Billing under Google's privacy policy. We never receive your card or payment details. Virtual currency ("Chips") and in-game cash have no real-world value and cannot be exchanged for money. If a purchase is refunded or cancelled, the items it delivered may be removed from the game.
 
 ## 5. Ads
+**Right now ads are closed:** since version 1.1.0 (build 17) the game does not start the ad service, so this section applies only to older versions and after we reopen ads. We will say so in the game or on the store page before that.
+
 We show rewarded ads through Google AdMob. Google may collect, under its own policies: your device advertising ID, device and OS information, IP address, approximate location, and ad interaction data. The "ad-free" purchases let you get ad rewards without watching ads.
 
 **Your choices:**
@@ -57,6 +63,7 @@ We show rewarded ads through Google AdMob. Google may collect, under its own pol
 
 ## 6. Retention and deletion
 - **Account, save and cheat-check records:** kept while your account exists. When you delete your account (Options > Delete account, or by emailing us), your Unity account is deleted and Unity deletes the data linked to it, including your cloud save, following Unity's deletion process. The game also removes its copy from your device. Deletion is permanent: chips, staff and other items in that account cannot be restored.
+- **Rankings:** if you leave the ranking or delete your account, your name and your scores of the open days and weeks are taken out of the tables. Your own records are cleared when your ranking is next opened or updated: daily scores after about 3 weeks, results after 30 days, weekly totals after about 5 weeks. The tables of a week are deleted about 4 weeks later. A name that breaks our rules may be removed by us.
 - **Cheat-check cases:** once 90 days have passed since the last entry, they are deleted the next time our case list is opened or updated. They are stored apart from your account, so deleting the account does not remove them at once; you can ask us to delete them.
 - **Purchase records** (order ID, product, time, refund status): kept for 5 years, even after account deletion, as required for records of contracts, payment and supply under Korea's Act on Consumer Protection in Electronic Commerce. Records of consumer complaints or disputes are kept for 3 years. After that they are deleted.
 - **Settings on your device:** removed when you uninstall the game.
@@ -89,7 +96,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 # 개인정보 처리방침 — Local LLM Tycoon
 
 **배포사:** One More Box ("당사")
-**시행일:** 2026년 12월 19일
+**시행일:** 2026년 12월 25일
 **문의:** onemoreboxplz@gmail.com · 부산광역시 사상구 가야대로284번길 12, 3-105
 
 이 방침은 안드로이드(Google Play)용 온라인 방치형/타이쿤 게임 "Local LLM Tycoon"을 플레이할 때 데이터가 어떻게 다뤄지는지 설명합니다. 쉽고 짧게 작성했습니다.
@@ -101,6 +108,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 - 결제는 Google Play가 처리합니다. 당사는 결제마다 Google에 확인하고 주문 기록을 보관하며, 카드 정보는 받지 않습니다.
 - 광고는 Google AdMob이 제공하며, 기기 정보를 수집할 수 있습니다(5항).
 - 분석(애널리틱스) SDK는 사용하지 않으며, 개인정보를 판매하지 않습니다.
+- 순위 참가는 선택입니다. 참가하면 직접 정한 이름과 점수가 다른 이용자에게 보입니다. 언제든 나갈 수 있습니다.
 - 게임 안에서 계정을 삭제할 수 있습니다: 옵션 > 계정 삭제.
 
 ## 2. 처리하는 정보
@@ -115,9 +123,12 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 | 부정행위 확인 사건(저장이 이상해 보일 때만): 플레이어 ID, 직전 저장 약 20회와 직후 저장 최대 10회의 주요 수치, 그 저장의 칩 내역, 직전 48시간의 구매와 받은 보상(상품과 시각), 앱 버전, 설치 경로, 서명 인증서 앞부분, 기기 모델명과 세션 ID 일부, 당사의 결정과 메모 | 담당자가 상황을 확인한 뒤 결정하고, 잘못된 경고를 바로잡기 위함 | Unity Cloud Save(당사 서버만 읽을 수 있는 영역) |
 | 구매 기록: 상품, 주문 ID, 구매 시각, 구매 토큰의 단방향 해시, 검증 결과 | 구매 상품을 한 번만 지급, 부정 결제 방지, 환불 처리 | Unity Cloud Save와 Cloud Code. 구매 토큰은 결제 확인을 위해 Google Play에만 보내며, 당사는 해시만 보관합니다. |
 | 운영 기록: 사용한 쿠폰, 받은 우편·이벤트 보상 | 보상을 한 번만 지급 | Unity Cloud Save |
+| 순위(참가한 경우만): 직접 정한 이름(실명이 아니어도 됩니다), 매일·매주 점수, 등수와 보상 | 순위 표시, 보상 지급, 점수 부정행위 확인. **이름과 점수는 다른 이용자에게 보입니다.** 계정과 플레이어 ID는 보이지 않습니다 | Unity Cloud Save(당사 서버만 쓸 수 있는 영역) |
 | 설정: 언어, 음량, 진동, 프레임 레이트 | 설정 기억 | 기기에만 저장 |
 
 **수집하지 않는 정보:** 전화번호, 연락처, 정밀 위치, 사진, 마이크·카메라 데이터. 이름과 이메일 주소는 게임이나 세이브에 저장하지 않으며, Google 계정으로 로그인할 때 로그인 확인 정보에 담겨 전달되기만 합니다(1항).
+
+게임의 사진 버튼으로 찍은 그림은 기기에서 만들어져 기기의 갤러리에 저장됩니다. 공유 버튼을 누를 때만 기기 밖으로 나가며, 이용자가 고른 앱으로 전달됩니다. 당사는 받지 않습니다.
 
 ## 3. 수탁·제공 업체
 - **Unity Technologies**(Unity Gaming Services: Authentication, Cloud Save, Cloud Code)가 당사의 게임 서버를 운영하며, 2항의 정보를 당사를 대신해 보관합니다.
@@ -131,6 +142,8 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 인앱 결제는 Google Play 결제가 Google의 개인정보 처리방침에 따라 처리합니다. 당사는 카드 및 결제 정보를 받지 않습니다. 가상 화폐("칩")와 게임 내 현금은 현실 가치가 없으며 현금으로 교환할 수 없습니다. 결제가 환불되거나 취소되면 그 결제로 지급된 아이템이 게임에서 회수될 수 있습니다.
 
 ## 5. 광고
+**지금은 광고를 닫아 두었습니다.** 버전 1.1.0(빌드 17)부터 게임은 광고 서비스를 시작하지 않으므로, 이 항은 이전 버전과 광고를 다시 연 뒤에만 적용됩니다. 다시 열기 전에 게임 또는 스토어 페이지에 알립니다.
+
 당사는 Google AdMob을 통해 보상형 광고를 표시합니다. Google은 자체 정책에 따라 기기 광고 ID, 기기·OS 정보, IP 주소, 대략적인 위치, 광고 상호작용 데이터를 수집할 수 있습니다. "광고 제거" 상품을 구매하면 광고를 보지 않고 광고 보상을 받을 수 있습니다.
 
 **선택 방법:**
@@ -139,6 +152,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 
 ## 6. 보관 및 삭제
 - **계정, 세이브, 부정행위 검사 기록:** 계정이 있는 동안 보관합니다. 계정을 삭제하면(옵션 > 계정 삭제, 또는 이메일 요청) Unity 계정이 삭제되고, Unity는 삭제 절차에 따라 클라우드 세이브를 포함해 그 계정에 연결된 정보를 삭제합니다. 게임은 기기에 있는 사본도 지웁니다. 삭제는 영구적이며, 그 계정의 칩·직원·아이템은 복구할 수 없습니다.
+- **순위:** 순위에서 나가거나 계정을 삭제하면 아직 열려 있는 날과 주의 순위표에서 이름과 점수를 뺍니다. 본인의 기록은 다음에 순위를 열거나 갱신할 때 정리됩니다: 매일 점수는 약 3주, 결과는 30일, 주간 합계는 약 5주 뒤. 한 주의 순위표는 약 4주 뒤에 삭제합니다. 규칙에 어긋나는 이름은 당사가 지울 수 있습니다.
 - **부정행위 확인 사건:** 마지막 기록 후 90일이 지나면, 당사가 사건 목록을 다음에 열거나 갱신할 때 삭제합니다. 계정과 따로 보관하므로 계정을 삭제해도 바로 지워지지 않으며, 삭제를 요청할 수 있습니다.
 - **구매 기록**(주문 ID, 상품, 시각, 환불 상태): 「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 계약·결제·공급 기록 보존 의무에 따라 계정을 삭제한 뒤에도 5년간 보관하고, 소비자 불만 또는 분쟁 처리 기록은 3년간 보관한 후 삭제합니다.
 - **기기의 설정:** 게임을 삭제하면 함께 삭제됩니다.

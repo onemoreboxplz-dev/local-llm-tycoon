@@ -20,6 +20,7 @@ Si el juego ya no está instalado, envíe un correo electrónico a **onemoreboxp
 - Su cuenta de jugador de Unity y el vínculo con Google Play Games asociado a ella
 - Su partida guardada en la nube: progreso, fichas, objetos, personal, derechos de compra
 - Los registros de comprobación de trampas y de operaciones en vivo (cupones, correo, recompensas de eventos)
+- Su nombre y sus puntuaciones en las clasificaciones, también en las tablas de los días y semanas aún abiertos
 
 ## Qué se conserva
 - Los **registros de compra** (ID de pedido, producto, fecha y hora, estado del reembolso) durante 5 años, y los registros de reclamaciones o disputas de consumidores durante 3 años, según lo exige la Ley de Protección del Consumidor en el Comercio Electrónico de Corea (Act on Consumer Protection in Electronic Commerce). Después se eliminan.

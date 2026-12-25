@@ -20,6 +20,7 @@ Wenn das Spiel nicht mehr installiert ist, senden Sie eine E-Mail an **onemorebo
 - Ihr Unity-Spielerkonto und die damit verknüpfte Google-Play-Games-Verbindung
 - Ihr Cloud-Spielstand: Fortschritt, Chips, Gegenstände, Mitarbeiter, Kaufansprüche
 - Betrugsprüfungsdaten und Live-Ops-Daten (Gutscheine, Nachrichten, Event-Belohnungen)
+- Ihr Name und Ihre Punkte in den Ranglisten, auch in den Tabellen der noch offenen Tage und Wochen
 
 ## Was aufbewahrt wird
 - **Kaufdaten** (Bestell-ID, Produkt, Zeitpunkt, Erstattungsstatus) werden 5 Jahre lang aufbewahrt, Aufzeichnungen über Verbraucherbeschwerden oder Streitigkeiten 3 Jahre lang, wie es das koreanische Gesetz zum Verbraucherschutz im elektronischen Geschäftsverkehr (Act on Consumer Protection in Electronic Commerce) verlangt. Danach werden sie gelöscht.

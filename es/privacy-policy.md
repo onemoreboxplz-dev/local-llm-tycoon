@@ -7,7 +7,7 @@ title: "Privacy Policy (Español) — Local LLM Tycoon"
 # Política de privacidad — Local LLM Tycoon
 
 **Editor:** One More Box («nosotros»)
-**Fecha de entrada en vigor:** 19 de diciembre de 2026
+**Fecha de entrada en vigor:** 25 de diciembre de 2026
 **Contacto:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 Esta política explica qué sucede con sus datos cuando usted juega a «Local LLM Tycoon», un juego en línea de tipo idle/tycoon para Android (Google Play). La mantenemos breve y clara.
@@ -19,6 +19,7 @@ Esta política explica qué sucede con sus datos cuando usted juega a «Local LL
 - Las compras las gestiona Google Play. Verificamos cada compra con Google y conservamos los registros de pedidos. Nunca vemos los datos de su tarjeta.
 - Los anuncios los sirve Google AdMob, que puede recopilar datos del dispositivo (sección 5).
 - No utilizamos ningún SDK de análisis y no vendemos datos personales.
+- Las clasificaciones son opcionales. Si participa, los demás jugadores ven el nombre que usted eligió y su puntuación. Puede salir cuando quiera.
 - Puede eliminar su cuenta en el juego: Opciones > Eliminar cuenta (Options > Delete account).
 
 ## 2. Datos que tratamos
@@ -33,9 +34,12 @@ Esta política explica qué sucede con sus datos cuando usted juega a «Local LL
 | Caso de comprobación de trampas, solo cuando una partida parece inusual: ID de jugador, cifras principales de unas 20 cargas anteriores y hasta 10 posteriores, los movimientos de fichas de esa carga, las compras y recompensas reclamadas en las 48 horas anteriores (producto y hora), versión de la app, instalador, inicio del certificado de firma, modelo del dispositivo y parte del ID de sesión, nuestra decisión y una nota | Para que una persona pueda comprobar lo ocurrido antes de decidir y corregir errores | Unity Cloud Save (un área que solo nuestro servidor puede leer) |
 | Registros de compra: producto, ID de pedido, momento de la compra, un hash unidireccional del token de compra, resultado de la verificación | Entregar las compras una sola vez, prevenir el fraude, gestionar reembolsos | Unity Cloud Save y Cloud Code. El token de compra se envía a Google Play únicamente para verificar la compra; solo conservamos su hash. |
 | Registros de operaciones en vivo: cupones canjeados, correo y recompensas de eventos que usted reclamó | Entregar las recompensas una sola vez | Unity Cloud Save |
+| Clasificaciones, solo si participa: el nombre que elija (no tiene que ser el real), sus puntuaciones diarias y semanales, sus puestos y premios | Mostrar las clasificaciones, entregar los premios, comprobar si hay trampas en las puntuaciones. **Los demás jugadores ven su nombre y su puntuación.** No ven su cuenta ni su ID de jugador | Unity Cloud Save (un área en la que solo puede escribir nuestro servidor) |
 | Ajustes: idioma, volumen, vibración, velocidad de fotogramas | Recordar sus ajustes | Solo su dispositivo |
 
 **Lo que no recopilamos:** su número de teléfono, contactos, ubicación precisa, fotos, ni datos del micrófono o de la cámara. Su nombre y su dirección de correo electrónico no se guardan en el juego ni en su partida; solo se transmiten dentro del token de inicio de sesión cuando usa su cuenta de Google (sección 1).
+
+Las imágenes que toma con el botón de foto del juego se crean en su dispositivo y se guardan en su galería. Solo salen del dispositivo cuando pulsa Compartir, y van a la aplicación que usted elija; nosotros no las recibimos.
 
 ## 3. Proveedores de servicios
 - **Unity Technologies** (Unity Gaming Services: Authentication, Cloud Save, Cloud Code) opera nuestro servidor de juego y almacena en nuestro nombre los datos de la sección 2.
@@ -49,6 +53,8 @@ Cada proveedor trata los datos conforme a su propia política de privacidad y su
 Las compras dentro de la aplicación las procesa Google Play Billing conforme a la política de privacidad de Google. Nunca recibimos los datos de su tarjeta ni de pago. La moneda virtual («Fichas») y el dinero del juego no tienen valor en el mundo real y no pueden canjearse por dinero. Si una compra se reembolsa o se cancela, los objetos que entregó pueden retirarse del juego.
 
 ## 5. Anuncios
+**Por ahora los anuncios están cerrados:** desde la versión 1.1.0 (compilación 17) el juego no inicia el servicio de anuncios, así que esta sección solo se aplica a versiones anteriores y cuando volvamos a abrirlos. Antes lo diremos en el juego o en la página de la tienda.
+
 Mostramos anuncios con recompensa a través de Google AdMob. Google puede recopilar, conforme a sus propias políticas: el ID de publicidad de su dispositivo, información del dispositivo y del sistema operativo, la dirección IP, la ubicación aproximada y datos de interacción con los anuncios. Las compras «sin anuncios» le permiten obtener las recompensas de los anuncios sin verlos.
 
 **Sus opciones:**
@@ -57,6 +63,7 @@ Mostramos anuncios con recompensa a través de Google AdMob. Google puede recopi
 
 ## 6. Conservación y eliminación
 - **Cuenta, partida guardada y registros de comprobación de trampas:** se conservan mientras exista su cuenta. Cuando usted elimina su cuenta (Opciones > Eliminar cuenta (Options > Delete account), o por correo electrónico), su cuenta de Unity se elimina y Unity elimina los datos vinculados a ella, incluida su partida guardada en la nube, conforme al proceso de eliminación de Unity. El juego también elimina su copia de su dispositivo. La eliminación es permanente: las fichas, el personal y otros objetos de esa cuenta no pueden restaurarse.
+- **Clasificaciones:** si sale de la clasificación o elimina su cuenta, su nombre y sus puntuaciones se retiran de las tablas de los días y semanas aún abiertos. Sus propios registros se limpian la próxima vez que se abra o actualice su clasificación: puntuaciones diarias tras unas 3 semanas, resultados tras 30 días, totales semanales tras unas 5 semanas. Las tablas de una semana se eliminan unas 4 semanas después. Podemos retirar los nombres que incumplan nuestras normas.
 - **Casos de comprobación de trampas:** una vez transcurridos 90 días desde la última entrada, se eliminan la próxima vez que se abra o actualice nuestra lista de casos. Se guardan aparte de su cuenta, por lo que eliminar la cuenta no los borra de inmediato; puede pedirnos que los eliminemos.
 - **Registros de compra** (ID de pedido, producto, fecha y hora, estado del reembolso): se conservan durante 5 años, incluso después de eliminar la cuenta, según lo exige la Ley de Protección del Consumidor en el Comercio Electrónico de Corea (Act on Consumer Protection in Electronic Commerce) para los registros de contratos, pagos y suministro. Los registros de reclamaciones o disputas de consumidores se conservan durante 3 años. Transcurrido ese plazo, se eliminan.
 - **Ajustes en su dispositivo:** se eliminan cuando usted desinstala el juego.

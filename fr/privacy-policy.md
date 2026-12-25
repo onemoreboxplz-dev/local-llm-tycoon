@@ -7,7 +7,7 @@ title: "Privacy Policy (Français) — Local LLM Tycoon"
 # Politique de confidentialité — Local LLM Tycoon
 
 **Éditeur :** One More Box (« nous »)
-**Date d'entrée en vigueur :** 19 décembre 2026
+**Date d'entrée en vigueur :** 25 décembre 2026
 **Contact :** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 Cette politique explique ce qu'il advient de vos données lorsque vous jouez à « Local LLM Tycoon », un jeu en ligne de type idle/tycoon pour Android (Google Play). Nous la gardons courte et claire.
@@ -19,6 +19,7 @@ Cette politique explique ce qu'il advient de vos données lorsque vous jouez à 
 - Les achats sont gérés par Google Play. Nous vérifions chaque achat auprès de Google et conservons les enregistrements de commande. Nous ne voyons jamais les données de votre carte.
 - Les publicités sont diffusées par Google AdMob, qui peut collecter des données sur l'appareil (section 5).
 - Nous n'utilisons aucun SDK d'analyse et nous ne vendons pas de données personnelles.
+- Les classements sont facultatifs. Si vous participez, les autres joueurs voient le nom que vous avez choisi et votre score. Vous pouvez en sortir à tout moment.
 - Vous pouvez supprimer votre compte dans le jeu : Options > Supprimer le compte (Options > Delete account).
 
 ## 2. Données que nous traitons
@@ -33,9 +34,12 @@ Cette politique explique ce qu'il advient de vos données lorsque vous jouez à 
 | Cas de vérification anti-triche, uniquement lorsqu'une sauvegarde paraît inhabituelle : identifiant de joueur, chiffres clés d'environ 20 envois avant et jusqu'à 10 après, mouvements de jetons de cet envoi, achats et récompenses réclamées des 48 heures précédentes (produit et heure), version de l'application, source d'installation, début du certificat de signature, modèle de l'appareil et partie de l'identifiant de session, notre décision et une note | Permettre à une personne de vérifier ce qui s'est passé avant de décider, et corriger les erreurs | Unity Cloud Save (une zone que seul notre serveur peut lire) |
 | Enregistrements d'achat : produit, identifiant de commande, date d'achat, empreinte (hash) à sens unique du jeton d'achat, résultat de la vérification | Livrer les achats une seule fois, prévenir la fraude, traiter les remboursements | Unity Cloud Save et Cloud Code. Le jeton d'achat est envoyé à Google Play uniquement pour vérifier l'achat ; nous n'en conservons que l'empreinte. |
 | Enregistrements d'exploitation en direct : coupons utilisés, courriers et récompenses d'événements que vous avez réclamés | Livrer les récompenses une seule fois | Unity Cloud Save |
+| Classements, uniquement si vous participez : le nom que vous choisissez (il n'a pas à être votre vrai nom), vos scores du jour et de la semaine, vos places et vos récompenses | Afficher les classements, livrer les récompenses, vérifier les scores contre la triche. **Les autres joueurs voient votre nom et votre score.** Ils ne voient jamais votre compte ni votre identifiant de joueur | Unity Cloud Save (une zone où seul notre serveur peut écrire) |
 | Paramètres : langue, volume, vibration, fréquence d'images | Mémoriser vos paramètres | Votre appareil uniquement |
 
 **Ce que nous ne collectons pas :** votre numéro de téléphone, vos contacts, votre localisation précise, vos photos, ni les données du microphone ou de l'appareil photo. Votre nom et votre adresse e-mail ne sont conservés ni dans le jeu ni dans votre sauvegarde ; ils sont seulement transmis dans le jeton de connexion lorsque vous utilisez votre compte Google (section 1).
+
+Les images prises avec le bouton photo du jeu sont créées sur votre appareil et enregistrées dans sa galerie. Elles ne quittent votre appareil que lorsque vous appuyez sur Partager, et vont vers l'application que vous choisissez ; nous ne les recevons pas.
 
 ## 3. Prestataires de services
 - **Unity Technologies** (Unity Gaming Services : Authentication, Cloud Save, Cloud Code) exploite notre serveur de jeu et conserve pour notre compte les données de la section 2.
@@ -49,6 +53,8 @@ Chaque prestataire traite les données conformément à sa propre politique de c
 Les achats intégrés sont traités par Google Play Billing, conformément à la politique de confidentialité de Google. Nous ne recevons jamais les données de votre carte ni de paiement. La monnaie virtuelle (« Jetons ») et l'argent du jeu n'ont aucune valeur dans le monde réel et ne peuvent pas être échangés contre de l'argent. Si un achat est remboursé ou annulé, les objets qu'il a livrés peuvent être retirés du jeu.
 
 ## 5. Publicités
+**Pour l'instant, les publicités sont fermées :** depuis la version 1.1.0 (build 17), le jeu ne démarre pas le service publicitaire. Cette section ne s'applique donc qu'aux versions antérieures et après une réouverture des publicités. Nous l'annoncerons auparavant dans le jeu ou sur la page du store.
+
 Nous affichons des publicités avec récompense via Google AdMob. Google peut collecter, selon ses propres politiques : l'identifiant publicitaire de votre appareil, des informations sur l'appareil et le système d'exploitation, l'adresse IP, la localisation approximative et les données d'interaction avec les publicités. Les achats « sans publicité » vous permettent d'obtenir les récompenses publicitaires sans regarder de publicités.
 
 **Vos choix :**
@@ -57,6 +63,7 @@ Nous affichons des publicités avec récompense via Google AdMob. Google peut co
 
 ## 6. Conservation et suppression
 - **Compte, sauvegarde et enregistrements de vérification anti-triche :** conservés tant que votre compte existe. Lorsque vous supprimez votre compte (Options > Supprimer le compte (Options > Delete account), ou par e-mail), votre compte Unity est supprimé et Unity supprime les données qui y sont associées, y compris votre sauvegarde cloud, selon la procédure de suppression d'Unity. Le jeu supprime également sa copie sur votre appareil. La suppression est définitive : les jetons, le personnel et les autres objets de ce compte ne peuvent pas être restaurés.
+- **Classements :** si vous quittez le classement ou supprimez votre compte, votre nom et vos scores sont retirés des tableaux des jours et semaines encore ouverts. Vos propres enregistrements sont nettoyés à la prochaine ouverture ou mise à jour de votre classement : scores du jour après environ 3 semaines, résultats après 30 jours, totaux de la semaine après environ 5 semaines. Les tableaux d'une semaine sont supprimés environ 4 semaines plus tard. Nous pouvons retirer un nom contraire à nos règles.
 - **Cas de vérification anti-triche :** une fois 90 jours écoulés depuis la dernière entrée, ils sont supprimés la prochaine fois que notre liste de cas est ouverte ou mise à jour. Ils sont conservés séparément de votre compte ; la suppression du compte ne les efface donc pas immédiatement. Vous pouvez nous demander de les supprimer.
 - **Enregistrements d'achat** (identifiant de commande, produit, date, statut de remboursement) : conservés pendant 5 ans, même après la suppression du compte, comme l'exige la loi coréenne sur la protection des consommateurs dans le commerce électronique (Act on Consumer Protection in Electronic Commerce) pour les enregistrements relatifs aux contrats, aux paiements et à la fourniture. Les enregistrements relatifs aux réclamations ou litiges de consommateurs sont conservés pendant 3 ans. Passé ce délai, ils sont supprimés.
 - **Paramètres sur votre appareil :** supprimés lorsque vous désinstallez le jeu.

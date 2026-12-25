@@ -7,7 +7,7 @@ title: "Terms of Service — Local LLM Tycoon"
 # Terms of Service — Local LLM Tycoon
 
 **Publisher:** One More Box ("we", "us")
-**Effective date:** December 17, 2026
+**Effective date:** December 25, 2026
 **Contact:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 By downloading or playing "Local LLM Tycoon" (working title, "the Game"), you agree to these terms. If you do not agree, please do not use the Game.
@@ -19,9 +19,11 @@ We grant you a personal, limited, non-exclusive, non-transferable, revocable lic
 The Game is for a general audience. You must be old enough to agree to these terms where you live. If you are under 14 in Korea, or under the age of majority where you live, a parent or guardian must agree on your behalf and approve purchases. See our Privacy Policy for how we treat children's data.
 
 ## 3. Virtual items
-"Chips", in-game cash and other virtual items are licensed to you, not owned by you. They have no cash value, cannot be exchanged for money or real-world goods, and cannot be transferred. We may adjust, rebalance, rename or remove virtual items, prices and game rules (for example to fix bugs or improve fairness).
+"Chips", in-game cash and other virtual items are licensed to you, not owned by you. They have no cash value, cannot be exchanged for money or real-world goods, and cannot be transferred. We may adjust, rebalance, rename or remove virtual items, prices and game rules (for example to fix bugs or improve fairness). Prizes of rankings and events are virtual items too: they have no cash value.
 
 ## 4. Purchases and refunds
+Purchases and ads are closed in the current version. What you bought before stays yours to use. The refund rules below still apply to those purchases.
+
 Purchases are made through Google Play (or the Apple App Store if released) and are subject to that store's terms and refund policy. Refund requests go through the store; we may help by confirming order IDs. A refunded purchase may be reversed in the Game.
 **Korean users:** you may have withdrawal rights under the Act on the Consumer Protection in Electronic Commerce (for example, withdrawal of an unused digital purchase within the legal period). Nothing in these terms limits those mandatory rights.
 
@@ -31,11 +33,12 @@ You agree not to:
 - modify (mod), tamper with, or alter save data or purchase checks;
 - exploit bugs or glitches, especially to obtain paid items for free, and you should report them to us instead;
 - reverse engineer, decompile or extract the Game's code or assets, except where the law allows;
+- choose a ranking name that insults, threatens or pretends to be somebody else, or that gives away personal data. Other players see this name, and we may remove it;
 - copy, resell or redistribute the Game, or use it for any unlawful purpose.
 We may disable features or limit access if you breach these rules, as far as the law allows. The Game is online and our server checks uploaded progress: if a save looks unusual, your last verified save is restored and you see a notice with a case number. We keep a record of what happened around it (see the Privacy Policy). No account is suspended automatically: a person reviews the record and decides whether the account is suspended for a time or permanently. Your purchases are kept. If you think a notice or a suspension is a mistake, email us with the case number, or with the player ID shown in Options.
 
 ## 6. The Game is fiction
-Local LLM Tycoon is a work of fiction and satire. Its dark web, cryptocurrency, tax and other in-game mechanics are jokes and game systems, not advice. Nothing in the Game is financial, investment, tax, legal or technical advice, and it does not encourage any illegal activity. Do not make real-life decisions based on it.
+Local LLM Tycoon is a work of fiction and satire. Its cryptocurrency and other in-game mechanics are jokes and game systems, not advice. Nothing in the Game is financial, investment, tax, legal or technical advice, and it does not encourage any illegal activity. Do not make real-life decisions based on it.
 
 ## 7. Ads
 The Game may show ads from third-party partners. We do not control their content. An "ad-free" purchase removes ads in the Game. See the Privacy Policy for ad data practices.
@@ -60,7 +63,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 # 이용약관 — Local LLM Tycoon
 
 **배포사:** One More Box ("당사")
-**시행일:** 2026년 12월 17일
+**시행일:** 2026년 12월 25일
 **문의:** onemoreboxplz@gmail.com · 부산광역시 사상구 가야대로284번길 12, 3-105
 
 "Local LLM Tycoon"(가제, "본 게임")을 다운로드하거나 플레이하면 이 약관에 동의한 것으로 봅니다. 동의하지 않으시면 본 게임을 이용하지 마세요.
@@ -72,9 +75,11 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 본 게임은 일반 이용자를 대상으로 합니다. 거주 지역에서 이 약관에 동의할 수 있는 나이여야 합니다. 한국 기준 만 14세 미만이거나 거주 지역의 성년 연령 미만인 경우, 법정대리인이 대신 동의하고 결제를 승인해야 합니다. 아동 정보 처리는 개인정보 처리방침을 참고하세요.
 
 ## 3. 가상 아이템
-"칩", 게임 내 현금 및 기타 가상 아이템은 이용자에게 이용이 허락되는 것이며 소유권이 이전되지 않습니다. 현금 가치가 없고, 현금이나 실물로 교환할 수 없으며, 타인에게 양도할 수 없습니다. 당사는 버그 수정이나 공정성 개선 등을 위해 가상 아이템, 가격, 게임 규칙을 조정, 밸런스 변경, 명칭 변경 또는 삭제할 수 있습니다.
+"칩", 게임 내 현금 및 기타 가상 아이템은 이용자에게 이용이 허락되는 것이며 소유권이 이전되지 않습니다. 현금 가치가 없고, 현금이나 실물로 교환할 수 없으며, 타인에게 양도할 수 없습니다. 당사는 버그 수정이나 공정성 개선 등을 위해 가상 아이템, 가격, 게임 규칙을 조정, 밸런스 변경, 명칭 변경 또는 삭제할 수 있습니다. 순위와 이벤트의 보상도 가상 아이템이며 현금 가치가 없습니다.
 
 ## 4. 결제 및 환불
+현재 버전에서는 결제와 광고를 닫아 두었습니다. 전에 구매한 것은 계속 쓸 수 있습니다. 그 구매에는 아래 환불 규정이 그대로 적용됩니다.
+
 결제는 Google Play(iOS 출시 시 Apple App Store)를 통해 이루어지며 해당 스토어의 약관과 환불 정책이 적용됩니다. 환불 요청은 스토어를 통해 진행하며, 당사는 주문 ID 확인 등으로 도울 수 있습니다. 환불된 결제는 게임에서도 회수될 수 있습니다.
 **한국 이용자:** 「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 청약철회권(예: 사용하지 않은 디지털 콘텐츠 구매를 법정 기간 내 철회)이 있을 수 있습니다. 이 약관은 해당 강행 규정상의 권리를 제한하지 않습니다.
 
@@ -84,11 +89,12 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 - 게임을 변조(모딩)하거나 세이브 데이터 또는 결제 검증을 조작하는 행위
 - 버그나 오류를 악용하는 행위(특히 유료 아이템을 무료로 얻는 행위). 발견 시 당사에 제보해 주세요.
 - 법이 허용하는 경우를 제외하고, 리버스 엔지니어링, 디컴파일, 코드·리소스 추출을 하는 행위
+- 순위에 쓰는 이름으로 남을 모욕·위협·사칭하거나 개인정보를 드러내는 행위. 이 이름은 다른 이용자에게 보이며, 당사가 지울 수 있습니다.
 - 본 게임을 복제, 재판매, 재배포하거나 불법적인 목적으로 사용하는 행위
 이 규칙을 위반하면 법이 허용하는 범위에서 기능을 비활성화하거나 이용을 제한할 수 있습니다. 본 게임은 온라인 게임이며 서버가 업로드된 진행 상황을 검사합니다. 세이브에 평소와 다른 점이 있으면 마지막으로 확인된 세이브로 되돌리고, 사건 번호가 적힌 안내를 보여 드립니다. 이때의 전후 상황을 기록으로 남깁니다(개인정보 처리방침 참고). 계정을 자동으로 정지하지 않으며, 담당자가 기록을 확인한 뒤 일정 기간 또는 영구 정지 여부를 결정합니다. 구매하신 내역은 유지됩니다. 안내나 정지가 잘못되었다고 생각되면 사건 번호 또는 옵션에 표시된 플레이어 ID를 적어 이메일로 문의해 주세요.
 
 ## 6. 본 게임은 허구입니다
-Local LLM Tycoon은 허구이자 풍자 작품입니다. 게임 속 다크웹, 암호화폐, 세금 등의 요소는 농담이자 게임 시스템이며 조언이 아닙니다. 본 게임의 어떤 내용도 금융, 투자, 세무, 법률, 기술 자문이 아니며 불법 행위를 권장하지 않습니다. 현실의 판단을 본 게임에 근거하지 마세요.
+Local LLM Tycoon은 허구이자 풍자 작품입니다. 게임 속 암호화폐 등의 요소는 농담이자 게임 시스템이며 조언이 아닙니다. 본 게임의 어떤 내용도 금융, 투자, 세무, 법률, 기술 자문이 아니며 불법 행위를 권장하지 않습니다. 현실의 판단을 본 게임에 근거하지 마세요.
 
 ## 7. 광고
 본 게임에는 제3자 파트너의 광고가 표시될 수 있으며, 당사는 광고 내용을 통제하지 않습니다. "광고 제거" 상품을 구매하면 게임 내 광고가 제거됩니다. 광고 데이터 처리는 개인정보 처리방침을 참고하세요.

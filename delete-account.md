@@ -20,6 +20,7 @@ If the game is no longer installed, email **onemoreboxplz@gmail.com** with the s
 - Your Unity player account and the Google Play Games link to it
 - Your cloud save: progress, chips, items, staff, purchase entitlements
 - Cheat-check records and live-ops records (coupons, mail, event rewards)
+- Your name and scores in the rankings, also in the tables of days and weeks still open
 
 ## What is kept
 - **Purchase records** (order ID, product, time, refund status) for 5 years, and records of consumer complaints or disputes for 3 years, as required by Korea's Act on Consumer Protection in Electronic Commerce. Then they are deleted.
@@ -45,6 +46,7 @@ Deletion is permanent and cannot be undone. Details: [Privacy Policy](privacy-po
 - Unity 플레이어 계정과 연결된 Google Play 게임즈 정보
 - 클라우드 세이브: 진행 상황, 칩, 아이템, 직원, 구매 권리
 - 부정행위 검사 기록, 라이브 운영 기록(쿠폰, 우편, 이벤트 보상)
+- 순위의 이름과 점수. 아직 열려 있는 날과 주의 순위표에서도 뺍니다
 
 ## 남는 것
 - **구매 기록**(주문 ID, 상품, 시각, 환불 여부)은 5년, 소비자 불만·분쟁 기록은 3년 보관합니다(전자상거래법). 그 뒤 삭제합니다.

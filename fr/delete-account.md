@@ -20,6 +20,7 @@ Si le jeu n'est plus installé, envoyez un e-mail à **onemoreboxplz@gmail.com**
 - Votre compte de joueur Unity et le lien Google Play Games qui lui est associé
 - Votre sauvegarde cloud : progression, jetons, objets, personnel, droits d'achat
 - Les enregistrements de vérification anti-triche et d'exploitation en direct (coupons, courriers, récompenses d'événements)
+- Votre nom et vos scores dans les classements, y compris dans les tableaux des jours et semaines encore ouverts
 
 ## Ce qui est conservé
 - Les **enregistrements d'achat** (identifiant de commande, produit, date, statut de remboursement) pendant 5 ans, et les enregistrements de réclamations ou litiges de consommateurs pendant 3 ans, comme l'exige la loi coréenne sur la protection des consommateurs dans le commerce électronique (Act on Consumer Protection in Electronic Commerce). Ils sont ensuite supprimés.

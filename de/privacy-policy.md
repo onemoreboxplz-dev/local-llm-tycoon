@@ -7,7 +7,7 @@ title: "Privacy Policy (Deutsch) — Local LLM Tycoon"
 # Datenschutzerklärung — Local LLM Tycoon
 
 **Herausgeber:** One More Box („wir“, „uns“)
-**Gültig ab:** 19. Dezember 2026
+**Gültig ab:** 25. Dezember 2026
 **Kontakt:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 Diese Erklärung beschreibt, was mit Ihren Daten geschieht, wenn Sie „Local LLM Tycoon“ spielen, ein Online-Idle-/Tycoon-Spiel für Android (Google Play). Wir halten sie kurz und verständlich.
@@ -19,6 +19,7 @@ Diese Erklärung beschreibt, was mit Ihren Daten geschieht, wenn Sie „Local LL
 - Käufe werden von Google Play abgewickelt. Wir prüfen jeden Kauf bei Google und bewahren Bestellunterlagen auf. Ihre Kartendaten sehen wir nie.
 - Werbung wird von Google AdMob ausgeliefert, das Gerätedaten erfassen kann (Abschnitt 5).
 - Wir setzen kein Analyse-SDK ein und verkaufen keine personenbezogenen Daten.
+- Ranglisten sind freiwillig. Wenn Sie mitmachen, sehen andere Spieler den von Ihnen gewählten Namen und Ihre Punktzahl. Sie können jederzeit wieder aussteigen.
 - Sie können Ihr Konto im Spiel löschen: Optionen > Konto löschen (Options > Delete account).
 
 ## 2. Daten, die wir verarbeiten
@@ -33,9 +34,12 @@ Diese Erklärung beschreibt, was mit Ihren Daten geschieht, wenn Sie „Local LL
 | Betrugsprüfungsfall, nur wenn ein Spielstand ungewöhnlich wirkt: Spieler-ID, wichtige Werte von etwa 20 Uploads davor und bis zu 10 danach, die Chip-Einträge dieses Uploads, Käufe und abgeholte Belohnungen der 48 Stunden davor (Produkt und Zeitpunkt), App-Version, Installationsquelle, Anfang des Signaturzertifikats, Gerätemodell und ein Teil der Sitzungs-ID, unsere Entscheidung und eine Notiz | Damit eine Person vor einer Entscheidung prüfen kann, was geschah, und Fehler korrigiert werden | Unity Cloud Save (ein Bereich, den nur unser Server lesen kann) |
 | Kaufdaten: Produkt, Bestell-ID, Kaufzeitpunkt, ein Einweg-Hash des Kauf-Tokens, Prüfergebnis | Einmalige Auslieferung von Käufen, Betrugsprävention, Bearbeitung von Rückerstattungen | Unity Cloud Save und Cloud Code. Das Kauf-Token wird nur zur Überprüfung des Kaufs an Google Play gesendet; wir speichern nur dessen Hash. |
 | Live-Ops-Daten: eingelöste Gutscheine, von Ihnen abgeholte Nachrichten und Event-Belohnungen | Einmalige Auslieferung von Belohnungen | Unity Cloud Save |
+| Ranglisten, nur wenn Sie mitmachen: der von Ihnen gewählte Name (es muss nicht Ihr echter sein), Ihre Tages- und Wochenpunkte, Ihre Plätze und Belohnungen | Ranglisten anzeigen, Belohnungen ausliefern, Punkte auf Betrug prüfen. **Andere Spieler sehen Ihren Namen und Ihre Punktzahl.** Ihr Konto und Ihre Spieler-ID sehen sie nicht | Unity Cloud Save (ein Bereich, in den nur unser Server schreiben kann) |
 | Einstellungen: Sprache, Lautstärke, Vibration, Bildrate | Speichern Ihrer Einstellungen | Nur auf Ihrem Gerät |
 
 **Was wir nicht erheben:** Ihre Telefonnummer, Kontakte, Ihren genauen Standort, Fotos oder Mikrofon- bzw. Kameradaten. Ihr Name und Ihre E-Mail-Adresse werden weder im Spiel noch in Ihrem Spielstand gespeichert; sie werden nur im Anmeldetoken übermittelt, wenn Sie Ihr Google-Konto verwenden (Abschnitt 1).
+
+Bilder, die Sie mit der Fototaste im Spiel aufnehmen, entstehen auf Ihrem Gerät und werden in dessen Galerie gespeichert. Sie verlassen Ihr Gerät nur, wenn Sie auf „Teilen“ tippen, und gehen an die App, die Sie auswählen; wir erhalten sie nicht.
 
 ## 3. Dienstleister
 - **Unity Technologies** (Unity Gaming Services: Authentication, Cloud Save, Cloud Code) betreibt in unserem Auftrag unseren Spielserver und speichert die Daten aus Abschnitt 2.
@@ -49,6 +53,8 @@ Jeder Anbieter verarbeitet Daten nach seiner eigenen Datenschutzerklärung und s
 In-App-Käufe werden von Google Play Billing nach der Datenschutzerklärung von Google abgewickelt. Wir erhalten nie Ihre Karten- oder Zahlungsdaten. Die virtuelle Währung („Chips“) und das Spielgeld haben keinen realen Wert und können nicht in Geld umgetauscht werden. Wird ein Kauf erstattet oder storniert, können die dadurch gelieferten Gegenstände aus dem Spiel entfernt werden.
 
 ## 5. Werbung
+**Derzeit ist die Werbung geschlossen:** Seit Version 1.1.0 (Build 17) startet das Spiel den Werbedienst nicht. Dieser Abschnitt gilt daher nur für ältere Versionen und für die Zeit, nachdem wir die Werbung wieder öffnen. Vorher sagen wir es im Spiel oder auf der Store-Seite.
+
 Wir zeigen Belohnungswerbung über Google AdMob an. Google kann nach seinen eigenen Richtlinien Folgendes erheben: die Werbe-ID Ihres Geräts, Geräte- und Betriebssysteminformationen, IP-Adresse, ungefähren Standort und Daten zur Interaktion mit Anzeigen. Mit den „werbefreien“ Käufen erhalten Sie Werbebelohnungen, ohne Werbung ansehen zu müssen.
 
 **Ihre Wahlmöglichkeiten:**
@@ -57,6 +63,7 @@ Wir zeigen Belohnungswerbung über Google AdMob an. Google kann nach seinen eige
 
 ## 6. Speicherdauer und Löschung
 - **Konto, Spielstand und Betrugsprüfungsdaten:** werden aufbewahrt, solange Ihr Konto besteht. Wenn Sie Ihr Konto löschen (Optionen > Konto löschen (Options > Delete account) oder per E-Mail an uns), wird Ihr Unity-Konto gelöscht, und Unity löscht die damit verknüpften Daten, einschließlich Ihres Cloud-Spielstands, nach dem Löschverfahren von Unity. Das Spiel entfernt außerdem seine Kopie von Ihrem Gerät. Die Löschung ist endgültig: Chips, Mitarbeiter und andere Gegenstände dieses Kontos können nicht wiederhergestellt werden.
+- **Ranglisten:** Wenn Sie die Rangliste verlassen oder Ihr Konto löschen, werden Ihr Name und Ihre Punkte aus den Tabellen der noch offenen Tage und Wochen entfernt. Ihre eigenen Einträge werden bereinigt, wenn Ihre Rangliste das nächste Mal geöffnet oder aktualisiert wird: Tagespunkte nach etwa 3 Wochen, Ergebnisse nach 30 Tagen, Wochensummen nach etwa 5 Wochen. Die Tabellen einer Woche werden etwa 4 Wochen später gelöscht. Namen, die gegen unsere Regeln verstoßen, können wir entfernen.
 - **Betrugsprüfungsfälle:** Sobald seit dem letzten Eintrag 90 Tage vergangen sind, werden sie gelöscht, wenn unsere Fallliste das nächste Mal geöffnet oder aktualisiert wird. Sie werden getrennt von Ihrem Konto gespeichert; das Löschen des Kontos entfernt sie daher nicht sofort. Sie können uns bitten, sie zu löschen.
 - **Kaufdaten** (Bestell-ID, Produkt, Zeitpunkt, Erstattungsstatus): werden 5 Jahre lang aufbewahrt, auch nach der Kontolöschung, wie es für Aufzeichnungen über Verträge, Zahlung und Lieferung nach dem koreanischen Gesetz zum Verbraucherschutz im elektronischen Geschäftsverkehr (Act on Consumer Protection in Electronic Commerce) erforderlich ist. Aufzeichnungen über Verbraucherbeschwerden oder Streitigkeiten werden 3 Jahre lang aufbewahrt. Danach werden sie gelöscht.
 - **Einstellungen auf Ihrem Gerät:** werden entfernt, wenn Sie das Spiel deinstallieren.

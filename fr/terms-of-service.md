@@ -7,7 +7,7 @@ title: "Terms of Service (Français) — Local LLM Tycoon"
 # Conditions d'utilisation — Local LLM Tycoon
 
 **Éditeur :** One More Box (« nous »)
-**Date d'entrée en vigueur :** 17 décembre 2026
+**Date d'entrée en vigueur :** 25 décembre 2026
 **Contact :** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 En téléchargeant ou en jouant à « Local LLM Tycoon » (titre provisoire, « le Jeu »), vous acceptez les présentes conditions. Si vous ne les acceptez pas, veuillez ne pas utiliser le Jeu.
@@ -19,9 +19,11 @@ Nous vous accordons une licence personnelle, limitée, non exclusive, non transf
 Le Jeu s'adresse à un public général. Vous devez avoir l'âge requis pour accepter les présentes conditions là où vous résidez. Si vous avez moins de 14 ans en Corée, ou si vous n'avez pas atteint l'âge de la majorité là où vous résidez, un parent ou un tuteur doit donner son accord en votre nom et approuver les achats. Consultez notre Politique de confidentialité pour savoir comment nous traitons les données des enfants.
 
 ## 3. Objets virtuels
-Les « Jetons », l'argent du jeu et les autres objets virtuels vous sont concédés sous licence ; vous n'en êtes pas propriétaire. Ils n'ont aucune valeur monétaire, ne peuvent pas être échangés contre de l'argent ou des biens du monde réel, et ne peuvent pas être transférés. Nous pouvons ajuster, rééquilibrer, renommer ou supprimer des objets virtuels, des prix et des règles du jeu (par exemple pour corriger des bogues ou améliorer l'équité).
+Les « Jetons », l'argent du jeu et les autres objets virtuels vous sont concédés sous licence ; vous n'en êtes pas propriétaire. Ils n'ont aucune valeur monétaire, ne peuvent pas être échangés contre de l'argent ou des biens du monde réel, et ne peuvent pas être transférés. Nous pouvons ajuster, rééquilibrer, renommer ou supprimer des objets virtuels, des prix et des règles du jeu (par exemple pour corriger des bogues ou améliorer l'équité). Les récompenses des classements et des événements sont aussi des objets virtuels, sans valeur monétaire.
 
 ## 4. Achats et remboursements
+Dans la version actuelle, les achats et les publicités sont fermés. Vous pouvez continuer à utiliser ce que vous avez déjà acheté. Les règles de remboursement ci-dessous continuent de s'appliquer à ces achats.
+
 Les achats sont effectués via Google Play (ou l'Apple App Store s'il est lancé) et sont soumis aux conditions et à la politique de remboursement de cette boutique. Les demandes de remboursement passent par la boutique ; nous pouvons aider en confirmant les identifiants de commande. Un achat remboursé peut être annulé dans le Jeu.
 **Utilisateurs coréens :** vous pouvez disposer de droits de rétractation en vertu de la loi sur la protection des consommateurs dans le commerce électronique (Act on the Consumer Protection in Electronic Commerce) (par exemple, la rétractation d'un achat numérique non utilisé dans le délai légal). Aucune disposition des présentes conditions ne limite ces droits impératifs.
 
@@ -31,12 +33,13 @@ Vous vous engagez à ne pas :
 - modifier (mod), falsifier ou altérer les données de sauvegarde ou les vérifications d'achat ;
 - exploiter des bogues ou des failles, notamment pour obtenir gratuitement des objets payants, et vous devez nous les signaler à la place ;
 - faire de l'ingénierie inverse, décompiler ou extraire le code ou les ressources du Jeu, sauf dans les cas où la loi l'autorise ;
+- utiliser dans le classement un nom qui insulte, menace ou usurpe l'identité d'autrui, ou qui révèle des données personnelles. Les autres joueurs voient ce nom et nous pouvons le retirer ;
 - copier, revendre ou redistribuer le Jeu, ou l'utiliser à des fins illégales.
 
 Nous pouvons désactiver des fonctionnalités ou limiter l'accès si vous enfreignez ces règles, dans la mesure permise par la loi. Le Jeu est en ligne et notre serveur vérifie la progression envoyée : si une sauvegarde paraît inhabituelle, votre dernière sauvegarde vérifiée est restaurée et vous voyez un avis avec un numéro de cas. Nous conservons un enregistrement de ce qui s'est passé avant et après (voir la Politique de confidentialité). Aucun compte n'est suspendu automatiquement : une personne examine l'enregistrement et décide si le compte est suspendu temporairement ou définitivement. Vos achats sont conservés. Si vous pensez qu'un avis ou une suspension est une erreur, écrivez-nous par e-mail avec le numéro de cas ou l'identifiant de joueur affiché dans les Options.
 
 ## 6. Le Jeu est une fiction
-Local LLM Tycoon est une œuvre de fiction et de satire. Ses mécaniques de dark web, de cryptomonnaie, de fiscalité et autres sont des blagues et des systèmes de jeu, non des conseils. Rien dans le Jeu ne constitue un conseil financier, d'investissement, fiscal, juridique ou technique, et le Jeu n'encourage aucune activité illégale. Ne prenez aucune décision dans la vie réelle sur la base du Jeu.
+Local LLM Tycoon est une œuvre de fiction et de satire. Ses mécaniques de cryptomonnaie et autres sont des blagues et des systèmes de jeu, non des conseils. Rien dans le Jeu ne constitue un conseil financier, d'investissement, fiscal, juridique ou technique, et le Jeu n'encourage aucune activité illégale. Ne prenez aucune décision dans la vie réelle sur la base du Jeu.
 
 ## 7. Publicités
 Le Jeu peut afficher des publicités de partenaires tiers. Nous n'en contrôlons pas le contenu. Un achat « sans publicité » supprime les publicités dans le Jeu. Consultez la Politique de confidentialité pour les pratiques relatives aux données publicitaires.

@@ -20,6 +20,7 @@ title: "Delete your account (繁體中文) — Local LLM Tycoon"
 - 您的 Unity 玩家帳號，以及與其連結的 Google Play Games
 - 您的雲端存檔：進度、籌碼、道具、員工、購買權益
 - 作弊檢查紀錄與營運活動紀錄（優惠券、郵件、活動獎勵）
+- 您的排名名稱與分數，也會從尚未截止的每日與每週排名表中移除
 
 ## 將被保留的資料
 - **購買紀錄**（訂單 ID、商品、時間、退款狀態）保存 5 年，消費者申訴或爭議紀錄保存 3 年，此為韓國《電子商務消費者保護法》（Act on Consumer Protection in Electronic Commerce）所要求。期滿後即予刪除。
