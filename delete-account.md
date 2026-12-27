@@ -6,7 +6,7 @@ title: "Delete your account — Local LLM Tycoon"
 
 # Delete your Local LLM Tycoon account
 
-**Developer:** One More Box · **App:** Local LLM Tycoon (Google Play)
+**Developer:** One More Box · **App:** Local LLM Tycoon (Google Play, TestFlight)
 
 ## In the game (fastest)
 1. Open the game, tap **More** at the bottom right and open **Settings**.
@@ -17,8 +17,9 @@ title: "Delete your account — Local LLM Tycoon"
 If the game is no longer installed, email **onemoreboxplz@gmail.com** with the subject "Delete account" and the player ID shown in Settings (if you have it). We delete the account within 30 days and reply when it is done.
 
 ## What is deleted
-- Your Unity player account and the Google Play Games or Google account linked to it
+- Your Unity player account and the Google Play Games, Google or Apple account linked to it
 - Your cloud save: progress, chips, items, pets, purchase entitlements
+- The connection with Apple, if you signed in with Apple. If the game is still listed at account.apple.com > Sign-In & Security > Sign in with Apple, remove it there
 - Cheat-check records and live-ops records (coupons, mail, event rewards)
 - Your name and scores in the rankings, also in the tables of days and weeks still open
 
@@ -32,7 +33,7 @@ Deletion is permanent and cannot be undone. Details: [Privacy Policy](privacy-po
 
 # Local LLM Tycoon 계정 삭제
 
-**개발자:** One More Box · **앱:** Local LLM Tycoon (Google Play)
+**개발자:** One More Box · **앱:** Local LLM Tycoon (Google Play, TestFlight)
 
 ## 게임 안에서 (가장 빠름)
 1. 게임을 열고 오른쪽 아래 **더보기**를 누른 뒤 **환경설정**을 여세요.
@@ -43,8 +44,9 @@ Deletion is permanent and cannot be undone. Details: [Privacy Policy](privacy-po
 게임을 지웠다면 **onemoreboxplz@gmail.com**으로 제목 "계정 삭제"와 함께 (알고 있다면) 환경설정에 표시된 플레이어 ID를 보내 주세요. 30일 안에 삭제하고 완료되면 답장드립니다.
 
 ## 삭제되는 것
-- Unity 플레이어 계정과 연결된 Google Play 게임즈 또는 Google 계정 정보
+- Unity 플레이어 계정과 연결된 Google Play 게임즈, Google 또는 Apple 계정 정보
 - 클라우드 세이브: 진행 상황, 칩, 아이템, 반려동물, 구매 권리
+- Apple로 로그인했다면 Apple과의 연결. account.apple.com > 로그인 및 보안 > Apple로 로그인에 게임이 남아 있으면 그곳에서 지워 주세요
 - 부정행위 검사 기록, 라이브 운영 기록(쿠폰, 우편, 이벤트 보상)
 - 순위의 이름과 점수. 아직 열려 있는 날과 주의 순위표에서도 뺍니다
 

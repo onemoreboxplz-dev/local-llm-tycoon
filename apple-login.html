@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<!-- Local LLM Tycoon: the way back from Apple's login page into the Android game (12/27). It goes to the homepage repository as apple-login.html, next to the privacy
+     policy. It loads nothing from elsewhere and keeps nothing: it hands Apple's one-time code to the game on this phone, and the code is of no use to anyone else. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Local LLM Tycoon</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px; padding: 40px; box-sizing: border-box; background: #15121c; color: #fff; font: 18px/1.5 system-ui, sans-serif; text-align: center; }
+  a { display: inline-block; padding: 18px 32px; border-radius: 14px; background: #7af5d1; color: #0a1f1a; font-weight: 700; text-decoration: none; }
+</style>
+</head>
+<body>
+<p id="line"></p>
+<a id="go" hidden></a>
+<script>
+  var texts = {
+    en: ["Signed in with Apple. Back to the game.", "Return to the game", "Open this page from the game's login screen."],
+    ko: ["Apple 로그인을 마쳤어요. 게임으로 돌아가세요.", "게임으로 돌아가기", "게임의 로그인 화면에서 열어야 하는 페이지예요."],
+    ja: ["Appleでのサインインが終わりました。ゲームに戻ってください。", "ゲームに戻る", "このページはゲームのログイン画面から開いてください。"],
+    zh: ["已完成 Apple 登入，請返回遊戲。", "返回遊戲", "請從遊戲的登入畫面開啟此頁面。"],
+    de: ["Die Anmeldung mit Apple ist fertig. Zurück zum Spiel.", "Zurück zum Spiel", "Öffne diese Seite über den Anmeldebildschirm des Spiels."],
+    fr: ["Connexion avec Apple terminée. Retourne au jeu.", "Retourner au jeu", "Ouvre cette page depuis l'écran de connexion du jeu."],
+    es: ["Has iniciado sesión con Apple. Vuelve al juego.", "Volver al juego", "Abre esta página desde la pantalla de inicio de sesión del juego."]
+  };
+  var lang = (navigator.language || "en").slice(0, 2).toLowerCase(), text = texts[lang] || texts.en;
+  if (texts[lang]) document.documentElement.lang = lang;
+  var from = new URLSearchParams(location.hash.slice(1) || location.search), back = new URLSearchParams();
+  ["code", "error", "state"].forEach(function (key) { var value = from.get(key); if (value) back.set(key, value); });
+  history.replaceState(null, "", location.pathname);
+  var line = document.getElementById("line"), go = document.getElementById("go");
+  if (!back.has("state")) line.textContent = text[2];
+  else {
+    line.textContent = back.has("code") ? text[0] : text[1];
+    go.textContent = text[1]; go.hidden = false;
+    go.href = "intent://apple-login?" + back.toString().replace(/\+/g, "%20") + "#Intent;scheme=localllmtycoon;package=com.onemorebox.localllmtycoon;end";
+    location.href = go.href;   // most browsers go back by themselves; the button is for those that want a tap
+  }
+</script>
+</body>
+</html>

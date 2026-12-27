@@ -6,7 +6,7 @@ title: "Delete your account (Français) — Local LLM Tycoon"
 
 # Supprimez votre compte Local LLM Tycoon
 
-**Développeur :** One More Box · **Application :** Local LLM Tycoon (Google Play)
+**Développeur :** One More Box · **Application :** Local LLM Tycoon (Google Play, TestFlight)
 
 ## Dans le jeu (le plus rapide)
 1. Ouvrez le jeu, appuyez sur **Plus** (More) en bas à droite, puis ouvrez **Options** (Settings).
@@ -17,8 +17,9 @@ title: "Delete your account (Français) — Local LLM Tycoon"
 Si le jeu n'est plus installé, envoyez un e-mail à **onemoreboxplz@gmail.com** avec l'objet « Delete account » et l'identifiant de joueur affiché dans les Options (si vous l'avez). Nous supprimons le compte dans un délai de 30 jours et vous répondons une fois que c'est fait.
 
 ## Ce qui est supprimé
-- Votre compte de joueur Unity et le compte Google Play Games ou Google qui lui est associé
+- Votre compte de joueur Unity et le compte Google Play Games, Google ou Apple qui lui est associé
 - Votre sauvegarde cloud : progression, jetons, objets, animaux, droits d'achat
+- Le lien avec Apple, si vous vous êtes connecté avec Apple. Si le jeu figure encore dans account.apple.com > Connexion et sécurité > Se connecter avec Apple, retirez-le à cet endroit
 - Les enregistrements de vérification anti-triche et d'exploitation en direct (coupons, courriers, récompenses d'événements)
 - Votre nom et vos scores dans les classements, y compris dans les tableaux des jours et semaines encore ouverts
 
