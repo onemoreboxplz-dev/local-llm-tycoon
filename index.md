@@ -6,12 +6,13 @@ image: "https://onemoreboxplz-dev.github.io/assets/social-b19.jpg"
 
 # Local LLM Tycoon
 
-A tycoon game by One More Box about building PCs and training your own AI. In open test for Android on Google Play.
+A tycoon game by One More Box about building PCs and training your own AI. In open test for Android on Google Play and for iPhone on TestFlight.
 
-PC를 조립하고 내 AI를 키우는 타이쿤 게임입니다. Android 공개 테스트 중입니다.
+PC를 조립하고 내 AI를 키우는 타이쿤 게임입니다. Android와 iPhone(TestFlight)에서 공개 테스트 중입니다.
 
 - [Game home page / 게임 홈페이지](https://onemoreboxplz-dev.github.io/)
 - [Google Play](https://play.google.com/store/apps/details?id=com.onemorebox.localllmtycoon)
+- [iPhone (TestFlight)](https://testflight.apple.com/join/XXXXXXXX)
 - [Discord](https://discord.gg/jdp7t4ZKFt)
 
 ## Policies / 약관과 정책
