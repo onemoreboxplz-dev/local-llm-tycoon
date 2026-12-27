@@ -20,13 +20,13 @@ Diese Erklärung beschreibt, was mit Ihren Daten geschieht, wenn Sie „Local LL
 - Werbung wird von Google AdMob ausgeliefert, das Gerätedaten erfassen kann (Abschnitt 5).
 - Wir setzen kein Analyse-SDK ein und verkaufen keine personenbezogenen Daten.
 - Ranglisten sind freiwillig. Wenn Sie mitmachen, sehen andere Spieler den von Ihnen gewählten Namen und Ihre Punktzahl. Sie können jederzeit wieder aussteigen.
-- Sie können Ihr Konto im Spiel löschen: Optionen > Konto löschen (Options > Delete account).
+- Sie können Ihr Konto im Spiel löschen: Mehr > Einstellungen > Konto löschen (More > Settings > Delete account).
 
 ## 2. Daten, die wir verarbeiten
 
 | Daten | Zweck | Speicherort |
 |---|---|---|
-| Kennung des Google-Play-Games- oder Google-Kontos, die bei der Anmeldung empfangen wird, und die damit verknüpfte Unity-Spieler-ID | Anmeldung, Wiederherstellung Ihres Fortschritts, Support (die Spieler-ID wird in den Optionen angezeigt) | Unity Authentication |
+| Kennung des Google-Play-Games- oder Google-Kontos, die bei der Anmeldung empfangen wird, und die damit verknüpfte Unity-Spieler-ID | Anmeldung, Wiederherstellung Ihres Fortschritts, Support (die Spieler-ID wird in den Einstellungen angezeigt) | Unity Authentication |
 | Spielstand: Fortschritt, Spielwährungen, Gegenstände, Kaufansprüche, ein Protokoll der Chip-Gutschriften, Spielzeit- und Uhrzeitprüfungen | Cloud-Speicherung und Wiederherstellung, Betrugserkennung | Ihr Gerät und Unity Cloud Save (ein Bereich, in den Spieler nicht direkt schreiben können) |
 | Geräteprüfung: der Fingerabdruck (SHA-256) des Signaturzertifikats der App und der Name des App-Stores, über den das Spiel installiert wurde | Erkennung veränderter oder inoffizieller Kopien des Spiels | Im Spielstand |
 | Gerätesitzung: eine App-Installations-ID (ein bei der Installation des Spiels erzeugter Zufallswert, keine Hardware-ID) und der Modellname des Geräts | Damit ein Konto jeweils nur auf einem Gerät spielt und Ihnen angezeigt wird, auf welchem Gerät gespielt wird (App-Funktionalität, Sicherheit) | Ihr Gerät (nur die Installations-ID) und Unity Cloud Save (ein Bereich, in den Spieler nicht direkt schreiben können) |
@@ -59,10 +59,10 @@ Wir zeigen Belohnungswerbung über Google AdMob an. Google kann nach seinen eige
 
 **Ihre Wahlmöglichkeiten:**
 - **Android:** Einstellungen > Google > Werbung (oder Einstellungen > Datenschutz > Werbung): Werbe-ID zurücksetzen oder löschen und der Personalisierung von Werbung widersprechen.
-- **EWR/Vereinigtes Königreich:** Wo erforderlich, zeigen wir ein Einwilligungsformular (Google UMP) an. Sie können Ihre Auswahl jederzeit unter Optionen > „Datenschutz / Werbeeinwilligung“ (Options > "Privacy / Ad consent") ändern oder uns kontaktieren.
+- **EWR/Vereinigtes Königreich:** Wo erforderlich, zeigen wir ein Einwilligungsformular (Google UMP) an. Sie können Ihre Auswahl jederzeit unter Mehr > Einstellungen > „Datenschutz / Werbe-Einwilligung“ (More > Settings > "Privacy / Ad consent") ändern oder uns kontaktieren.
 
 ## 6. Speicherdauer und Löschung
-- **Konto, Spielstand und Betrugsprüfungsdaten:** werden aufbewahrt, solange Ihr Konto besteht. Wenn Sie Ihr Konto löschen (Optionen > Konto löschen (Options > Delete account) oder per E-Mail an uns), wird Ihr Unity-Konto gelöscht, und Unity löscht die damit verknüpften Daten, einschließlich Ihres Cloud-Spielstands, nach dem Löschverfahren von Unity. Das Spiel entfernt außerdem seine Kopie von Ihrem Gerät. Die Löschung ist endgültig: Chips, Mitarbeiter und andere Gegenstände dieses Kontos können nicht wiederhergestellt werden.
+- **Konto, Spielstand und Betrugsprüfungsdaten:** werden aufbewahrt, solange Ihr Konto besteht. Wenn Sie Ihr Konto löschen (Mehr > Einstellungen > Konto löschen (More > Settings > Delete account) oder per E-Mail an uns), wird Ihr Unity-Konto gelöscht, und Unity löscht die damit verknüpften Daten, einschließlich Ihres Cloud-Spielstands, nach dem Löschverfahren von Unity. Das Spiel entfernt außerdem seine Kopie von Ihrem Gerät. Die Löschung ist endgültig: Chips, Haustiere und andere Gegenstände dieses Kontos können nicht wiederhergestellt werden.
 - **Ranglisten:** Wenn Sie die Rangliste verlassen oder Ihr Konto löschen, werden Ihr Name und Ihre Punkte aus den Tabellen der noch offenen Tage und Wochen entfernt. Ihre eigenen Einträge werden bereinigt, wenn Ihre Rangliste das nächste Mal geöffnet oder aktualisiert wird: Tagespunkte nach etwa 3 Wochen, Ergebnisse nach 30 Tagen, Wochensummen nach etwa 5 Wochen. Die Tabellen einer Woche werden etwa 4 Wochen später gelöscht. Namen, die gegen unsere Regeln verstoßen, können wir entfernen.
 - **Betrugsprüfungsfälle:** Sobald seit dem letzten Eintrag 90 Tage vergangen sind, werden sie gelöscht, wenn unsere Fallliste das nächste Mal geöffnet oder aktualisiert wird. Sie werden getrennt von Ihrem Konto gespeichert; das Löschen des Kontos entfernt sie daher nicht sofort. Sie können uns bitten, sie zu löschen.
 - **Kaufdaten** (Bestell-ID, Produkt, Zeitpunkt, Erstattungsstatus): werden 5 Jahre lang aufbewahrt, auch nach der Kontolöschung, wie es für Aufzeichnungen über Verträge, Zahlung und Lieferung nach dem koreanischen Gesetz zum Verbraucherschutz im elektronischen Geschäftsverkehr (Act on Consumer Protection in Electronic Commerce) erforderlich ist. Aufzeichnungen über Verbraucherbeschwerden oder Streitigkeiten werden 3 Jahre lang aufbewahrt. Danach werden sie gelöscht.
@@ -74,7 +74,7 @@ Je nachdem, wo Sie leben, haben Sie möglicherweise Rechte auf Auskunft, Bericht
 - **Kalifornien (CCPA/CPRA):** das Recht auf Auskunft, Löschung und Berichtigung sowie das Recht, dem „Verkauf“ oder der „Weitergabe“ personenbezogener Informationen zu widersprechen. Wir verkaufen keine personenbezogenen Daten; unser Werbeanbieter kann Werbedaten „weitergeben“, und Sie können dem wie in Abschnitt 5 beschrieben widersprechen.
 - **Korea (PIPA):** das Recht auf Auskunft, Berichtigung, Löschung und Aussetzung der Verarbeitung Ihrer personenbezogenen Informationen.
 
-Sie können Ihr Konto selbst in den Optionen löschen. Für alles Weitere kontaktieren Sie uns unter onemoreboxplz@gmail.com und geben Sie die in den Optionen angezeigte Spieler-ID an. Wir antworten innerhalb der gesetzlich vorgeschriebenen Frist.
+Sie können Ihr Konto selbst in den Einstellungen löschen. Für alles Weitere kontaktieren Sie uns unter onemoreboxplz@gmail.com und geben Sie die in den Einstellungen angezeigte Spieler-ID an. Wir antworten innerhalb der gesetzlich vorgeschriebenen Frist.
 
 ## 8. Internationale Übermittlungen
 Unity und Google können Daten in anderen Ländern als Ihrem eigenen verarbeiten (zum Beispiel in den Vereinigten Staaten oder in EU-Ländern). Sie sehen nach ihren eigenen Bedingungen Garantien vor, etwa Standardvertragsklauseln.

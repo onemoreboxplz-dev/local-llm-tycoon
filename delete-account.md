@@ -9,16 +9,16 @@ title: "Delete your account — Local LLM Tycoon"
 **Developer:** One More Box · **App:** Local LLM Tycoon (Google Play)
 
 ## In the game (fastest)
-1. Open the game and tap **Options** (gear icon).
-2. Tap **Delete account**, then tap it again to confirm.
+1. Open the game, tap **More** at the bottom right and open **Settings**.
+2. At the very bottom, next to **Delete account**, tap **Delete**. Tap **Delete** once more to confirm.
 3. Your account and cloud save are deleted and the game closes.
 
 ## Without the game
-If the game is no longer installed, email **onemoreboxplz@gmail.com** with the subject "Delete account" and the player ID shown in Options (if you have it). We delete the account within 30 days and reply when it is done.
+If the game is no longer installed, email **onemoreboxplz@gmail.com** with the subject "Delete account" and the player ID shown in Settings (if you have it). We delete the account within 30 days and reply when it is done.
 
 ## What is deleted
-- Your Unity player account and the Google Play Games link to it
-- Your cloud save: progress, chips, items, staff, purchase entitlements
+- Your Unity player account and the Google Play Games or Google account linked to it
+- Your cloud save: progress, chips, items, pets, purchase entitlements
 - Cheat-check records and live-ops records (coupons, mail, event rewards)
 - Your name and scores in the rankings, also in the tables of days and weeks still open
 
@@ -35,16 +35,16 @@ Deletion is permanent and cannot be undone. Details: [Privacy Policy](privacy-po
 **개발자:** One More Box · **앱:** Local LLM Tycoon (Google Play)
 
 ## 게임 안에서 (가장 빠름)
-1. 게임을 열고 **옵션**(톱니바퀴)을 누릅니다.
-2. **계정 삭제**를 누르고, 한 번 더 눌러 확인합니다.
+1. 게임을 열고 오른쪽 아래 **더보기**를 누른 뒤 **환경설정**을 여세요.
+2. 맨 아래 **계정 삭제** 옆의 **삭제**를 누르고, 확인 창에서 **삭제**를 한 번 더 누르세요.
 3. 계정과 클라우드 세이브가 삭제되고 게임이 닫힙니다.
 
 ## 게임 없이
-게임을 지웠다면 **onemoreboxplz@gmail.com**으로 제목 "계정 삭제"와 함께 (알고 있다면) 옵션에 표시된 플레이어 ID를 보내 주세요. 30일 안에 삭제하고 완료되면 답장드립니다.
+게임을 지웠다면 **onemoreboxplz@gmail.com**으로 제목 "계정 삭제"와 함께 (알고 있다면) 환경설정에 표시된 플레이어 ID를 보내 주세요. 30일 안에 삭제하고 완료되면 답장드립니다.
 
 ## 삭제되는 것
-- Unity 플레이어 계정과 연결된 Google Play 게임즈 정보
-- 클라우드 세이브: 진행 상황, 칩, 아이템, 직원, 구매 권리
+- Unity 플레이어 계정과 연결된 Google Play 게임즈 또는 Google 계정 정보
+- 클라우드 세이브: 진행 상황, 칩, 아이템, 반려동물, 구매 권리
 - 부정행위 검사 기록, 라이브 운영 기록(쿠폰, 우편, 이벤트 보상)
 - 순위의 이름과 점수. 아직 열려 있는 날과 주의 순위표에서도 뺍니다
 

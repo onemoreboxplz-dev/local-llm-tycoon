@@ -20,7 +20,7 @@ Cette politique explique ce qu'il advient de vos données lorsque vous jouez à 
 - Les publicités sont diffusées par Google AdMob, qui peut collecter des données sur l'appareil (section 5).
 - Nous n'utilisons aucun SDK d'analyse et nous ne vendons pas de données personnelles.
 - Les classements sont facultatifs. Si vous participez, les autres joueurs voient le nom que vous avez choisi et votre score. Vous pouvez en sortir à tout moment.
-- Vous pouvez supprimer votre compte dans le jeu : Options > Supprimer le compte (Options > Delete account).
+- Vous pouvez supprimer votre compte dans le jeu : Plus > Options > Supprimer le compte (More > Settings > Delete account).
 
 ## 2. Données que nous traitons
 
@@ -59,10 +59,10 @@ Nous affichons des publicités avec récompense via Google AdMob. Google peut co
 
 **Vos choix :**
 - **Android :** Paramètres > Google > Annonces (ou Paramètres > Confidentialité > Annonces) : réinitialiser ou supprimer votre identifiant publicitaire et refuser la personnalisation des annonces.
-- **EEE/Royaume-Uni :** nous affichons un formulaire de consentement (Google UMP) lorsque cela est requis. Vous pouvez modifier votre choix à tout moment dans Options > « Confidentialité / Consentement publicitaire » (Options > "Privacy / Ad consent"), ou en nous contactant.
+- **EEE/Royaume-Uni :** nous affichons un formulaire de consentement (Google UMP) lorsque cela est requis. Vous pouvez modifier votre choix à tout moment dans Plus > Options > « Confidentialité / consentement pub » (More > Settings > "Privacy / Ad consent"), ou en nous contactant.
 
 ## 6. Conservation et suppression
-- **Compte, sauvegarde et enregistrements de vérification anti-triche :** conservés tant que votre compte existe. Lorsque vous supprimez votre compte (Options > Supprimer le compte (Options > Delete account), ou par e-mail), votre compte Unity est supprimé et Unity supprime les données qui y sont associées, y compris votre sauvegarde cloud, selon la procédure de suppression d'Unity. Le jeu supprime également sa copie sur votre appareil. La suppression est définitive : les jetons, le personnel et les autres objets de ce compte ne peuvent pas être restaurés.
+- **Compte, sauvegarde et enregistrements de vérification anti-triche :** conservés tant que votre compte existe. Lorsque vous supprimez votre compte (Plus > Options > Supprimer le compte (More > Settings > Delete account), ou par e-mail), votre compte Unity est supprimé et Unity supprime les données qui y sont associées, y compris votre sauvegarde cloud, selon la procédure de suppression d'Unity. Le jeu supprime également sa copie sur votre appareil. La suppression est définitive : les jetons, les animaux et les autres objets de ce compte ne peuvent pas être restaurés.
 - **Classements :** si vous quittez le classement ou supprimez votre compte, votre nom et vos scores sont retirés des tableaux des jours et semaines encore ouverts. Vos propres enregistrements sont nettoyés à la prochaine ouverture ou mise à jour de votre classement : scores du jour après environ 3 semaines, résultats après 30 jours, totaux de la semaine après environ 5 semaines. Les tableaux d'une semaine sont supprimés environ 4 semaines plus tard. Nous pouvons retirer un nom contraire à nos règles.
 - **Cas de vérification anti-triche :** une fois 90 jours écoulés depuis la dernière entrée, ils sont supprimés la prochaine fois que notre liste de cas est ouverte ou mise à jour. Ils sont conservés séparément de votre compte ; la suppression du compte ne les efface donc pas immédiatement. Vous pouvez nous demander de les supprimer.
 - **Enregistrements d'achat** (identifiant de commande, produit, date, statut de remboursement) : conservés pendant 5 ans, même après la suppression du compte, comme l'exige la loi coréenne sur la protection des consommateurs dans le commerce électronique (Act on Consumer Protection in Electronic Commerce) pour les enregistrements relatifs aux contrats, aux paiements et à la fourniture. Les enregistrements relatifs aux réclamations ou litiges de consommateurs sont conservés pendant 3 ans. Passé ce délai, ils sont supprimés.

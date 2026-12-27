@@ -9,16 +9,16 @@ title: "Delete your account (繁體中文) — Local LLM Tycoon"
 **開發者：** One More Box · **應用程式：** Local LLM Tycoon (Google Play)
 
 ## 在遊戲中（最快）
-1. 開啟遊戲並點選**選項**（Options，齒輪圖示）。
-2. 點選**刪除帳號**（Delete account），然後再點選一次以確認。
+1. 開啟遊戲，點選右下角的**更多**（More），再開啟**設定**（Settings）。
+2. 在最下方的**刪除帳號**（Delete account）旁點選**刪除**，並在確認視窗中再點選一次**刪除**。
 3. 您的帳號與雲端存檔將被刪除，遊戲隨即關閉。
 
 ## 不使用遊戲
-若遊戲已不在您的裝置上，請寄電子郵件至 **onemoreboxplz@gmail.com**，主旨為「Delete account」，並附上選項中顯示的玩家 ID（如果您有的話）。我們會在 30 天內刪除帳號，並於完成後回覆您。
+若遊戲已不在您的裝置上，請寄電子郵件至 **onemoreboxplz@gmail.com**，主旨為「Delete account」，並附上設定中顯示的玩家 ID（如果您有的話）。我們會在 30 天內刪除帳號，並於完成後回覆您。
 
 ## 將被刪除的資料
-- 您的 Unity 玩家帳號，以及與其連結的 Google Play Games
-- 您的雲端存檔：進度、籌碼、道具、員工、購買權益
+- 您的 Unity 玩家帳號，以及與其連結的 Google Play Games 或 Google 帳號
+- 您的雲端存檔：進度、籌碼、道具、寵物、購買權益
 - 作弊檢查紀錄與營運活動紀錄（優惠券、郵件、活動獎勵）
 - 您的排名名稱與分數，也會從尚未截止的每日與每週排名表中移除
 

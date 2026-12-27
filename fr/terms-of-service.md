@@ -10,7 +10,7 @@ title: "Terms of Service (Français) — Local LLM Tycoon"
 **Date d'entrée en vigueur :** 25 décembre 2026
 **Contact :** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
-En téléchargeant ou en jouant à « Local LLM Tycoon » (titre provisoire, « le Jeu »), vous acceptez les présentes conditions. Si vous ne les acceptez pas, veuillez ne pas utiliser le Jeu.
+En téléchargeant ou en jouant à « Local LLM Tycoon » (« le Jeu »), vous acceptez les présentes conditions. Si vous ne les acceptez pas, veuillez ne pas utiliser le Jeu.
 
 ## 1. Licence
 Nous vous accordons une licence personnelle, limitée, non exclusive, non transférable et révocable pour installer et jouer au Jeu sur vos propres appareils à des fins de divertissement non commerciales. Le Jeu, son code, ses graphismes, ses sons et ses textes restent la propriété de nous-mêmes ou de nos concédants de licence.
@@ -45,7 +45,7 @@ Local LLM Tycoon est une œuvre de fiction et de satire. Ses mécaniques de cryp
 Le Jeu peut afficher des publicités de partenaires tiers. Nous n'en contrôlons pas le contenu. Un achat « sans publicité » supprime les publicités dans le Jeu. Consultez la Politique de confidentialité pour les pratiques relatives aux données publicitaires.
 
 ## 8. Modifications et résiliation
-Nous pouvons mettre à jour, suspendre ou interrompre le Jeu ou toute fonctionnalité, et modifier les présentes conditions. Pour les changements importants, nous donnerons un avis dans le Jeu ou sur la page de la boutique lorsque cela est raisonnable. La poursuite de l'utilisation après une modification vaut acceptation. Vous pouvez cesser d'utiliser le Jeu à tout moment en le désinstallant, et vous pouvez supprimer votre compte dans Options > Supprimer le compte (Options > Delete account) (voir la Politique de confidentialité). Nous pouvons mettre fin à votre licence si vous enfreignez gravement les présentes conditions.
+Nous pouvons mettre à jour, suspendre ou interrompre le Jeu ou toute fonctionnalité, et modifier les présentes conditions. Pour les changements importants, nous donnerons un avis dans le Jeu ou sur la page de la boutique lorsque cela est raisonnable. La poursuite de l'utilisation après une modification vaut acceptation. Vous pouvez cesser d'utiliser le Jeu à tout moment en le désinstallant, et vous pouvez supprimer votre compte dans Plus > Options > Supprimer le compte (More > Settings > Delete account) (voir la Politique de confidentialité). Nous pouvons mettre fin à votre licence si vous enfreignez gravement les présentes conditions.
 
 ## 9. Exclusions de garantie
 Le Jeu est fourni « en l'état » et « selon disponibilité », sans garantie d'aucune sorte, dans la mesure permise par la loi. Nous ne promettons pas que le Jeu sera exempt d'erreurs ou ininterrompu. Le Jeu nécessite une connexion Internet ; votre progression est enregistrée sur votre appareil et sur notre serveur de jeu, mais nous ne promettons pas que les données de sauvegarde ne seront jamais perdues.

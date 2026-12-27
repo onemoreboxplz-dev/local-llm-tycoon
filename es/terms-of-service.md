@@ -10,7 +10,7 @@ title: "Terms of Service (Español) — Local LLM Tycoon"
 **Fecha de entrada en vigor:** 25 de diciembre de 2026
 **Contacto:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
-Al descargar o jugar a «Local LLM Tycoon» (título provisional, «el Juego»), usted acepta estos términos. Si no está de acuerdo, no utilice el Juego.
+Al descargar o jugar a «Local LLM Tycoon» («el Juego»), usted acepta estos términos. Si no está de acuerdo, no utilice el Juego.
 
 ## 1. Licencia
 Le concedemos una licencia personal, limitada, no exclusiva, intransferible y revocable para instalar y jugar al Juego en sus propios dispositivos con fines de entretenimiento no comerciales. El Juego, su código, arte, audio y texto siguen siendo propiedad nuestra o de nuestros licenciantes.
@@ -36,7 +36,7 @@ Usted se compromete a no:
 - usar en la clasificación un nombre que insulte, amenace o suplante a otra persona, o que revele datos personales. Los demás jugadores ven este nombre y podemos retirarlo;
 - copiar, revender o redistribuir el Juego, ni utilizarlo con fines ilícitos.
 
-Podemos desactivar funciones o limitar el acceso si usted incumple estas reglas, en la medida en que la ley lo permita. El Juego es en línea y nuestro servidor comprueba el progreso cargado: si una partida parece inusual, se restaura su última partida verificada y usted ve un aviso con un número de caso. Guardamos un registro de lo ocurrido antes y después (consulte la Política de privacidad). Ninguna cuenta se suspende automáticamente: una persona revisa el registro y decide si la cuenta se suspende por un tiempo o de forma permanente. Sus compras se conservan. Si cree que un aviso o una suspensión es un error, escríbanos por correo electrónico con el número de caso o con el ID de jugador que se muestra en Opciones.
+Podemos desactivar funciones o limitar el acceso si usted incumple estas reglas, en la medida en que la ley lo permita. El Juego es en línea y nuestro servidor comprueba el progreso cargado: si una partida parece inusual, se restaura su última partida verificada y usted ve un aviso con un número de caso. Guardamos un registro de lo ocurrido antes y después (consulte la Política de privacidad). Ninguna cuenta se suspende automáticamente: una persona revisa el registro y decide si la cuenta se suspende por un tiempo o de forma permanente. Sus compras se conservan. Si cree que un aviso o una suspensión es un error, escríbanos por correo electrónico con el número de caso o con el ID de jugador que se muestra en Ajustes.
 
 ## 6. El Juego es ficción
 Local LLM Tycoon es una obra de ficción y sátira. Sus mecánicas de criptomonedas y otras dentro del juego son bromas y sistemas de juego, no consejos. Nada en el Juego constituye asesoramiento financiero, de inversión, fiscal, jurídico o técnico, ni fomenta ninguna actividad ilegal. No tome decisiones en la vida real basándose en él.
@@ -45,7 +45,7 @@ Local LLM Tycoon es una obra de ficción y sátira. Sus mecánicas de criptomone
 El Juego puede mostrar anuncios de socios externos. No controlamos su contenido. Una compra «sin anuncios» elimina los anuncios en el Juego. Consulte la Política de privacidad para conocer las prácticas relativas a los datos publicitarios.
 
 ## 8. Cambios y terminación
-Podemos actualizar, suspender o interrumpir el Juego o cualquier función, y podemos modificar estos términos. Para los cambios significativos, daremos aviso en el Juego o en la página de la tienda cuando sea razonable. El uso continuado tras un cambio implica que lo acepta. Puede dejar de usar el Juego en cualquier momento desinstalándolo, y puede eliminar su cuenta en Opciones > Eliminar cuenta (Options > Delete account) (consulte la Política de privacidad). Podemos poner fin a su licencia si incumple de forma sustancial estos términos.
+Podemos actualizar, suspender o interrumpir el Juego o cualquier función, y podemos modificar estos términos. Para los cambios significativos, daremos aviso en el Juego o en la página de la tienda cuando sea razonable. El uso continuado tras un cambio implica que lo acepta. Puede dejar de usar el Juego en cualquier momento desinstalándolo, y puede eliminar su cuenta en Más > Ajustes > Eliminar cuenta (More > Settings > Delete account) (consulte la Política de privacidad). Podemos poner fin a su licencia si incumple de forma sustancial estos términos.
 
 ## 9. Exención de garantías
 El Juego se proporciona «tal cual» y «según disponibilidad», sin garantías de ningún tipo, en la medida permitida por la ley. No prometemos que el Juego esté libre de errores ni que funcione sin interrupciones. El Juego necesita conexión a Internet; su progreso se guarda en su dispositivo y en nuestro servidor de juego, pero no prometemos que los datos guardados nunca se pierdan.

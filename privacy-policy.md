@@ -20,13 +20,13 @@ This policy explains what happens to your data when you play "Local LLM Tycoon",
 - Ads are served by Google AdMob, which may collect device data (section 5).
 - We use no analytics SDK and we do not sell personal data.
 - Rankings are optional. If you join, other players see the name you picked and your score. You can leave at any time.
-- You can delete your account in the game: Options > Delete account.
+- You can delete your account in the game: More > Settings > Delete account.
 
 ## 2. Data we process
 
 | Data | Why | Where it is kept |
 |---|---|---|
-| Google Play Games or Google account identifier, received at sign-in, and the Unity player ID linked to it | Sign-in, restoring your progress, support (the player ID is shown in Options) | Unity Authentication |
+| Google Play Games or Google account identifier, received at sign-in, and the Unity player ID linked to it | Sign-in, restoring your progress, support (the player ID is shown in Settings) | Unity Authentication |
 | Game save: progress, in-game currencies, items, purchase entitlements, a log of chip grants, play-time and clock checks | Cloud save and restore, cheat detection | Your device and Unity Cloud Save (an area players cannot write to directly) |
 | Device check: the fingerprint (SHA-256) of the app's signing certificate and the name of the app store that installed the game | Detect modified or unofficial copies of the game | Inside the game save |
 | Device session: an app install ID (a random value created when the game is installed, not a hardware ID) and the device model name | Let one account play on one device at a time and tell you which device it is playing on (app functionality, security) | Your device (the install ID only) and Unity Cloud Save (an area players cannot write to directly) |
@@ -59,10 +59,10 @@ We show rewarded ads through Google AdMob. Google may collect, under its own pol
 
 **Your choices:**
 - **Android:** Settings > Google > Ads (or Settings > Privacy > Ads): reset or delete your advertising ID and opt out of ad personalization.
-- **EEA/UK:** we show a consent form (Google UMP) where required. You can change your choice at any time in Options > "Privacy / Ad consent", or by contacting us.
+- **EEA/UK:** we show a consent form (Google UMP) where required. You can change your choice at any time in More > Settings > "Privacy / Ad consent", or by contacting us.
 
 ## 6. Retention and deletion
-- **Account, save and cheat-check records:** kept while your account exists. When you delete your account (Options > Delete account, or by emailing us), your Unity account is deleted and Unity deletes the data linked to it, including your cloud save, following Unity's deletion process. The game also removes its copy from your device. Deletion is permanent: chips, staff and other items in that account cannot be restored.
+- **Account, save and cheat-check records:** kept while your account exists. When you delete your account (More > Settings > Delete account, or by emailing us), your Unity account is deleted and Unity deletes the data linked to it, including your cloud save, following Unity's deletion process. The game also removes its copy from your device. Deletion is permanent: chips, pets and other items in that account cannot be restored.
 - **Rankings:** if you leave the ranking or delete your account, your name and your scores of the open days and weeks are taken out of the tables. Your own records are cleared when your ranking is next opened or updated: daily scores after about 3 weeks, results after 30 days, weekly totals after about 5 weeks. The tables of a week are deleted about 4 weeks later. A name that breaks our rules may be removed by us.
 - **Cheat-check cases:** once 90 days have passed since the last entry, they are deleted the next time our case list is opened or updated. They are stored apart from your account, so deleting the account does not remove them at once; you can ask us to delete them.
 - **Purchase records** (order ID, product, time, refund status): kept for 5 years, even after account deletion, as required for records of contracts, payment and supply under Korea's Act on Consumer Protection in Electronic Commerce. Records of consumer complaints or disputes are kept for 3 years. After that they are deleted.
@@ -74,7 +74,7 @@ Depending on where you live, you may have rights to access, correct, delete, res
 - **California (CCPA/CPRA):** the right to know, delete, correct, and opt out of "sale" or "sharing" of personal information. We do not sell personal data; our ad provider may "share" advertising data, and you can opt out as described in section 5.
 - **Korea (PIPA):** the right to access, correct, delete and suspend processing of your personal information.
 
-You can delete your account yourself in Options. For anything else, contact us at onemoreboxplz@gmail.com and include the player ID shown in Options. We will respond within the time required by law.
+You can delete your account yourself in Settings. For anything else, contact us at onemoreboxplz@gmail.com and include the player ID shown in Settings. We will respond within the time required by law.
 
 ## 8. International transfers
 Unity and Google may process data in countries other than yours (for example the United States or EU countries). They provide safeguards under their own terms, such as standard contractual clauses.
@@ -109,13 +109,13 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 - 광고는 Google AdMob이 제공하며, 기기 정보를 수집할 수 있습니다(5항).
 - 분석(애널리틱스) SDK는 사용하지 않으며, 개인정보를 판매하지 않습니다.
 - 순위 참가는 선택입니다. 참가하면 직접 정한 이름과 점수가 다른 이용자에게 보입니다. 언제든 나갈 수 있습니다.
-- 게임 안에서 계정을 삭제할 수 있습니다: 옵션 > 계정 삭제.
+- 게임 안에서 계정을 삭제할 수 있습니다: 더보기 > 환경설정 > 계정 삭제.
 
 ## 2. 처리하는 정보
 
 | 정보 | 목적 | 보관 위치 |
 |---|---|---|
-| 로그인 때 받는 Google Play 게임즈 또는 Google 계정 식별자와 이에 연결된 Unity 플레이어 ID | 로그인, 진행 상황 복원, 고객 지원(플레이어 ID는 옵션에 표시) | Unity Authentication |
+| 로그인 때 받는 Google Play 게임즈 또는 Google 계정 식별자와 이에 연결된 Unity 플레이어 ID | 로그인, 진행 상황 복원, 고객 지원(플레이어 ID는 환경설정에 표시) | Unity Authentication |
 | 게임 세이브: 진행 상황, 게임 내 재화, 아이템, 구매 권리, 칩 지급 기록, 플레이 시간과 시계 검사 값 | 클라우드 저장·복원, 부정행위 검사 | 기기와 Unity Cloud Save(플레이어가 직접 쓸 수 없는 영역) |
 | 기기 검사 정보: 앱 서명 인증서의 지문(SHA-256), 게임을 설치한 앱 스토어 이름 | 변조되었거나 비공식 경로로 배포된 게임 확인 | 게임 세이브 안 |
 | 기기 세션 정보: 앱 설치 ID(게임 설치 때 만든 무작위 값, 하드웨어 ID 아님), 기기 모델명 | 한 계정이 한 번에 한 기기에서만 플레이하도록 관리하고, 어느 기기에서 플레이 중인지 안내(앱 기능, 보안) | 기기(설치 ID만)와 Unity Cloud Save(플레이어가 직접 쓸 수 없는 영역) |
@@ -148,10 +148,10 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 
 **선택 방법:**
 - **안드로이드:** 설정 > Google > 광고(또는 설정 > 개인정보 보호 > 광고)에서 광고 ID를 재설정·삭제하고 맞춤 광고를 거부할 수 있습니다.
-- **EEA/영국:** 필요한 경우 동의 양식(Google UMP)을 표시합니다. 옵션 > "개인정보 / 광고 동의"에서 언제든 선택을 바꿀 수 있고, 당사에 문의하셔도 됩니다.
+- **EEA/영국:** 필요한 경우 동의 양식(Google UMP)을 표시합니다. 더보기 > 환경설정 > "개인정보·광고 동의"에서 언제든 선택을 바꿀 수 있고, 당사에 문의하셔도 됩니다.
 
 ## 6. 보관 및 삭제
-- **계정, 세이브, 부정행위 검사 기록:** 계정이 있는 동안 보관합니다. 계정을 삭제하면(옵션 > 계정 삭제, 또는 이메일 요청) Unity 계정이 삭제되고, Unity는 삭제 절차에 따라 클라우드 세이브를 포함해 그 계정에 연결된 정보를 삭제합니다. 게임은 기기에 있는 사본도 지웁니다. 삭제는 영구적이며, 그 계정의 칩·직원·아이템은 복구할 수 없습니다.
+- **계정, 세이브, 부정행위 검사 기록:** 계정이 있는 동안 보관합니다. 계정을 삭제하면(더보기 > 환경설정 > 계정 삭제, 또는 이메일 요청) Unity 계정이 삭제되고, Unity는 삭제 절차에 따라 클라우드 세이브를 포함해 그 계정에 연결된 정보를 삭제합니다. 게임은 기기에 있는 사본도 지웁니다. 삭제는 영구적이며, 그 계정의 칩·반려동물·아이템은 복구할 수 없습니다.
 - **순위:** 순위에서 나가거나 계정을 삭제하면 아직 열려 있는 날과 주의 순위표에서 이름과 점수를 뺍니다. 본인의 기록은 다음에 순위를 열거나 갱신할 때 정리됩니다: 매일 점수는 약 3주, 결과는 30일, 주간 합계는 약 5주 뒤. 한 주의 순위표는 약 4주 뒤에 삭제합니다. 규칙에 어긋나는 이름은 당사가 지울 수 있습니다.
 - **부정행위 확인 사건:** 마지막 기록 후 90일이 지나면, 당사가 사건 목록을 다음에 열거나 갱신할 때 삭제합니다. 계정과 따로 보관하므로 계정을 삭제해도 바로 지워지지 않으며, 삭제를 요청할 수 있습니다.
 - **구매 기록**(주문 ID, 상품, 시각, 환불 상태): 「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 계약·결제·공급 기록 보존 의무에 따라 계정을 삭제한 뒤에도 5년간 보관하고, 소비자 불만 또는 분쟁 처리 기록은 3년간 보관한 후 삭제합니다.
@@ -163,7 +163,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 - **캘리포니아(CCPA/CPRA):** 알 권리, 삭제·정정 권리, 개인정보의 "판매" 또는 "공유" 거부권. 당사는 개인정보를 판매하지 않으며, 광고 업체의 광고 데이터 "공유"는 5항에 따라 거부할 수 있습니다.
 - **한국(개인정보 보호법):** 개인정보의 열람, 정정, 삭제, 처리정지를 요구할 권리
 
-계정 삭제는 옵션에서 직접 할 수 있습니다. 그 밖의 요청은 옵션에 표시된 플레이어 ID와 함께 onemoreboxplz@gmail.com으로 보내 주세요. 법에서 정한 기간 내에 답변드립니다.
+계정 삭제는 환경설정에서 직접 할 수 있습니다. 그 밖의 요청은 환경설정에 표시된 플레이어 ID와 함께 onemoreboxplz@gmail.com으로 보내 주세요. 법에서 정한 기간 내에 답변드립니다.
 
 ## 8. 국외 이전
 Unity와 Google은 이용자의 국가 밖(예: 미국, EU 국가)에서 정보를 처리할 수 있습니다. 각 업체는 표준계약조항 등 자체 약관에 따른 보호 조치를 제공합니다.

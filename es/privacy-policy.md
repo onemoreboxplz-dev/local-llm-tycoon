@@ -20,13 +20,13 @@ Esta política explica qué sucede con sus datos cuando usted juega a «Local LL
 - Los anuncios los sirve Google AdMob, que puede recopilar datos del dispositivo (sección 5).
 - No utilizamos ningún SDK de análisis y no vendemos datos personales.
 - Las clasificaciones son opcionales. Si participa, los demás jugadores ven el nombre que usted eligió y su puntuación. Puede salir cuando quiera.
-- Puede eliminar su cuenta en el juego: Opciones > Eliminar cuenta (Options > Delete account).
+- Puede eliminar su cuenta en el juego: Más > Ajustes > Eliminar cuenta (More > Settings > Delete account).
 
 ## 2. Datos que tratamos
 
 | Datos | Finalidad | Dónde se conservan |
 |---|---|---|
-| Identificador de la cuenta de Google Play Games o de Google, recibido al iniciar sesión, y el ID de jugador de Unity vinculado a ella | Inicio de sesión, restauración de su progreso, soporte (el ID de jugador se muestra en Opciones) | Unity Authentication |
+| Identificador de la cuenta de Google Play Games o de Google, recibido al iniciar sesión, y el ID de jugador de Unity vinculado a ella | Inicio de sesión, restauración de su progreso, soporte (el ID de jugador se muestra en Ajustes) | Unity Authentication |
 | Partida guardada: progreso, monedas del juego, objetos, derechos de compra, un registro de concesiones de fichas, tiempo de juego y comprobaciones del reloj | Guardado y restauración en la nube, detección de trampas | Su dispositivo y Unity Cloud Save (un área en la que los jugadores no pueden escribir directamente) |
 | Comprobación del dispositivo: la huella digital (SHA-256) del certificado de firma de la aplicación y el nombre de la tienda de aplicaciones que instaló el juego | Detectar copias modificadas o no oficiales del juego | Dentro de la partida guardada |
 | Sesión del dispositivo: un ID de instalación de la aplicación (un valor aleatorio creado al instalar el juego, no un ID de hardware) y el nombre del modelo del dispositivo | Que una cuenta juegue en un solo dispositivo a la vez e indicarle en qué dispositivo se está jugando (funcionalidad de la aplicación, seguridad) | Su dispositivo (solo el ID de instalación) y Unity Cloud Save (un área en la que los jugadores no pueden escribir directamente) |
@@ -59,10 +59,10 @@ Mostramos anuncios con recompensa a través de Google AdMob. Google puede recopi
 
 **Sus opciones:**
 - **Android:** Ajustes > Google > Anuncios (o Ajustes > Privacidad > Anuncios): restablezca o elimine su ID de publicidad y desactive la personalización de anuncios.
-- **EEE/Reino Unido:** mostramos un formulario de consentimiento (Google UMP) donde sea necesario. Puede cambiar su elección en cualquier momento en Opciones > «Privacidad / Consentimiento de anuncios» (Options > "Privacy / Ad consent"), o poniéndose en contacto con nosotros.
+- **EEE/Reino Unido:** mostramos un formulario de consentimiento (Google UMP) donde sea necesario. Puede cambiar su elección en cualquier momento en Más > Ajustes > «Privacidad / consentimiento de anuncios» (More > Settings > "Privacy / Ad consent"), o poniéndose en contacto con nosotros.
 
 ## 6. Conservación y eliminación
-- **Cuenta, partida guardada y registros de comprobación de trampas:** se conservan mientras exista su cuenta. Cuando usted elimina su cuenta (Opciones > Eliminar cuenta (Options > Delete account), o por correo electrónico), su cuenta de Unity se elimina y Unity elimina los datos vinculados a ella, incluida su partida guardada en la nube, conforme al proceso de eliminación de Unity. El juego también elimina su copia de su dispositivo. La eliminación es permanente: las fichas, el personal y otros objetos de esa cuenta no pueden restaurarse.
+- **Cuenta, partida guardada y registros de comprobación de trampas:** se conservan mientras exista su cuenta. Cuando usted elimina su cuenta (Más > Ajustes > Eliminar cuenta (More > Settings > Delete account), o por correo electrónico), su cuenta de Unity se elimina y Unity elimina los datos vinculados a ella, incluida su partida guardada en la nube, conforme al proceso de eliminación de Unity. El juego también elimina su copia de su dispositivo. La eliminación es permanente: las fichas, las mascotas y otros objetos de esa cuenta no pueden restaurarse.
 - **Clasificaciones:** si sale de la clasificación o elimina su cuenta, su nombre y sus puntuaciones se retiran de las tablas de los días y semanas aún abiertos. Sus propios registros se limpian la próxima vez que se abra o actualice su clasificación: puntuaciones diarias tras unas 3 semanas, resultados tras 30 días, totales semanales tras unas 5 semanas. Las tablas de una semana se eliminan unas 4 semanas después. Podemos retirar los nombres que incumplan nuestras normas.
 - **Casos de comprobación de trampas:** una vez transcurridos 90 días desde la última entrada, se eliminan la próxima vez que se abra o actualice nuestra lista de casos. Se guardan aparte de su cuenta, por lo que eliminar la cuenta no los borra de inmediato; puede pedirnos que los eliminemos.
 - **Registros de compra** (ID de pedido, producto, fecha y hora, estado del reembolso): se conservan durante 5 años, incluso después de eliminar la cuenta, según lo exige la Ley de Protección del Consumidor en el Comercio Electrónico de Corea (Act on Consumer Protection in Electronic Commerce) para los registros de contratos, pagos y suministro. Los registros de reclamaciones o disputas de consumidores se conservan durante 3 años. Transcurrido ese plazo, se eliminan.
@@ -74,7 +74,7 @@ Según el lugar donde viva, puede tener derechos de acceso, rectificación, supr
 - **California (CCPA/CPRA):** el derecho a saber, eliminar, corregir y excluirse de la «venta» o el «uso compartido» de información personal. No vendemos datos personales; nuestro proveedor de anuncios puede «compartir» datos publicitarios, y usted puede excluirse como se describe en la sección 5.
 - **Corea (PIPA):** el derecho a acceder, corregir, eliminar y suspender el tratamiento de su información personal.
 
-Puede eliminar su cuenta usted mismo en Opciones. Para cualquier otra cuestión, póngase en contacto con nosotros en onemoreboxplz@gmail.com e incluya el ID de jugador que se muestra en Opciones. Responderemos dentro del plazo exigido por la ley.
+Puede eliminar su cuenta usted mismo en Ajustes. Para cualquier otra cuestión, póngase en contacto con nosotros en onemoreboxplz@gmail.com e incluya el ID de jugador que se muestra en Ajustes. Responderemos dentro del plazo exigido por la ley.
 
 ## 8. Transferencias internacionales
 Unity y Google pueden tratar datos en países distintos del suyo (por ejemplo, Estados Unidos o países de la UE). Ofrecen garantías conforme a sus propios términos, como las cláusulas contractuales tipo.

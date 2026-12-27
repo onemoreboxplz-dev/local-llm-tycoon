@@ -10,7 +10,7 @@ title: "Terms of Service (Deutsch) — Local LLM Tycoon"
 **Gültig ab:** 25. Dezember 2026
 **Kontakt:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
-Mit dem Herunterladen oder Spielen von „Local LLM Tycoon“ (Arbeitstitel, „das Spiel“) erklären Sie sich mit diesen Bedingungen einverstanden. Wenn Sie nicht einverstanden sind, nutzen Sie das Spiel bitte nicht.
+Mit dem Herunterladen oder Spielen von „Local LLM Tycoon“ („das Spiel“) erklären Sie sich mit diesen Bedingungen einverstanden. Wenn Sie nicht einverstanden sind, nutzen Sie das Spiel bitte nicht.
 
 ## 1. Lizenz
 Wir räumen Ihnen eine persönliche, beschränkte, nicht ausschließliche, nicht übertragbare und widerrufliche Lizenz ein, das Spiel auf Ihren eigenen Geräten zu nicht kommerziellen Unterhaltungszwecken zu installieren und zu spielen. Das Spiel, sein Code, seine Grafiken, sein Ton und seine Texte bleiben im Eigentum von uns oder unserer Lizenzgeber.
@@ -36,7 +36,7 @@ Sie verpflichten sich, Folgendes zu unterlassen:
 - in der Rangliste einen Namen zu verwenden, der andere beleidigt, bedroht oder nachahmt oder personenbezogene Daten preisgibt. Andere Spieler sehen diesen Namen, und wir können ihn entfernen;
 - das Spiel zu kopieren, weiterzuverkaufen oder weiterzuverbreiten oder es für rechtswidrige Zwecke zu nutzen.
 
-Wenn Sie gegen diese Regeln verstoßen, dürfen wir Funktionen deaktivieren oder den Zugang einschränken, soweit das Gesetz es erlaubt. Das Spiel ist online, und unser Server prüft hochgeladenen Fortschritt: Wirkt ein Spielstand ungewöhnlich, wird Ihr letzter verifizierter Spielstand wiederhergestellt, und Sie sehen einen Hinweis mit einer Fallnummer. Wir speichern, was davor und danach geschah (siehe Datenschutzerklärung). Kein Konto wird automatisch gesperrt: Eine Person prüft die Aufzeichnung und entscheidet, ob das Konto zeitweise oder dauerhaft gesperrt wird. Ihre Käufe bleiben erhalten. Wenn Sie einen Hinweis oder eine Sperrung für einen Irrtum halten, schreiben Sie uns eine E-Mail mit der Fallnummer oder der in den Optionen angezeigten Spieler-ID.
+Wenn Sie gegen diese Regeln verstoßen, dürfen wir Funktionen deaktivieren oder den Zugang einschränken, soweit das Gesetz es erlaubt. Das Spiel ist online, und unser Server prüft hochgeladenen Fortschritt: Wirkt ein Spielstand ungewöhnlich, wird Ihr letzter verifizierter Spielstand wiederhergestellt, und Sie sehen einen Hinweis mit einer Fallnummer. Wir speichern, was davor und danach geschah (siehe Datenschutzerklärung). Kein Konto wird automatisch gesperrt: Eine Person prüft die Aufzeichnung und entscheidet, ob das Konto zeitweise oder dauerhaft gesperrt wird. Ihre Käufe bleiben erhalten. Wenn Sie einen Hinweis oder eine Sperrung für einen Irrtum halten, schreiben Sie uns eine E-Mail mit der Fallnummer oder der in den Einstellungen angezeigten Spieler-ID.
 
 ## 6. Das Spiel ist Fiktion
 Local LLM Tycoon ist ein Werk der Fiktion und Satire. Die Kryptowährungs- und sonstigen Spielmechaniken im Spiel sind Scherze und Spielsysteme, keine Ratschläge. Nichts im Spiel stellt eine Finanz-, Anlage-, Steuer-, Rechts- oder technische Beratung dar, und nichts darin ermutigt zu rechtswidrigen Handlungen. Treffen Sie keine Entscheidungen im realen Leben auf Grundlage des Spiels.
@@ -45,7 +45,7 @@ Local LLM Tycoon ist ein Werk der Fiktion und Satire. Die Kryptowährungs- und s
 Das Spiel kann Werbung von Drittpartnern anzeigen. Wir haben keine Kontrolle über deren Inhalte. Ein „werbefreier“ Kauf entfernt die Werbung im Spiel. Informationen zum Umgang mit Werbedaten finden Sie in der Datenschutzerklärung.
 
 ## 8. Änderungen und Beendigung
-Wir dürfen das Spiel oder einzelne Funktionen aktualisieren, aussetzen oder einstellen und diese Bedingungen ändern. Bei wesentlichen Änderungen informieren wir Sie, soweit zumutbar, im Spiel oder auf der Store-Seite. Die fortgesetzte Nutzung nach einer Änderung bedeutet, dass Sie sie akzeptieren. Sie können die Nutzung des Spiels jederzeit durch Deinstallation beenden und Ihr Konto unter Optionen > Konto löschen (Options > Delete account) löschen (siehe Datenschutzerklärung). Wir dürfen Ihre Lizenz beenden, wenn Sie wesentlich gegen diese Bedingungen verstoßen.
+Wir dürfen das Spiel oder einzelne Funktionen aktualisieren, aussetzen oder einstellen und diese Bedingungen ändern. Bei wesentlichen Änderungen informieren wir Sie, soweit zumutbar, im Spiel oder auf der Store-Seite. Die fortgesetzte Nutzung nach einer Änderung bedeutet, dass Sie sie akzeptieren. Sie können die Nutzung des Spiels jederzeit durch Deinstallation beenden und Ihr Konto unter Mehr > Einstellungen > Konto löschen (More > Settings > Delete account) löschen (siehe Datenschutzerklärung). Wir dürfen Ihre Lizenz beenden, wenn Sie wesentlich gegen diese Bedingungen verstoßen.
 
 ## 9. Haftungsausschluss
 Das Spiel wird, soweit gesetzlich zulässig, „wie besehen“ und „wie verfügbar“ ohne Gewährleistungen jeglicher Art bereitgestellt. Wir sagen nicht zu, dass das Spiel fehlerfrei oder ununterbrochen verfügbar ist. Das Spiel benötigt eine Internetverbindung; Ihr Fortschritt wird auf Ihrem Gerät und auf unserem Spielserver gespeichert, wir sagen jedoch nicht zu, dass Spieldaten niemals verloren gehen.

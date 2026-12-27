@@ -1,0 +1,7 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+/* The tables of the privacy policy are wider than a phone in German: long words may break there. */
+@media (max-width: 480px) { table th, table td { overflow-wrap: anywhere; } }
