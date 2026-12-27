@@ -7,10 +7,10 @@ title: "Privacy Policy (繁體中文) — Local LLM Tycoon"
 # 隱私權政策 — Local LLM Tycoon
 
 **發行者：** One More Box（以下稱「我們」）
-**生效日期：** XXXXXXXX
+**生效日期：** 2026 年 12 月 27 日
 **聯絡方式：** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
-本政策說明您在遊玩「Local LLM Tycoon」（一款適用於 Android（Google Play）與 iPhone（Apple TestFlight 公開測試）的線上放置／經營模擬遊戲）時，您的資料會如何處理。我們力求簡短、淺白。
+本政策說明您在遊玩「Local LLM Tycoon」（一款適用於 Android（Google Play）與 iPhone（Apple TestFlight 測試版）的線上放置／經營模擬遊戲）時，您的資料會如何處理。我們力求簡短、淺白。
 
 ## 1. 重點摘要
 - 您透過 Google Play Games 或 Google 帳號登入。使用 Google 帳號時，Google 也會傳送包含您的電子郵件地址、姓名與個人資料相片連結的登入權杖。該權杖僅用於確認登入，遊戲不會儲存這些資料。我們的遊戲伺服器（Unity Gaming Services）會為您的帳號指派一個玩家 ID。
@@ -40,7 +40,7 @@ title: "Privacy Policy (繁體中文) — Local LLM Tycoon"
 | 營運活動紀錄：已兌換的優惠券、您已領取的郵件與活動獎勵 | 確保獎勵僅發放一次 | Unity Cloud Save |
 | 排名（僅在您參加時）：您自選的名稱（不必是真名）、每日與每週分數、名次與獎勵 | 顯示排名、發放獎勵、檢查分數是否作弊。**其他玩家會看到您的名稱與分數。** 他們看不到您的帳號或玩家 ID | Unity Cloud Save（僅我們的伺服器可寫入的區域） |
 | 設定：語言、音量、震動、畫面更新率 | 記住您的設定 | 僅儲存於您的裝置 |
-| iPhone 公開測試（TestFlight）：當機紀錄、測試版的使用次數、裝置型號與 iOS 版本，以及您送出的意見與螢幕截圖 | 找出並修正問題 | 由 Apple 蒐集，並在 App Store Connect 中提供給我們 |
+| iPhone 測試版（TestFlight）：當機紀錄、測試版的使用次數、裝置型號與 iOS 版本，以及您送出的意見與螢幕截圖 | 找出並修正問題 | 由 Apple 蒐集，並在 App Store Connect 中提供給我們 |
 
 **我們不蒐集的資料：** 您的電話號碼、聯絡人、精確位置、相片，或麥克風或相機資料。您的姓名與電子郵件地址不會儲存在遊戲或存檔中；僅在您使用 Google 帳號登入時，隨登入權杖傳送（第 1 節）。我們不會向 Apple 要求這些資料。若您透過公開的 TestFlight 連結參加 iPhone 測試，我們看不到您的姓名與電子郵件地址；除非您在送出意見時自行填寫電子郵件地址。
 
@@ -49,7 +49,7 @@ title: "Privacy Policy (繁體中文) — Local LLM Tycoon"
 ## 3. 服務供應商
 - **Unity Technologies**（Unity Gaming Services：Authentication、Cloud Save、Cloud Code）代我們營運遊戲伺服器，並儲存第 2 節所列資料。
 - **Google** 提供 Google Play Games 與 Google 帳號登入、Google Play Billing 與購買驗證（Google Play Developer API），以及 AdMob 廣告。
-- **Apple** 提供 Apple 登入，以及 iPhone 公開測試所用的 TestFlight。在 TestFlight 中，Apple 會蒐集當機紀錄、使用資訊與您的意見，並轉交給我們。詳情：[TestFlight 與隱私權（英文）](https://www.apple.com/legal/privacy/data/en/test-flight/)。
+- **Apple** 提供 Apple 登入，以及 iPhone 測試版所用的 TestFlight。在 TestFlight 中，Apple 會蒐集當機紀錄、使用資訊與您的意見，並轉交給我們。詳情：[TestFlight 與隱私權（英文）](https://www.apple.com/legal/privacy/data/en/test-flight/)。
 - **GitHub**（GitHub Pages）代管我們的網頁，其中一個網頁會在您於 Android 上完成 Apple 登入後帶您回到遊戲。如同任何網路請求，GitHub 會看到您的 IP 位址。Apple 提供的登入代碼不會傳送給 GitHub，該網頁也不會儲存任何資料。
 - **Google Firebase 雲端通訊**（僅限 Android）僅在您開啟消息通知時傳送開發者公告。您的手機會取得 Firebase 註冊權杖並加入您語言的公告主題，Google 會為傳送公告而保存此權杖。我們不會取得權杖，也不會傳送其他任何關於您的資訊。關閉通知即會退出該主題。
 - **時間檢查：** 為防止更改時鐘作弊，遊戲會從 Google 或 Cloudflare 網址的回應標頭讀取目前時間。如同任何網路請求，這會使對方看到您的 IP 位址；不會傳送任何遊戲資料，我們也不會因此收到任何資料。
@@ -71,7 +71,7 @@ App 內購買由 Google Play Billing 依據 Google 的隱私權政策處理。�
 ## 6. 保存期間與刪除
 - **帳號、存檔與作弊檢查紀錄：** 於您的帳號存續期間保存。當您刪除帳號時（更多 > 設定 > 刪除帳號（More > Settings > Delete account），或寄電子郵件給我們），您的 Unity 帳號將被刪除，Unity 會依其刪除程序刪除與之連結的資料，包括您的雲端存檔。遊戲也會移除您裝置上的副本。刪除是永久性的：該帳號中的籌碼、寵物及其他項目均無法還原。
 - **Apple 登入：** 轉換後的數值與權杖於您的帳號存續期間保存。當您在遊戲中刪除帳號時，我們會請 Apple 解除連結並刪除權杖。若未能解除，或您是以電子郵件要求刪除，請自行解除：account.apple.com > 登入與安全 > 使用 Apple 登入。您也可以隨時在該處解除連結。
-- **TestFlight（iPhone 公開測試）：** Apple 依其隱私權條款保存您的意見一年，當機紀錄與使用資訊則保存至問題解決為止。
+- **TestFlight（iPhone 測試版）：** Apple 依其隱私權條款保存您的意見一年，當機紀錄與使用資訊則保存至問題解決為止。
 - **排名：** 當您退出排名或刪除帳號時，您的名稱與分數會從尚未截止的每日與每週排名表中移除。您自己的紀錄會在下次開啟或更新排名時清理：每日分數約 3 週後、結果 30 天後、每週總分約 5 週後。每週的排名表約 4 週後刪除。違反規則的名稱可能由我們移除。
 - **作弊檢查案件：** 自最後一筆紀錄起滿 90 天後，於我們下次開啟或更新案件清單時刪除。案件與您的帳號分開保存，因此刪除帳號不會立即移除；您可以要求我們刪除。
 - **購買紀錄**（訂單 ID、商品、時間、退款狀態）：依韓國《電子商務消費者保護法》（Act on Consumer Protection in Electronic Commerce）對契約、付款及供給紀錄的要求，即使在帳號刪除後仍保存 5 年。消費者申訴或爭議紀錄保存 3 年。期滿後即予刪除。

@@ -7,10 +7,10 @@ title: "Privacy Policy — Local LLM Tycoon"
 # Privacy Policy — Local LLM Tycoon
 
 **Publisher:** One More Box ("we", "us")
-**Effective date:** XXXXXXXX
+**Effective date:** December 27, 2026
 **Contact:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
-This policy explains what happens to your data when you play "Local LLM Tycoon", an online idle/tycoon game for Android (Google Play) and iPhone (open test on Apple TestFlight). We keep it short and plain.
+This policy explains what happens to your data when you play "Local LLM Tycoon", an online idle/tycoon game for Android (Google Play) and iPhone (test version on Apple TestFlight). We keep it short and plain.
 
 ## 1. The short version
 - You sign in with Google Play Games or with your Google account. If you use your Google account, Google also sends a sign-in token that contains your email address, name and profile picture link. It is used only to check the sign-in; the game does not store those details. Our game server (Unity Gaming Services) gives your account a player ID.
@@ -40,7 +40,7 @@ This policy explains what happens to your data when you play "Local LLM Tycoon",
 | Live-ops records: redeemed coupons, mail and event rewards you claimed | Deliver rewards once | Unity Cloud Save |
 | Rankings, only if you join: the name you pick (it does not have to be your real name), your daily and weekly scores, your places and prizes | Show the rankings, deliver prizes, check scores for cheating. **Other players can see your name and your score.** They never see your account or player ID | Unity Cloud Save (an area only our server can write to) |
 | Settings: language, volume, vibration, frame rate | Remember your settings | Your device only |
-| iPhone open test (TestFlight): crash logs, how often you use the test version, device model and iOS version, and the feedback and screenshots you send | Find and fix problems | Apple collects this and shows it to us in App Store Connect |
+| iPhone test version (TestFlight): crash logs, how often you use the test version, device model and iOS version, and the feedback and screenshots you send | Find and fix problems | Apple collects this and shows it to us in App Store Connect |
 
 **What we do not collect:** your phone number, contacts, precise location, photos, or microphone or camera data. Your name and email address are not kept in the game or in your save; they only pass through, inside the sign-in token, when you use your Google account (section 1). We do not ask Apple for them. If you join the iPhone test through the public TestFlight link, we do not see your name or email address, unless you enter your email address when you send feedback.
 
@@ -49,7 +49,7 @@ Pictures you take with the photo button in the game are made on your device and 
 ## 3. Service providers
 - **Unity Technologies** (Unity Gaming Services: Authentication, Cloud Save, Cloud Code) runs our game server and stores the data in section 2 on our behalf.
 - **Google** provides Google Play Games and Google account sign-in, Google Play Billing and purchase verification (Google Play Developer API), and AdMob ads.
-- **Apple** provides Sign in with Apple and, for the iPhone open test, TestFlight. In TestFlight, Apple collects crash logs, usage information and your feedback and passes them on to us. Details: [TestFlight & Privacy](https://www.apple.com/legal/privacy/data/en/test-flight/).
+- **Apple** provides Sign in with Apple and, for the iPhone test version, TestFlight. In TestFlight, Apple collects crash logs, usage information and your feedback and passes them on to us. Details: [TestFlight & Privacy](https://www.apple.com/legal/privacy/data/en/test-flight/).
 - **GitHub** (GitHub Pages) hosts our web pages. One of them takes you back to the game after you sign in with Apple on Android. Like any web request, this shows GitHub your IP address. The sign-in code from Apple is not sent to GitHub, and the page stores nothing.
 - **Google Firebase Cloud Messaging** (Android only) delivers notices from the developer, only if you turned on news notifications. Your phone gets a Firebase registration token and joins a topic for your language; Google keeps this token to deliver the notices. We do not receive it and nothing else about you is sent. Turning the notifications off leaves the topic.
 - **Time check:** to stop clock cheating, the game reads the current time from the response header of a Google or Cloudflare web address. Like any web request this shows them your IP address; no game data is sent and we receive nothing from it.
@@ -71,7 +71,7 @@ We show rewarded ads through Google AdMob. Google may collect, under its own pol
 ## 6. Retention and deletion
 - **Account, save and cheat-check records:** kept while your account exists. When you delete your account (More > Settings > Delete account, or by emailing us), your Unity account is deleted and Unity deletes the data linked to it, including your cloud save, following Unity's deletion process. The game also removes its copy from your device. Deletion is permanent: chips, pets and other items in that account cannot be restored.
 - **Sign in with Apple:** the hash and the token are kept while your account exists. When you delete your account in the game, we ask Apple to end the connection and delete the token. If that does not work, or if you asked us by email, end it yourself: account.apple.com > Sign-In & Security > Sign in with Apple. You can also end it there at any time.
-- **TestFlight (iPhone open test):** Apple keeps your feedback for one year, and crash logs and usage information until problems are solved, under its own privacy terms.
+- **TestFlight (iPhone test version):** Apple keeps your feedback for one year, and crash logs and usage information until problems are solved, under its own privacy terms.
 - **Rankings:** if you leave the ranking or delete your account, your name and your scores of the open days and weeks are taken out of the tables. Your own records are cleared when your ranking is next opened or updated: daily scores after about 3 weeks, results after 30 days, weekly totals after about 5 weeks. The tables of a week are deleted about 4 weeks later. A name that breaks our rules may be removed by us.
 - **Cheat-check cases:** once 90 days have passed since the last entry, they are deleted the next time our case list is opened or updated. They are stored apart from your account, so deleting the account does not remove them at once; you can ask us to delete them.
 - **Purchase records** (order ID, product, time, refund status): kept for 5 years, even after account deletion, as required for records of contracts, payment and supply under Korea's Act on Consumer Protection in Electronic Commerce. Records of consumer complaints or disputes are kept for 3 years. After that they are deleted.
@@ -105,10 +105,10 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 # 개인정보 처리방침 — Local LLM Tycoon
 
 **배포사:** One More Box ("당사")
-**시행일:** XXXXXXXX
+**시행일:** 2026년 12월 27일
 **문의:** onemoreboxplz@gmail.com · 부산광역시 사상구 가야대로284번길 12, 3-105
 
-이 방침은 안드로이드(Google Play)와 iPhone(Apple TestFlight 공개 테스트)용 온라인 방치형/타이쿤 게임 "Local LLM Tycoon"을 플레이할 때 데이터가 어떻게 다뤄지는지 설명합니다. 쉽고 짧게 작성했습니다.
+이 방침은 안드로이드(Google Play)와 iPhone(Apple TestFlight 테스트 버전)용 온라인 방치형/타이쿤 게임 "Local LLM Tycoon"을 플레이할 때 데이터가 어떻게 다뤄지는지 설명합니다. 쉽고 짧게 작성했습니다.
 
 ## 1. 요약
 - Google Play 게임즈 또는 Google 계정으로 로그인합니다. Google 계정을 쓰면 이메일 주소, 이름, 프로필 사진 주소가 든 로그인 확인 정보도 Google에서 받습니다. 이 정보는 로그인을 확인하는 데만 쓰며, 게임은 저장하지 않습니다. 당사의 게임 서버(Unity Gaming Services)가 계정에 플레이어 ID를 부여합니다.
@@ -138,7 +138,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 | 운영 기록: 사용한 쿠폰, 받은 우편·이벤트 보상 | 보상을 한 번만 지급 | Unity Cloud Save |
 | 순위(참가한 경우만): 직접 정한 이름(실명이 아니어도 됩니다), 매일·매주 점수, 등수와 보상 | 순위 표시, 보상 지급, 점수 부정행위 확인. **이름과 점수는 다른 이용자에게 보입니다.** 계정과 플레이어 ID는 보이지 않습니다 | Unity Cloud Save(당사 서버만 쓸 수 있는 영역) |
 | 설정: 언어, 음량, 진동, 프레임 레이트 | 설정 기억 | 기기에만 저장 |
-| iPhone 공개 테스트(TestFlight): 오류 기록, 테스트 버전을 쓴 횟수, 기기 모델과 iOS 버전, 보내 주신 의견과 스크린샷 | 문제를 찾아 고치기 | Apple이 모아 App Store Connect에서 당사에 보여 줍니다 |
+| iPhone 테스트 버전(TestFlight): 오류 기록, 테스트 버전을 쓴 횟수, 기기 모델과 iOS 버전, 보내 주신 의견과 스크린샷 | 문제를 찾아 고치기 | Apple이 모아 App Store Connect에서 당사에 보여 줍니다 |
 
 **수집하지 않는 정보:** 전화번호, 연락처, 정밀 위치, 사진, 마이크·카메라 데이터. 이름과 이메일 주소는 게임이나 세이브에 저장하지 않으며, Google 계정으로 로그인할 때 로그인 확인 정보에 담겨 전달되기만 합니다(1항). Apple에는 요청하지 않습니다. 공개 TestFlight 링크로 iPhone 테스트에 참여하면 이름과 이메일 주소가 당사에 보이지 않습니다. 의견을 보낼 때 이메일 주소를 직접 적은 경우만 보입니다.
 
@@ -147,7 +147,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 ## 3. 수탁·제공 업체
 - **Unity Technologies**(Unity Gaming Services: Authentication, Cloud Save, Cloud Code)가 당사의 게임 서버를 운영하며, 2항의 정보를 당사를 대신해 보관합니다.
 - **Google**은 Google Play 게임즈와 Google 계정 로그인, Google Play 결제와 결제 확인(Google Play Developer API), AdMob 광고를 제공합니다.
-- **Apple**은 Apple 로그인과, iPhone 공개 테스트를 위한 TestFlight를 제공합니다. TestFlight에서는 Apple이 오류 기록, 사용 정보, 보내 주신 의견을 모아 당사에 전달합니다. 자세한 내용: [TestFlight 및 개인정보 보호(영어)](https://www.apple.com/legal/privacy/data/en/test-flight/).
+- **Apple**은 Apple 로그인과, iPhone 테스트 버전을 위한 TestFlight를 제공합니다. TestFlight에서는 Apple이 오류 기록, 사용 정보, 보내 주신 의견을 모아 당사에 전달합니다. 자세한 내용: [TestFlight 및 개인정보 보호(영어)](https://www.apple.com/legal/privacy/data/en/test-flight/).
 - **GitHub**(GitHub Pages)는 당사의 웹페이지를 운영합니다. 안드로이드에서 Apple로 로그인한 뒤 게임으로 돌려보내는 페이지도 여기에 있습니다. 일반 웹 요청처럼 IP 주소가 GitHub에 전달됩니다. Apple이 준 로그인 코드는 GitHub에 보내지 않으며, 이 페이지는 아무것도 저장하지 않습니다.
 - **Google Firebase 클라우드 메시징**(안드로이드만)은 소식 알림을 켠 경우에만 개발자 공지를 전달합니다. 폰은 Firebase 등록 토큰을 받고 내 언어의 공지 주제에 가입하며, Google이 공지 전달을 위해 이 토큰을 보관합니다. 당사는 토큰을 받지 않고 다른 정보도 보내지 않습니다. 알림을 끄면 주제에서 빠집니다.
 - **시간 확인:** 시계 조작을 막기 위해 게임은 Google 또는 Cloudflare 웹 주소의 응답 헤더에서 현재 시각을 읽습니다. 일반 웹 요청처럼 IP 주소가 해당 업체에 전달되며, 게임 정보는 보내지 않고 당사가 받는 정보도 없습니다.
@@ -169,7 +169,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 ## 6. 보관 및 삭제
 - **계정, 세이브, 부정행위 검사 기록:** 계정이 있는 동안 보관합니다. 계정을 삭제하면(더보기 > 환경설정 > 계정 삭제, 또는 이메일 요청) Unity 계정이 삭제되고, Unity는 삭제 절차에 따라 클라우드 세이브를 포함해 그 계정에 연결된 정보를 삭제합니다. 게임은 기기에 있는 사본도 지웁니다. 삭제는 영구적이며, 그 계정의 칩·반려동물·아이템은 복구할 수 없습니다.
 - **Apple 로그인:** 바꾼 값과 토큰은 계정이 있는 동안 보관합니다. 게임에서 계정을 삭제하면 당사가 Apple에 연결을 끊어 달라고 요청하고 토큰을 삭제합니다. 연결이 끊기지 않았거나 이메일로 삭제를 요청하셨다면 직접 끊어 주세요: account.apple.com > 로그인 및 보안 > Apple로 로그인. 이곳에서 언제든 끊을 수도 있습니다.
-- **TestFlight(iPhone 공개 테스트):** Apple이 자체 방침에 따라 의견은 1년, 오류 기록과 사용 정보는 문제가 해결될 때까지 보관합니다.
+- **TestFlight(iPhone 테스트 버전):** Apple이 자체 방침에 따라 의견은 1년, 오류 기록과 사용 정보는 문제가 해결될 때까지 보관합니다.
 - **순위:** 순위에서 나가거나 계정을 삭제하면 아직 열려 있는 날과 주의 순위표에서 이름과 점수를 뺍니다. 본인의 기록은 다음에 순위를 열거나 갱신할 때 정리됩니다: 매일 점수는 약 3주, 결과는 30일, 주간 합계는 약 5주 뒤. 한 주의 순위표는 약 4주 뒤에 삭제합니다. 규칙에 어긋나는 이름은 당사가 지울 수 있습니다.
 - **부정행위 확인 사건:** 마지막 기록 후 90일이 지나면, 당사가 사건 목록을 다음에 열거나 갱신할 때 삭제합니다. 계정과 따로 보관하므로 계정을 삭제해도 바로 지워지지 않으며, 삭제를 요청할 수 있습니다.
 - **구매 기록**(주문 ID, 상품, 시각, 환불 상태): 「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 계약·결제·공급 기록 보존 의무에 따라 계정을 삭제한 뒤에도 5년간 보관하고, 소비자 불만 또는 분쟁 처리 기록은 3년간 보관한 후 삭제합니다.
