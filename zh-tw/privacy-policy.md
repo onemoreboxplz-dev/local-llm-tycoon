@@ -7,7 +7,7 @@ title: "Privacy Policy (繁體中文) — Local LLM Tycoon"
 # 隱私權政策 — Local LLM Tycoon
 
 **發行者：** One More Box（以下稱「我們」）
-**生效日期：** XXXXXXXX
+**生效日期：** 2026 年 12 月 27 日
 **聯絡方式：** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 本政策說明您在遊玩「Local LLM Tycoon」（一款適用於 Android（Google Play）與 iPhone（Apple TestFlight 測試版）的線上放置／經營模擬遊戲）時，您的資料會如何處理。我們力求簡短、淺白。

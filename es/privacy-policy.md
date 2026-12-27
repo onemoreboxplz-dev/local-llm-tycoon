@@ -7,7 +7,7 @@ title: "Privacy Policy (Español) — Local LLM Tycoon"
 # Política de privacidad — Local LLM Tycoon
 
 **Editor:** One More Box («nosotros»)
-**Fecha de entrada en vigor:** XXXXXXXX
+**Fecha de entrada en vigor:** 27 de diciembre de 2026
 **Contacto:** onemoreboxplz@gmail.com · 3-105, 12, Gaya-daero 284beon-gil, Sasang-gu, Busan, Republic of Korea
 
 Esta política explica qué sucede con sus datos cuando usted juega a «Local LLM Tycoon», un juego en línea de tipo idle/tycoon para Android (Google Play) y iPhone (versión de prueba en Apple TestFlight). La mantenemos breve y clara.
