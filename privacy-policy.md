@@ -14,7 +14,7 @@ This policy explains what happens to your data when you play "Local LLM Tycoon",
 
 ## 1. The short version
 - You sign in with Google Play Games or with your Google account. If you use your Google account, Google also sends a sign-in token that contains your email address, name and profile picture link. It is used only to check the sign-in; the game does not store those details. Our game server (Unity Gaming Services) gives your account a player ID.
-- You can also sign in with Apple. On iPhone this is the only way. We do not ask Apple for your name or email address. We receive only a user number that stands for your Apple account, and our server keeps just part of a one-way hash of it.
+- You can also sign in with Apple. On iPhone this is the only way. We do not ask Apple for your name or email address. We receive only a user number that stands for your Apple account and a token for ending the connection. Of the number, our server keeps just part of a one-way hash.
 - The game needs an internet connection. Your progress is kept on your device and on our game server, so it can be restored on a new device and checked for cheating.
 - Our server checks uploaded progress for cheating. If something looks wrong, your progress goes back to the last checked save and you see a warning. No account is suspended automatically: a person looks at the record first and decides. You can appeal by email with the case number shown in the notice.
 - Purchases are handled by Google Play. We check each purchase with Google and keep order records. We never see your card details.
@@ -112,7 +112,7 @@ One More Box — onemoreboxplz@gmail.com — 3-105, 12, Gaya-daero 284beon-gil, 
 
 ## 1. 요약
 - Google Play 게임즈 또는 Google 계정으로 로그인합니다. Google 계정을 쓰면 이메일 주소, 이름, 프로필 사진 주소가 든 로그인 확인 정보도 Google에서 받습니다. 이 정보는 로그인을 확인하는 데만 쓰며, 게임은 저장하지 않습니다. 당사의 게임 서버(Unity Gaming Services)가 계정에 플레이어 ID를 부여합니다.
-- Apple 계정으로도 로그인할 수 있습니다. iPhone에서는 이 방법만 씁니다. Apple에 이름과 이메일 주소를 요청하지 않습니다. Apple 계정을 나타내는 사용자 번호만 받으며, 당사 서버에는 그 번호를 되돌릴 수 없게 바꾼 값의 일부만 저장합니다.
+- Apple 계정으로도 로그인할 수 있습니다. iPhone에서는 이 방법만 씁니다. Apple에 이름과 이메일 주소를 요청하지 않습니다. 받는 것은 Apple 계정을 나타내는 사용자 번호와 연결을 끊을 때 쓰는 토큰뿐입니다. 당사 서버에는 사용자 번호를 되돌릴 수 없게 바꾼 값의 일부만 저장합니다.
 - 게임은 인터넷 연결이 필요합니다. 진행 상황은 기기와 당사 게임 서버에 함께 저장되어, 새 기기에서 복원하고 부정행위를 확인하는 데 쓰입니다.
 - 서버는 업로드된 진행 상황에서 부정행위를 검사합니다. 이상한 점이 있으면 마지막으로 확인된 저장으로 되돌리고 경고를 보여 줍니다. 계정을 자동으로 정지하지 않으며, 담당자가 기록을 직접 확인한 뒤 결정합니다. 안내에 적힌 사건 번호로 이메일 이의 제기를 할 수 있습니다.
 - 결제는 Google Play가 처리합니다. 당사는 결제마다 Google에 확인하고 주문 기록을 보관하며, 카드 정보는 받지 않습니다.
