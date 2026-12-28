@@ -12,7 +12,7 @@ PC를 조립하고 내 AI를 키우는 타이쿤 게임입니다. Android와 iPh
 
 - [Game home page / 게임 홈페이지](https://onemoreboxplz-dev.github.io/)
 - [Google Play](https://play.google.com/store/apps/details?id=com.onemorebox.localllmtycoon)
-- [iPhone (TestFlight)](https://testflight.apple.com/join/XXXXXXXX)
+- [iPhone (TestFlight)](https://testflight.apple.com/join/NjkHg1d4)
 - [Discord](https://discord.gg/jdp7t4ZKFt)
 
 ## Policies / 약관과 정책
